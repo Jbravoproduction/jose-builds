@@ -1,0 +1,29 @@
+{
+  "slug": "create-medical-aesthetics",
+  "business": "Create Medical Aesthetics",
+  "city": "Knoxville, TN",
+  "kind": "med spa",
+  "owner": "Veronica Garza, RN, CANS",
+  "receptionist": "Chloe",
+  "hours": "Monday, Wednesday, Thursday and Friday 8:30 AM to 5 PM, Tuesday 8:30 AM to 3 PM, closed Saturday and Sunday",
+  "treatments": [
+    "Neuromodulators",
+    "Dermal fillers",
+    "Sculptra",
+    "Kybella",
+    "Microneedling",
+    "PRP hair restoration",
+    "Sciton laser",
+    "Chemical peels",
+    "Facials"
+  ],
+  "pricing": "Pricing depends on each client's goals and is confirmed at a consultation.",
+  "notes": "Owned by Veronica Garza, RN, CANS, with 17+ years in aesthetics. Financing through CareCredit, Cherry and PatientFi. Memberships available. Carries SkinMedica, ZO, SkinCeuticals and EltaMD. Located at 6311 Kingston Pike Suite 4E, Knoxville.",
+  "tries": [
+    "\"Do you offer financing?\"",
+    "\"Are you open on Saturday?\"",
+    "\"What does the Sciton laser help with?\""
+  ],
+  "color": "#b89c8a",
+  "created": "2026-11-30"
+}

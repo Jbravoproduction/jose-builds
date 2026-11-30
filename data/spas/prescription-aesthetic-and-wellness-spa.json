@@ -1,0 +1,28 @@
+{
+  "slug": "prescription-aesthetic-and-wellness-spa",
+  "business": "Prescription Aesthetic and Wellness Spa",
+  "city": "Vestavia Hills, AL",
+  "kind": "med spa",
+  "receptionist": "Mia",
+  "hours": "Monday to Friday 9 AM to 6 PM, Saturday by appointment only",
+  "treatments": [
+    "Botox, Dysport and Xeomin",
+    "Dermal fillers (Juvederm, Restylane, Sculptra)",
+    "CoolSculpting Elite",
+    "HydraFacial",
+    "Thermage",
+    "Fraxel and Clear + Brilliant lasers",
+    "Microneedling with PRP",
+    "Hormone therapy (EvexiPEL)",
+    "Semaglutide weight loss"
+  ],
+  "pricing": "Pricing depends on each client's goals and is confirmed at a consultation.",
+  "notes": "Established in 2007. Free consultation for CoolSculpting Elite. Memberships, payment plans, Alle rewards, and specials and gift cards through the RepeatMD app. Located at 700 Montgomery Highway Suite 230, Vestavia Hills.",
+  "tries": [
+    "\"Is the CoolSculpting consultation free?\"",
+    "\"Can I come in on a Saturday?\"",
+    "\"Do you have a membership?\""
+  ],
+  "color": "#b8a08a",
+  "created": "2026-11-30"
+}

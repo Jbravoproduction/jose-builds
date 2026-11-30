@@ -1,0 +1,29 @@
+{
+  "slug": "indian-lake-medical-weight-loss-and-wellness",
+  "business": "Indian Lake Medical Weight Loss & Wellness",
+  "city": "Hendersonville, TN",
+  "kind": "medical weight loss clinic",
+  "owner": "T. Taylor Minchey, NP-BC",
+  "receptionist": "Chloe",
+  "hours": "Monday, Tuesday, Thursday and Friday 8 AM to 5 PM, Saturday 8 AM to 1 PM, closed Wednesday and Sunday",
+  "treatments": [
+    "Semaglutide",
+    "Tirzepatide",
+    "NAD+",
+    "Sermorelin",
+    "HCG diet",
+    "Appetite control (Contrave)",
+    "Male testosterone therapy",
+    "Booster shots",
+    "Fillers, neurotoxins and Morpheus8"
+  ],
+  "pricing": "Pricing depends on each client's goals and is confirmed at a consultation.",
+  "notes": "Independently owned and trusted locally since 2009. Monthly visits include a blood pressure check, medication review, nutrition counseling, a provider consult, body measurements and body-fat analysis. Also treats PCOS and thyroid concerns. Located at 139 Maple Row Blvd Suite 202, Hendersonville.",
+  "tries": [
+    "\"Do you offer tirzepatide?\"",
+    "\"What happens at a monthly visit?\"",
+    "\"Are you open on Saturday?\""
+  ],
+  "color": "#7a9e9f",
+  "created": "2026-11-30"
+}

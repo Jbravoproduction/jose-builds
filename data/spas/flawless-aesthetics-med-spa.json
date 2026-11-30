@@ -1,0 +1,29 @@
+{
+  "slug": "flawless-aesthetics-med-spa",
+  "business": "Flawless Aesthetics Med Spa",
+  "city": "Chattanooga, TN",
+  "kind": "med spa",
+  "owner": "Lindsay Bright, FNP-C",
+  "receptionist": "Sophia",
+  "hours": "Tuesday to Saturday, 9 AM to 5 PM",
+  "treatments": [
+    "Botox and Dysport",
+    "Dermal fillers",
+    "Sculptra",
+    "PDO threads",
+    "Microneedling",
+    "Laser treatments",
+    "HydraFacial",
+    "Kybella",
+    "IV therapy"
+  ],
+  "pricing": "New patients get $100 off a first treatment of $500 or more. Other pricing is confirmed at a consultation.",
+  "notes": "Founded by lead injector Lindsay Bright, FNP-C. Injectors also include Kyla Green, FNP-C and Sherre Dietrich, RN. Complimentary consultation and VISIA skin analysis for new patients. Payment plans available. Also offers permanent makeup and microblading. Located at 6216 Airpark Dr, Chattanooga.",
+  "tries": [
+    "\"What's the new patient offer?\"",
+    "\"Is the consultation free?\"",
+    "\"Who's your lead injector?\""
+  ],
+  "color": "#c9a98b",
+  "created": "2026-11-30"
+}

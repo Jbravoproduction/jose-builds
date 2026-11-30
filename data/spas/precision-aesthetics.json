@@ -1,0 +1,27 @@
+{
+  "slug": "precision-aesthetics",
+  "business": "Precision Aesthetics",
+  "city": "Vestavia Hills, AL",
+  "kind": "med spa",
+  "owner": "Polly Anna Barlow, MD",
+  "receptionist": "Ava",
+  "hours": "Monday to Friday 9 AM to 5 PM, closed Saturday and Sunday",
+  "treatments": [
+    "Botox and Dysport",
+    "Dermal fillers",
+    "Lip filler",
+    "PDO thread lifts",
+    "Biostimulators",
+    "Laser treatments",
+    "Medical-grade skincare"
+  ],
+  "pricing": "Pricing depends on each client's goals and is confirmed at a consultation.",
+  "notes": "Physician-led by Polly Anna Barlow, MD. Online booking available. Located at 3118 Bellwood Drive #118, Vestavia Hills.",
+  "tries": [
+    "\"What's a PDO thread lift?\"",
+    "\"Is the doctor the one who does the injections?\"",
+    "\"Can I book something this week?\""
+  ],
+  "color": "#c9a9a6",
+  "created": "2026-11-30"
+}

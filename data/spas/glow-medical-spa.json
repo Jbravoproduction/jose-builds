@@ -1,0 +1,28 @@
+{
+  "slug": "glow-medical-spa",
+  "business": "GLOW Medical Spa",
+  "city": "Franklin, TN",
+  "kind": "med spa",
+  "owner": "Tonia Strine, RN",
+  "receptionist": "Sophia",
+  "hours": "Monday 9 AM to 5 PM, Tuesday 9 AM to 7 PM, Wednesday 9 AM to 6 PM, Thursday 9 AM to 7 PM, Friday 9 AM to 3 PM, select Saturdays by appointment, closed Sunday",
+  "treatments": [
+    "Botox and Dysport",
+    "Dermal fillers (Juvederm)",
+    "Sculptra",
+    "Kybella",
+    "SkinVive",
+    "Morpheus8 and microneedling",
+    "Laser Genesis",
+    "HydraFacial"
+  ],
+  "pricing": "Current specials on the website: Botox $11.99 per unit (normally $13), $100 off a full syringe of Juvederm, 50% off any EmSculpt package, and a free dermaplane add-on with a Deluxe HydraFacial. Other pricing is confirmed at a consultation.",
+  "notes": "Founded in 2015 by former ER nurse Tonia Strine, RN. Medical director is Dr. Tej Mudigonda, a triple board-certified dermatologist. Team of 2 nurse injectors and 3 aestheticians. Glow Society Membership available. Sells its own Glow skincare line. Located at 1109 Davenport Blvd #1000, Franklin.",
+  "tries": [
+    "\"Is the $11.99 Botox special still going?\"",
+    "\"Are you open late on Thursday?\"",
+    "\"What is SkinVive?\""
+  ],
+  "color": "#c9a98b",
+  "created": "2026-11-30"
+}

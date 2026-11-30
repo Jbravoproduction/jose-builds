@@ -1,0 +1,29 @@
+{
+  "slug": "vitalogy-wellness-and-med-spa",
+  "business": "Vitalogy Wellness & Med-Spa",
+  "city": "Homewood, AL",
+  "kind": "wellness clinic",
+  "owner": "Dr. Farah T. Sultan",
+  "receptionist": "Grace",
+  "hours": "Monday 10 AM to 6 PM, Tuesday and Thursday 9 AM to 6 PM, Wednesday 9 AM to 5 PM (closed 12 to 1:30), Friday 9 AM to 1 PM, closed Saturday and Sunday",
+  "treatments": [
+    "Physician-supervised GLP-1 weight loss",
+    "IV nutrition therapy",
+    "NAD therapy",
+    "Bioidentical hormone therapy",
+    "Peptide therapy",
+    "Hair restoration (PRP)",
+    "Injectables and Sculptra",
+    "Virtue RF microneedling",
+    "HydraFacial"
+  ],
+  "pricing": "Pricing depends on each client's goals and is confirmed at a consultation.",
+  "notes": "Founded by board-certified physician Dr. Farah Sultan. Every program starts with a full lab panel. Not insurance-based; financing through PatientFi, Cherry and CareCredit. 6-month wellness program with supplements and nutrition counseling; GLP-1 medication is extra. On-staff dietitian. New clients start with a Wellness Discovery Call or a Med Spa Consultation. Located at 2704 20th St S Ste 104, Homewood.",
+  "tries": [
+    "\"How does your GLP-1 program work?\"",
+    "\"Do you take insurance?\"",
+    "\"Can I book a discovery call?\""
+  ],
+  "color": "#8fa89b",
+  "created": "2026-11-30"
+}

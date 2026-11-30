@@ -1,0 +1,28 @@
+{
+  "slug": "juventas-med-spa",
+  "business": "Juventas Med Spa",
+  "city": "Murfreesboro, TN",
+  "kind": "med spa",
+  "owner": "Becky Fuqua, FNP-BC",
+  "receptionist": "Grace",
+  "hours": "By appointment only. Text or call to schedule.",
+  "treatments": [
+    "Botox and Xeomin",
+    "Dermal fillers (Juvederm, Versa, Radiesse)",
+    "Non-surgical BBL with Radiesse",
+    "Lip injections",
+    "Microneedling with PRP",
+    "Perfect Derma Peel",
+    "Vitamin shots",
+    "Weight management"
+  ],
+  "pricing": "Treatment pricing is confirmed at a consultation. Home or office visits need a minimum of 100 units of Botox or 2 vials of filler, with a $25 travel charge within 50 miles.",
+  "notes": "Founded by Becky Fuqua, a board-certified nurse practitioner with 10+ years of experience. Supervising physician is John Rudd, MD. Offers Botox parties and home or office visits. Sells ZO Skin Health. Located at 120 River Rock Blvd Ste 7, Murfreesboro.",
+  "tries": [
+    "\"Can you come to my house for Botox?\"",
+    "\"How do I set up a Botox party?\"",
+    "\"What is a non-surgical BBL?\""
+  ],
+  "color": "#b89a7e",
+  "created": "2026-11-30"
+}

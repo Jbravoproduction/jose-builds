@@ -1,0 +1,29 @@
+{
+  "slug": "nashville-skin-and-wellness-studio",
+  "business": "Nashville Skin & Wellness Studio",
+  "city": "Franklin, TN",
+  "kind": "med spa",
+  "owner": "Kenzie Cammuse",
+  "receptionist": "Ava",
+  "hours": "Tuesday to Saturday, 9 AM to 5 PM",
+  "treatments": [
+    "Botox, Dysport, Daxxify and Xeomin",
+    "Dermal fillers",
+    "Collagen biostimulators",
+    "BBL HEROic and Moxi lasers",
+    "Laser hair removal",
+    "Microneedling",
+    "Chemical peels",
+    "Facials",
+    "Hormone therapy and medical weight loss"
+  ],
+  "pricing": "Pricing depends on each client's goals and is confirmed at a consultation.",
+  "notes": "Owned by licensed medical aesthetician Kenzie Cammuse. Team includes 2 nurse practitioners, a nurse injector and several aestheticians. Referral program: the referrer gets a $50 credit and the friend gets 15% off their first treatment. Also offers peptide therapy and hormone testing. Located at 9160 Carothers Pkwy #101, Franklin.",
+  "tries": [
+    "\"What's the difference between BBL and Moxi?\"",
+    "\"Do you do hormone therapy?\"",
+    "\"How does your referral program work?\""
+  ],
+  "color": "#d8c3b0",
+  "created": "2026-11-30"
+}
