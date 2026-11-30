@@ -1,11 +1,13 @@
 import fs from "node:fs";
 import path from "node:path";
 
-/** One med spa demo front desk made by Crescia for a prospect. Added as data/spas/<slug>.json. Public facts only. */
+/** One med spa or clinic demo front desk made by Crescia for a prospect. Added as data/spas/<slug>.json. Public facts only. */
 export type Spa = {
   slug: string;
   business: string;
   city: string;
+  /** What kind of business, e.g. "med spa" (default) or "medical weight loss clinic". */
+  kind?: string;
   /** Lead provider or owner, only if clearly stated on their own pages. */
   owner?: string;
   /** Name the AI uses for itself on the call. */
@@ -39,6 +41,7 @@ export function spaVariables(s: Spa): Record<string, string> {
   return {
     business: s.business,
     city: s.city,
+    kind: s.kind ?? "med spa",
     owner: s.owner ?? "our provider",
     receptionist: s.receptionist,
     hours: s.hours,

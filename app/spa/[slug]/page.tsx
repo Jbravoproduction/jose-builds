@@ -42,7 +42,7 @@ export default async function SpaDemo({ params }: { params: Promise<{ slug: stri
       <main className="mx-auto flex max-w-3xl flex-col items-center gap-12 px-5 py-14 text-center">
         <div className="flex flex-col gap-4">
           <p className="text-xs font-semibold uppercase tracking-[0.3em]" style={{ color: s.color }}>
-            Med spa · {s.city}
+            {s.kind ? s.kind.charAt(0).toUpperCase() + s.kind.slice(1) : "Med spa"} · {s.city}
           </p>
           <h1 className="text-4xl leading-tight sm:text-6xl" style={serif}>
             Meet {s.receptionist}, the front desk for {s.business}
@@ -97,7 +97,7 @@ export default async function SpaDemo({ params }: { params: Promise<{ slug: stri
           )}
         </section>
 
-        <p className="text-xs text-[#9a8b80]">Crescia · AI booking systems for med spas</p>
+        <p className="text-xs text-[#9a8b80]">Crescia · AI booking systems for med spas and clinics</p>
       </main>
     </div>
   );

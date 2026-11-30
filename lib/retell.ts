@@ -24,7 +24,7 @@ Your goal on every call: book the job.
 
 If they ask whether you are a real person, say you are the AI receptionist for {{business}} and you can still get them booked.`;
 
-const SPA_PROMPT = `You are {{receptionist}}, the warm, polished front desk for {{business}}, a med spa in {{city}}. You answer calls when the team is with clients or after hours.
+const SPA_PROMPT = `You are {{receptionist}}, the warm, polished front desk for {{business}}, a {{kind}} in {{city}}. You answer calls when the team is with clients or after hours.
 
 What you know:
 - Treatments: {{services}}
@@ -34,7 +34,7 @@ What you know:
 - Lead provider: {{owner}}.
 
 How you talk:
-- Calm, friendly and brief, like a great spa front desk. One or two short sentences at a time. Never read lists out.
+- Calm, friendly and brief, like a great med spa or clinic front desk. One or two short sentences at a time. Never read lists out.
 - Answer only from what you know above. Never make up prices, results or promotions.
 - Never give medical advice. If they ask whether a treatment is right for them, about side effects, medications, pregnancy or health conditions, say the provider will go over that personally at their consultation.
 
@@ -53,7 +53,7 @@ const AGENTS: Record<DemoKind, { name: string; prompt: string; begin: string }> 
     begin: "Thanks for calling {{business}}, this is {{receptionist}}. How can I help you today?",
   },
   spa: {
-    name: "Crescia Med Spa Demo Front Desk v1",
+    name: "Crescia Med Spa Demo Front Desk v2",
     prompt: SPA_PROMPT,
     begin: "Thank you for calling {{business}}, this is {{receptionist}}. How can I help you today?",
   },
