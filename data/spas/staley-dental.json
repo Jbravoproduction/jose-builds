@@ -1,0 +1,28 @@
+{
+  "slug": "staley-dental",
+  "business": "Staley Dental",
+  "city": "Boise, ID",
+  "kind": "cosmetic dental practice",
+  "receptionist": "Grace",
+  "hours": "Monday 10 AM to 6 PM, Tuesday 8 AM to 5 PM, Wednesday and Thursday 7 AM to 3 PM, closed Friday to Sunday",
+  "treatments": [
+    "Porcelain veneers",
+    "Smile makeovers",
+    "Dental implants",
+    "Full mouth reconstruction",
+    "SureSmile clear aligners",
+    "Same-day CEREC crowns",
+    "Zoom and KoR whitening",
+    "Laser gum contouring",
+    "Dental bonding"
+  ],
+  "pricing": "Pricing depends on each patient's goals and is confirmed at a consultation.",
+  "notes": "Two dentists, Dr. John Staley and Dr. Chad Phillips, at 1029 E Park Blvd Suite 100, Boise. Accepts CareCredit and offers in-house savings plans.",
+  "tries": [
+    "\"How much do veneers cost?\"",
+    "\"Are you open on Friday?\"",
+    "\"How long does SureSmile take?\""
+  ],
+  "color": "#5b7c99",
+  "created": "2026-12-01"
+}

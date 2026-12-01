@@ -1,0 +1,29 @@
+{
+  "slug": "hormones-and-weight-loss",
+  "business": "Hormones + Weight Loss",
+  "city": "Meridian, ID",
+  "kind": "wellness clinic",
+  "receptionist": "Ava",
+  "hours": "Monday to Friday 8 AM to 6 PM, closed Saturday and Sunday",
+  "treatments": [
+    "Bio-identical hormone replacement therapy",
+    "Medical weight loss (semaglutide)",
+    "NAD+ IV therapy",
+    "Peptide therapy",
+    "B12 injections",
+    "MIC injections",
+    "ED treatments",
+    "Mona Lisa Touch",
+    "InBody body composition scans",
+    "Hormone lab testing"
+  ],
+  "pricing": "Pricing depends on each patient's goals and is confirmed at a consultation.",
+  "notes": "Locally owned, does not bill insurance for visits. Complimentary initial consultation. Meridian office at 2572 N Stokesberry Pl #300 with two nurse practitioners; sister offices in Twin Falls and Lewiston.",
+  "tries": [
+    "\"Is the first consultation free?\"",
+    "\"Do you take insurance?\"",
+    "\"How does semaglutide work with hormone therapy?\""
+  ],
+  "color": "#5e7a8a",
+  "created": "2026-12-01"
+}

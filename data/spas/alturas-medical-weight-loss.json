@@ -1,0 +1,28 @@
+{
+  "slug": "alturas-medical-weight-loss",
+  "business": "Alturas Medical Weight Loss",
+  "city": "Meridian, ID",
+  "kind": "medical weight loss clinic",
+  "owner": "Dr. Ashley Southern, NMD",
+  "receptionist": "Mia",
+  "hours": "Monday to Friday 9 AM to 5 PM, closed Saturday and Sunday",
+  "treatments": [
+    "Semaglutide",
+    "Tirzepatide",
+    "GLP-1 weight loss program",
+    "Women's hormone therapy",
+    "Men's testosterone therapy",
+    "Hormone pellet therapy",
+    "Peptide therapy",
+    "Telehealth weight loss visits"
+  ],
+  "pricing": "Medical weight loss starts at $299 a month, self-pay (no insurance).",
+  "notes": "Free 15-minute consultation. LegitScript certified. Clinic at 1532 W Cayuse Creek Dr, Meridian, with telehealth across Idaho.",
+  "tries": [
+    "\"How much is tirzepatide a month?\"",
+    "\"Is the consultation free?\"",
+    "\"Can I do my visits by telehealth?\""
+  ],
+  "color": "#3f6e73",
+  "created": "2026-12-01"
+}

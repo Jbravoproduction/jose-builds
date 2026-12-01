@@ -1,0 +1,29 @@
+{
+  "slug": "haus-of-aesthetics",
+  "business": "Haus of Aesthetics",
+  "city": "Salt Lake City, UT",
+  "kind": "med spa",
+  "receptionist": "Chloe",
+  "hours": "Salt Lake City: Monday to Thursday 9 AM to 8 PM, Friday 9 AM to 6 PM, closed Saturday and Sunday",
+  "treatments": [
+    "Botox",
+    "Dermal and lip fillers",
+    "Sculptra and Radiesse",
+    "CO2RE laser resurfacing",
+    "PicoWay and tattoo removal",
+    "IPL photofacial",
+    "Laser hair removal",
+    "RF microneedling",
+    "HydraFacial and DiamondGlow",
+    "Weight loss and peptide therapy"
+  ],
+  "pricing": "Pricing depends on each patient's goals and is confirmed at a consultation.",
+  "notes": "Three locations: Salt Lake City (705 E 900 S Ste 100), Provo and Sandy. Medical Director Dr. Mark Cacciamani, with RN and PA injectors.",
+  "tries": [
+    "\"Do you have a Black Friday deal?\"",
+    "\"Which location is closest to Provo?\"",
+    "\"How many sessions of laser hair removal will I need?\""
+  ],
+  "color": "#c9b49e",
+  "created": "2026-12-01"
+}

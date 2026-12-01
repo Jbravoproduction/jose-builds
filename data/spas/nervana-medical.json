@@ -1,0 +1,30 @@
+{
+  "slug": "nervana-medical",
+  "business": "Nervana Medical",
+  "city": "Sandy, UT",
+  "kind": "med spa",
+  "owner": "Cassie Debenham, NP",
+  "receptionist": "Ava",
+  "hours": "Monday and Tuesday 9 AM to 6 PM, Wednesday 9 AM to 7 PM, Thursday and Friday 10 AM to 6 PM, closed Saturday and Sunday",
+  "treatments": [
+    "Botox",
+    "Dermal fillers",
+    "Sculptra",
+    "SKINVIVE",
+    "Kybella",
+    "Morpheus8 and microneedling",
+    "Laser hair removal",
+    "Medical weight loss (semaglutide, tirzepatide)",
+    "Hormone therapy (BHRT)",
+    "IV therapy and NAD+"
+  ],
+  "pricing": "Pricing depends on each patient's goals and is confirmed at a consultation.",
+  "notes": "Founded in 2021 by a nurse practitioner. Membership program with 15% off all services, and payment plans available. Located at 8899 South 700 East #125, Sandy.",
+  "tries": [
+    "\"Do you do semaglutide?\"",
+    "\"What does the membership include?\"",
+    "\"Can I book a Botox appointment this week?\""
+  ],
+  "color": "#8fb3ab",
+  "created": "2026-12-01"
+}

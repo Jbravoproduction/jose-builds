@@ -1,0 +1,29 @@
+{
+  "slug": "maven-medical-arts",
+  "business": "Maven Medical Arts",
+  "city": "Draper, UT",
+  "kind": "med spa",
+  "owner": "Brooke Anderson, RN and Emily Matheson, RN",
+  "receptionist": "Sophia",
+  "hours": "Monday and Tuesday 9 AM to 7 PM, Wednesday and Thursday 9 AM to 5 PM, Friday 9 AM to 4 PM, closed Saturday and Sunday",
+  "treatments": [
+    "Botox",
+    "Dermal fillers",
+    "Kybella",
+    "Laser hair removal",
+    "Morpheus8 RF microneedling",
+    "Semaglutide weight loss",
+    "BioTE hormone therapy",
+    "IV therapy",
+    "Skin treatments"
+  ],
+  "pricing": "Pricing depends on each patient's goals and is confirmed at a consultation.",
+  "notes": "Founded by two RNs with a team of 5 injectors and 3 licensed master estheticians. Club Maven membership available. Black Friday promo runs through December 2 (100 units of Botox for $999). Located at 12448 S Fort St Suite C-100, Draper.",
+  "tries": [
+    "\"How much is lip filler?\"",
+    "\"Is the Black Friday Botox deal still going?\"",
+    "\"Are you open on Saturday?\""
+  ],
+  "color": "#b89f8c",
+  "created": "2026-12-01"
+}

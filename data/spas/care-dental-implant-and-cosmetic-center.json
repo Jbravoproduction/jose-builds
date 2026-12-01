@@ -1,0 +1,30 @@
+{
+  "slug": "care-dental-implant-and-cosmetic-center",
+  "business": "Care Dental Implant & Cosmetic Center",
+  "city": "Meridian, ID",
+  "kind": "implant dental practice",
+  "owner": "Dr. Drew Phillips, DMD",
+  "receptionist": "Sophia",
+  "hours": "Monday to Thursday 8 AM to 5 PM, closed Friday to Sunday",
+  "treatments": [
+    "All-on-X full-arch implants",
+    "Single dental implants",
+    "Implant-supported bridges",
+    "Implant-supported dentures",
+    "Zirconia implants",
+    "Veneers",
+    "Bone grafting",
+    "Sinus lifts",
+    "Tooth extractions",
+    "IV sedation"
+  ],
+  "pricing": "Pricing depends on each patient's goals and is confirmed at a consultation.",
+  "notes": "Free implant consultation for new patients and flexible financing. Over 8,000 implants placed. Located at 1144 S Silverstone Way Suite 140, Meridian.",
+  "tries": [
+    "\"Is the implant consultation really free?\"",
+    "\"Do you offer financing for All-on-X?\"",
+    "\"Can I be sedated for my procedure?\""
+  ],
+  "color": "#2f6f8f",
+  "created": "2026-12-01"
+}

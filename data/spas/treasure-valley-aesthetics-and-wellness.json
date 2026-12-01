@@ -1,0 +1,30 @@
+{
+  "slug": "treasure-valley-aesthetics-and-wellness",
+  "business": "Treasure Valley Aesthetics & Wellness",
+  "city": "Boise, ID",
+  "kind": "med spa",
+  "owner": "Dr. Brenna Butler, DNP, FNP-C",
+  "receptionist": "Grace",
+  "hours": "Boise: Monday to Thursday 9 AM to 5 PM, Friday 9 AM to 2 PM, closed Saturday and Sunday",
+  "treatments": [
+    "Botox and Jeuveau",
+    "Dermal fillers",
+    "Sculptra",
+    "Laser hair removal",
+    "IPL photofacial",
+    "Laser skin resurfacing",
+    "Laser vein treatment",
+    "Laser tattoo removal",
+    "SkinPen microneedling",
+    "HydraFacial"
+  ],
+  "pricing": "Pricing depends on each patient's goals and is confirmed at a consultation.",
+  "notes": "Two locations: 5418 N Eagle Rd Suite 120, Boise, and Caldwell. Team of 3 nurse practitioners, an RN injector and 2 estheticians. Beauty Society memberships and financing available. Monthly specials.",
+  "tries": [
+    "\"Do you have any specials this month?\"",
+    "\"What's included in the Beauty Society membership?\"",
+    "\"Can I get laser hair removal on a Friday?\""
+  ],
+  "color": "#b39d84",
+  "created": "2026-12-01"
+}

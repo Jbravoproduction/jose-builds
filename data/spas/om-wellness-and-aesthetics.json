@@ -1,0 +1,29 @@
+{
+  "slug": "om-wellness-and-aesthetics",
+  "business": "OM Wellness & Aesthetics",
+  "city": "Boise, ID",
+  "kind": "med spa",
+  "receptionist": "Mia",
+  "hours": "Monday to Friday 8 AM to 4 PM, by appointment, closed Saturday and Sunday",
+  "treatments": [
+    "Botox and Dysport",
+    "Dermal fillers",
+    "Sculptra and Radiesse",
+    "Ultherapy",
+    "BBL and MOXI laser",
+    "Laser hair removal",
+    "Scarlet RF microneedling",
+    "Microneedling",
+    "HydraFacial",
+    "GLP-1 weight management"
+  ],
+  "pricing": "Pricing depends on each patient's goals and is confirmed at a consultation.",
+  "notes": "In business for over ten years (formerly OM Med Spa) at 1617 W Jefferson St, Boise. Providers include a nurse practitioner, an RN lead injector and a laser specialist. Holiday party December 3, 5 to 8 PM: $25 general admission or $150 VIP with 10 units of Dysport.",
+  "tries": [
+    "\"Are tickets still available for the Christmas party?\"",
+    "\"Do you do Ultherapy?\"",
+    "\"Are you open after 4 PM?\""
+  ],
+  "color": "#9fb098",
+  "created": "2026-12-01"
+}
