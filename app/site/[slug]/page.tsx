@@ -1,6 +1,6 @@
 import type { Metadata } from "next";
 import { notFound } from "next/navigation";
-import { CountUp, EstimatePicker, Faq, Gallery, HeroReel, Reveal } from "@/components/site/interactive";
+import { BeforeAfter, CountUp, EstimatePicker, Faq, Gallery, HeroVideo, Reveal } from "@/components/site/interactive";
 import { THEME, TRADE, allSites, getSite, prettyPhone } from "@/lib/sites";
 
 export function generateStaticParams() {
@@ -46,7 +46,7 @@ export default async function SitePreviewPage({ params }: { params: Promise<{ sl
 
       {/* Hero: moving photo reel */}
       <section className="relative min-h-[88vh] overflow-hidden text-white">
-        <HeroReel photos={[...media.hero]} />
+        <HeroVideo videos={[...media.videos]} photos={[...media.hero]} />
         <div className="absolute inset-0" style={{ background: `linear-gradient(100deg, ${t.dark}f2 0%, ${t.dark}b3 45%, #0000 100%)` }} />
         <header className="relative z-10">
           <div className="mx-auto flex max-w-6xl items-center justify-between gap-4 px-5 py-5">
@@ -60,6 +60,10 @@ export default async function SitePreviewPage({ params }: { params: Promise<{ sl
         </header>
         <div className="relative z-10 mx-auto grid max-w-6xl gap-10 px-5 pb-20 pt-10 md:grid-cols-[1.15fr_1fr] md:items-center md:pt-16">
           <Reveal>
+            <p className="mb-4 inline-block rounded-full px-4 py-1.5 text-sm font-semibold" style={{ background: t.accent }}>
+              👋 Built for {s.owner ? `${s.owner} & the ${s.business} crew` : `the ${s.business} crew`}
+            </p>
+            <br />
             <p className="mb-5 inline-flex items-center gap-2 rounded-full bg-white/15 px-4 py-1.5 text-sm backdrop-blur">
               <span className="text-[#f5b301]">★★★★★</span> {s.rating.toFixed(1)} from {s.reviews} Google reviews
             </p>
@@ -130,6 +134,23 @@ export default async function SitePreviewPage({ params }: { params: Promise<{ sl
             </Reveal>
           ))}
         </div>
+      </section>
+
+      {/* Before / after */}
+      <section className="mx-auto grid max-w-6xl items-center gap-10 px-5 pb-20 md:grid-cols-[1fr_1.3fr]">
+        <Reveal>
+          <p className="text-sm font-semibold uppercase tracking-widest" style={{ color: t.accent }}>
+            Before &amp; after
+          </p>
+          <h2 style={display} className="mt-2 text-4xl font-bold sm:text-5xl">
+            Drag to see the difference
+          </h2>
+          <p className="mt-4 text-lg text-black/70">{media.beforeAfterCaption}</p>
+          <p className="mt-2 text-sm text-black/50">Sample photos. Your real before &amp; after jobs go here.</p>
+        </Reveal>
+        <Reveal delay={150}>
+          <BeforeAfter before={media.before} after={media.after} accent={t.accent} />
+        </Reveal>
       </section>
 
       {/* Gallery */}

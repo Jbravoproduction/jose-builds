@@ -195,3 +195,75 @@ export function Gallery({ photos }: { photos: { src: string; alt: string }[] }) 
     </>
   );
 }
+
+/** Looping video clip in the hero. If the video can't play, the photo reel behind it shows instead. */
+export function HeroVideo({ videos, photos }: { videos: string[]; photos: string[] }) {
+  const [n, setN] = useState(0);
+  const [failed, setFailed] = useState(false);
+  return (
+    <div className="absolute inset-0 overflow-hidden bg-black">
+      <HeroReel photos={photos} />
+      {!failed && (
+        <video
+          key={videos[n]}
+          className="absolute inset-0 h-full w-full object-cover"
+          src={videos[n]}
+          poster={photos[0]}
+          autoPlay
+          muted
+          playsInline
+          preload="auto"
+          onEnded={() => setN((x) => (x + 1) % videos.length)}
+          onError={() => setFailed(true)}
+        />
+      )}
+    </div>
+  );
+}
+
+/** Drag the handle to wipe between "before" and "after". */
+export function BeforeAfter({ before, after, accent }: { before: string; after: string; accent: string }) {
+  const [pos, setPos] = useState(50);
+  const box = useRef<HTMLDivElement>(null);
+  const move = (clientX: number) => {
+    const r = box.current?.getBoundingClientRect();
+    if (!r) return;
+    setPos(Math.max(0, Math.min(100, ((clientX - r.left) / r.width) * 100)));
+  };
+  return (
+    <div
+      ref={box}
+      className="relative aspect-[16/10] w-full cursor-ew-resize select-none overflow-hidden rounded-3xl shadow-2xl"
+      onPointerDown={(e) => {
+        (e.target as HTMLElement).setPointerCapture?.(e.pointerId);
+        move(e.clientX);
+      }}
+      onPointerMove={(e) => e.buttons && move(e.clientX)}
+      style={{ touchAction: "pan-y" }}
+    >
+      <img src={after} alt="After" className="absolute inset-0 h-full w-full object-cover" draggable={false} />
+      <div className="absolute inset-0 overflow-hidden" style={{ clipPath: `inset(0 ${100 - pos}% 0 0)` }}>
+        <img src={before} alt="Before" className="absolute inset-0 h-full w-full object-cover" draggable={false} />
+      </div>
+      <span className="absolute left-4 top-4 rounded-full bg-black/70 px-3 py-1 text-sm font-semibold text-white">Before</span>
+      <span className="absolute right-4 top-4 rounded-full px-3 py-1 text-sm font-semibold text-white" style={{ background: accent }}>
+        After
+      </span>
+      <div className="absolute inset-y-0" style={{ left: `${pos}%` }}>
+        <div className="absolute inset-y-0 -ml-px w-0.5 bg-white shadow" />
+        <div className="absolute top-1/2 -ml-6 -mt-6 flex h-12 w-12 items-center justify-center rounded-full bg-white text-lg font-bold shadow-xl" style={{ color: accent }}>
+          ⇆
+        </div>
+      </div>
+      <input
+        type="range"
+        min={0}
+        max={100}
+        value={pos}
+        onChange={(e) => setPos(Number(e.target.value))}
+        aria-label="Drag to compare before and after"
+        className="absolute inset-x-0 bottom-0 h-full w-full cursor-ew-resize opacity-0"
+      />
+    </div>
+  );
+}

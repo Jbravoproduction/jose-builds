@@ -47,7 +47,7 @@ export const THEME = {
   concrete: { accent: "#b4691f", soft: "#f6ede3", dark: "#26221f", label: "Concrete" },
 } as const;
 
-/** Free Unsplash photos (Unsplash License) used as samples until the owner sends real job photos. */
+/** Free Unsplash photos and Pexels videos (free licenses) used as samples until the owner sends real job photos. */
 const unsplash = (id: string, w = 1600) => `https://images.unsplash.com/photo-${id}?auto=format&fit=crop&w=${w}&q=75`;
 
 export const TRADE = {
@@ -61,6 +61,13 @@ export const TRADE = {
       ["1626828476637-5bd713ef9f22", "Climbing in for a careful removal"],
       ["1765064520253-379fff8eee9e", "Shaping a mature tree"],
     ].map(([id, alt]) => ({ src: unsplash(id, 900), alt })),
+    videos: [
+      "https://videos.pexels.com/video-files/6167680/6167680-hd_1920_1080_30fps.mp4",
+      "https://videos.pexels.com/video-files/4383276/4383276-hd_1920_1080_30fps.mp4",
+    ],
+    before: unsplash("1721486168037-aab8e6095f67", 1400),
+    after: unsplash("1697623317093-7a50b4aaf676", 1400),
+    beforeAfterCaption: "A fallen tree in the yard → cut up and ready to haul away.",
     jobs: ["Tree removal", "Trimming", "Storm damage", "Stump grinding"],
     sizes: ["Small (under 20 ft)", "Medium (20–40 ft)", "Large (40 ft+)", "Several trees"],
     stat: "Trees down safely",
@@ -80,6 +87,13 @@ export const TRADE = {
       ["1685464197644-41d9b07e1e73", "Spreading and leveling the pour"],
       ["1685464197144-790d716b8649", "Finishing work on site"],
     ].map(([id, alt]) => ({ src: unsplash(id, 900), alt })),
+    videos: [
+      "https://videos.pexels.com/video-files/4135408/4135408-hd_1920_1080_30fps.mp4",
+      "https://videos.pexels.com/video-files/10210999/10210999-uhd_2560_1440_30fps.mp4",
+    ],
+    before: unsplash("1742036953114-86479b041e81", 1400),
+    after: unsplash("1633319987325-aae32f3d8dd3", 1400),
+    beforeAfterCaption: "Cracked, broken concrete → a smooth new pour.",
     jobs: ["Driveway", "Patio", "Sidewalk / steps", "Garage floor / slab"],
     sizes: ["Small repair", "1-car size", "2-car size", "Big project"],
     stat: "Pours that last",
