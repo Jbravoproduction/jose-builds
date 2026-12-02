@@ -1,0 +1,30 @@
+{
+  "slug": "preferred-aesthetics",
+  "business": "Preferred Aesthetics",
+  "city": "Durham, NC",
+  "kind": "med spa",
+  "owner": "Angela Overcash, MHS, PA-C",
+  "receptionist": "Sophia",
+  "hours": "Monday 9 AM to 2 PM, Tuesday 7 AM to 5 PM, Wednesday and Thursday 9 AM to 4 PM, Friday 9 AM to 7 PM, other times by appointment",
+  "treatments": [
+    "Botox, Dysport and Jeuveau",
+    "Restylane fillers and lip filler",
+    "Facial balancing",
+    "Sculptra",
+    "RF microneedling",
+    "Sublative resurfacing",
+    "Laser hair reduction",
+    "Laser pigment and vascular treatment",
+    "Chemical peels",
+    "GLO2 facial"
+  ],
+  "pricing": "Pricing depends on each patient's goals and is confirmed at a consultation.",
+  "notes": "Packages, memberships and payment plans available. Located inside Imperial Center Family Medicine, 4309 Emperor Blvd, Suite 125, Durham.",
+  "tries": [
+    "\"Do you offer payment plans?\"",
+    "\"What is RF microneedling good for?\"",
+    "\"Can I book after work on Friday?\""
+  ],
+  "color": "#7a9a8c",
+  "created": "2026-12-02"
+}

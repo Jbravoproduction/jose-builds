@@ -1,0 +1,28 @@
+{
+  "slug": "raleigh-dental-arts",
+  "business": "Raleigh Dental Arts",
+  "city": "Raleigh, NC",
+  "kind": "implant dental practice",
+  "receptionist": "Chloe",
+  "hours": "Monday to Thursday 7 AM to 3 PM, Friday 7 AM to 12 PM",
+  "treatments": [
+    "Single-tooth implants",
+    "All-on-X and All-on-4",
+    "Implant-supported dentures",
+    "Porcelain veneers",
+    "Teeth whitening",
+    "Teeth reshaping",
+    "CandidPro clear aligners",
+    "Dental bonding",
+    "Sleep apnea oral appliances"
+  ],
+  "pricing": "Pricing depends on each patient's goals and is confirmed at a consultation.",
+  "notes": "Free cosmetic consultation. Financing through ONEderful, Cherry, CareCredit and Sunbit. Located at 8304 Creedmoor Rd, Suite 1, Raleigh. Current patients have a separate line.",
+  "tries": [
+    "\"Is the cosmetic consultation free?\"",
+    "\"What is All-on-X?\"",
+    "\"Can I finance veneers?\""
+  ],
+  "color": "#1f4e6b",
+  "created": "2026-12-02"
+}

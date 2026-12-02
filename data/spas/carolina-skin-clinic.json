@@ -1,0 +1,28 @@
+{
+  "slug": "carolina-skin-clinic",
+  "business": "Carolina Skin Clinic",
+  "city": "Chapel Hill, NC",
+  "kind": "med spa",
+  "receptionist": "Ava",
+  "hours": "Monday to Friday 10 AM to 4 PM, closed Saturday and Sunday",
+  "treatments": [
+    "Botox and Dysport",
+    "Lip filler",
+    "Cheek, chin and jawline filler",
+    "Under-eye and temple filler",
+    "Facial balancing",
+    "Sculptra",
+    "SkinPen microneedling",
+    "PRP and PRF injections",
+    "Hylenex filler reversal"
+  ],
+  "pricing": "Botox and Dysport are $13 per unit, lip filler is $750, cheek filler is $1,700, Sculptra is $950 per vial, SkinPen microneedling starts at $500, and a full face and skin consult is $150.",
+  "notes": "Located at 1721 E Franklin St, Chapel Hill. Appointments can also be booked online through Jane.",
+  "tries": [
+    "\"How much is lip filler?\"",
+    "\"Can you dissolve filler I got somewhere else?\"",
+    "\"Do you have anything open next week?\""
+  ],
+  "color": "#c9a99a",
+  "created": "2026-12-02"
+}

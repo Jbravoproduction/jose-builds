@@ -1,0 +1,28 @@
+{
+  "slug": "la-miel-aesthetics",
+  "business": "La Miel Aesthetics",
+  "city": "Raleigh, NC",
+  "kind": "med spa",
+  "owner": "Adriana Sandoval Veliz, RN, MSN",
+  "receptionist": "Mia",
+  "hours": "Tuesday and Wednesday 10 AM to 5 PM, Thursday 10 AM to 9 PM, Friday 10 AM to 3 PM",
+  "treatments": [
+    "Botox, Dysport, Xeomin and Daxxify",
+    "Juvederm and Restylane fillers",
+    "Skinvive",
+    "Sculptra",
+    "Laser treatments",
+    "Chemical peels",
+    "DiamondGlow facial",
+    "Medical weight loss"
+  ],
+  "pricing": "Pricing depends on each patient's goals and is confirmed at a consultation.",
+  "notes": "Memberships available. Part of the Alle and ASPIRE loyalty programs. Financing available. Located at 7718 Six Forks Rd, Suite 106, Raleigh.",
+  "tries": [
+    "\"Do you have a membership?\"",
+    "\"What is Skinvive?\"",
+    "\"Can I come in Thursday evening?\""
+  ],
+  "color": "#d4a95e",
+  "created": "2026-12-02"
+}

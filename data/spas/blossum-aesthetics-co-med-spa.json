@@ -1,0 +1,29 @@
+{
+  "slug": "blossum-aesthetics-co-med-spa",
+  "business": "Blossüm Aesthetics Co. Med Spa",
+  "city": "Raleigh, NC",
+  "kind": "med spa",
+  "receptionist": "Ava",
+  "hours": "Tuesday to Friday 10 AM to 5:30 PM, closed Saturday to Monday",
+  "treatments": [
+    "Botox, Dysport and Xeomin",
+    "Dermal filler",
+    "Sculptra and HD Radiesse",
+    "PDO threads",
+    "Kybella",
+    "Morpheus8",
+    "CoolPeel",
+    "Laser hair removal",
+    "Microneedling with exosomes",
+    "Chemical peels and facials"
+  ],
+  "pricing": "The Luxe membership is $150 a month or $1,500 a year and includes 10 units of tox monthly. The Elite membership is $250 a month or $2,500 a year with 12 units monthly plus a quarterly facial. Other pricing is confirmed at a consultation.",
+  "notes": "Women-owned. 0% financing with no hard credit check. Also runs Blossum Academy for Botox, filler and laser training. Located at 8480 Honeycutt Rd, Suite 116, Raleigh.",
+  "tries": [
+    "\"What is the difference between Luxe and Elite?\"",
+    "\"How much downtime is Morpheus8?\"",
+    "\"Do you offer financing?\""
+  ],
+  "color": "#e3b7b0",
+  "created": "2026-12-02"
+}

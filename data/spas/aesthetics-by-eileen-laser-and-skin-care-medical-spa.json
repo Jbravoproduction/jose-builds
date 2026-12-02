@@ -1,0 +1,30 @@
+{
+  "slug": "aesthetics-by-eileen-laser-and-skin-care-medical-spa",
+  "business": "Aesthetics By Eileen Laser & Skin Care Medical Spa",
+  "city": "Raleigh, NC",
+  "kind": "med spa",
+  "owner": "Eileen M. Slutsky, RN, BSN, CANS",
+  "receptionist": "Grace",
+  "hours": "Monday and Wednesday 8 AM to 5 PM, Tuesday and Thursday 8 AM to 6 PM, every other Friday 8 AM to 1 PM, closed weekends",
+  "treatments": [
+    "Botox, Dysport and Xeomin",
+    "Juvederm and Restylane fillers",
+    "Sculptra and Bellafill",
+    "Fraxel DUAL",
+    "Clear + Brilliant",
+    "Hydrafacial",
+    "Microneedling with PRP",
+    "CoolSculpting",
+    "EMSCULPT",
+    "Kybella"
+  ],
+  "pricing": "Pricing depends on each patient's goals and is confirmed at a consultation.",
+  "notes": "Led by Eileen, a certified aesthetic nurse specialist since 1997 and Galderma trainer. Friday hours vary, so call to confirm. Located at 5540 Munford Rd, Suite 101, Raleigh.",
+  "tries": [
+    "\"How much is Botox?\"",
+    "\"Are you open this Friday?\"",
+    "\"Is Fraxel or Clear + Brilliant better for sun spots?\""
+  ],
+  "color": "#9c7b8e",
+  "created": "2026-12-02"
+}

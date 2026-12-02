@@ -1,0 +1,27 @@
+{
+  "slug": "biofunctional-med",
+  "business": "BioFunctional Med",
+  "city": "Raleigh, NC",
+  "kind": "wellness clinic",
+  "receptionist": "Grace",
+  "hours": "Monday to Friday 10 AM to 5 PM, closed weekends",
+  "treatments": [
+    "90-day medical weight loss program",
+    "Tirzepatide",
+    "Testosterone replacement",
+    "Female hormone optimization and BHRT",
+    "Peptide therapy",
+    "IV nutritional therapy",
+    "Shockwave therapy",
+    "Sunetics hair restoration laser"
+  ],
+  "pricing": "A medical weight loss consultation is $200, weight loss programs are $650 to $950, hormone consults are $200 for men or $300 for women, and follow-ups are $85.",
+  "notes": "Self-pay, no insurance. Weekly in-office weigh-ins and body composition scans on the weight loss program. Raleigh office at 8382 Six Forks Rd, Suite 102. Also has offices in Wilson and Rocky Mount.",
+  "tries": [
+    "\"How does the 90-day weight loss program work?\"",
+    "\"Do you take insurance?\"",
+    "\"How much is a hormone consult?\""
+  ],
+  "color": "#3e7c8c",
+  "created": "2026-12-02"
+}

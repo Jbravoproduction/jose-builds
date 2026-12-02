@@ -1,0 +1,29 @@
+{
+  "slug": "glo-de-vie-med-spa",
+  "business": "Glo de Vie Med Spa",
+  "city": "Raleigh, NC",
+  "kind": "med spa",
+  "receptionist": "Chloe",
+  "hours": "Monday, Tuesday and Thursday 8 AM to 7 PM, Wednesday and Friday 8 AM to 5 PM, Saturday 9 AM to 3 PM, closed Sunday",
+  "treatments": [
+    "Dysport and fillers",
+    "EMFACE",
+    "CoolPeel CO2 laser",
+    "IPL and Laser Genesis",
+    "Exilis Ultra",
+    "Emsculpt",
+    "Microneedling",
+    "Laser hair removal",
+    "Chemical peels and facials",
+    "Weight loss injections"
+  ],
+  "pricing": "The Glo-Up Membership is $2,000 paid in full or $167 a month and includes 180 neurotoxin units a year, with extra units at $10 each. Other pricing is confirmed at a consultation.",
+  "notes": "Glo-Up members pick 4 free services a year and can gift up to 2 to a friend. Financing and payment plans available. Located at 4209 Lassiter Mill Rd #133 in North Hills, Raleigh.",
+  "tries": [
+    "\"What comes with the Glo-Up Membership?\"",
+    "\"How much downtime is there with CoolPeel?\"",
+    "\"Are you open Saturday?\""
+  ],
+  "color": "#b08d8a",
+  "created": "2026-12-02"
+}
