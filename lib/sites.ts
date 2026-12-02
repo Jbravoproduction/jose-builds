@@ -48,18 +48,18 @@ export const THEME = {
 } as const;
 
 /** Free Unsplash photos (Unsplash License) used as samples until the owner sends real job photos. */
-const unsplash = (id: string, w = 1600) => `https://unsplash.com/photos/${id}/download?w=${w}`;
+const unsplash = (id: string, w = 1600) => `https://images.unsplash.com/photo-${id}?auto=format&fit=crop&w=${w}&q=75`;
 
 export const TRADE = {
   tree: {
-    hero: ["DZJ3XHuqD1E", "oqYrgDrs9Xk", "gD3RgatPHsE"].map((id) => unsplash(id)),
+    hero: ["1781642945922-b9452456d658", "1765064519883-651c506ec70d", "1626828476637-5bd713ef9f22"].map((id) => unsplash(id)),
     gallery: [
-      ["DZJ3XHuqD1E", "Cutting a large trunk down to size"],
-      ["oqYrgDrs9Xk", "Pruning a big tree from the harness"],
-      ["PKDwV90qna8", "Trimming branches off the roofline"],
-      ["gD3RgatPHsE", "Shaping a mature tree"],
-      ["ChgvIm7GtzU", "Clearing a storm-damaged tree"],
-      ["KBiETehYWdU", "Thinning a heavy canopy"],
+      ["1781642945922-b9452456d658", "Cutting a big trunk down to size"],
+      ["1765064519883-651c506ec70d", "Pruning a large tree from the harness"],
+      ["1754321871548-61bdbc6f1506", "Trimming branches up high"],
+      ["1765064520296-1e56ebb82e17", "Thinning a heavy canopy"],
+      ["1626828476637-5bd713ef9f22", "Climbing in for a careful removal"],
+      ["1765064520253-379fff8eee9e", "Shaping a mature tree"],
     ].map(([id, alt]) => ({ src: unsplash(id, 900), alt })),
     jobs: ["Tree removal", "Trimming", "Storm damage", "Stump grinding"],
     sizes: ["Small (under 20 ft)", "Medium (20–40 ft)", "Large (40 ft+)", "Several trees"],
@@ -72,14 +72,13 @@ export const TRADE = {
     ] as [string, string][],
   },
   concrete: {
-    hero: ["L3jkxfr-MnA", "PdJL3BbMjeg", "nZZfP9QiQ6w"].map((id) => unsplash(id)),
+    hero: ["1685464196387-854858ce0f4f", "1685464196332-ed9c9da28d9a", "1574757987642-5755f0839101"].map((id) => unsplash(id)),
     gallery: [
-      ["L3jkxfr-MnA", "Placing concrete for a new slab"],
-      ["PdJL3BbMjeg", "Pouring with the right equipment"],
-      ["rnqRdfYyywM", "A finished, level slab"],
-      ["nZZfP9QiQ6w", "Hand-finishing the surface"],
-      ["TtX79Vkm8gs", "Pouring a new path"],
-      ["YbWBs64I0cI", "On the job, rain or shine"],
+      ["1685464196387-854858ce0f4f", "Placing concrete for a new slab"],
+      ["1685464196332-ed9c9da28d9a", "Pouring with the right equipment"],
+      ["1574757987642-5755f0839101", "Pouring a new path"],
+      ["1685464197644-41d9b07e1e73", "Spreading and leveling the pour"],
+      ["1685464197144-790d716b8649", "Finishing work on site"],
     ].map(([id, alt]) => ({ src: unsplash(id, 900), alt })),
     jobs: ["Driveway", "Patio", "Sidewalk / steps", "Garage floor / slab"],
     sizes: ["Small repair", "1-car size", "2-car size", "Big project"],
