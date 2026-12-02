@@ -8,8 +8,15 @@ export function generateStaticParams() {
 
 export async function generateMetadata({ params }: { params: Promise<{ slug: string }> }): Promise<Metadata> {
   const s = getSite((await params).slug);
+  const title = s ? `${s.business} | ${s.city}` : "Website preview";
+  const description = s
+    ? `${s.business}: ${s.rating.toFixed(1)}★ from ${s.reviews} Google reviews. Free estimates in ${s.city} and nearby. (Website preview)`
+    : "Website preview";
   return {
-    title: s ? `${s.business} | ${s.city} (website preview)` : "Website preview",
+    title,
+    description,
+    openGraph: { title, description },
+    twitter: { card: "summary", title, description },
     // A private preview, not their official site: keep it out of search engines.
     robots: { index: false, follow: false },
   };
