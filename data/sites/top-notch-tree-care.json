@@ -1,0 +1,52 @@
+{
+  "slug": "top-notch-tree-care",
+  "business": "Top Notch Tree Care",
+  "trade": "tree",
+  "city": "Des Moines, IA",
+  "phone": "+15152051474",
+  "rating": 4.8,
+  "reviews": 169,
+  "owner": "Rod",
+  "tagline": "Big trees down. Yard left spotless.",
+  "services": [
+    {
+      "name": "Tree removal",
+      "text": "Safe removal of large, dead or leaning trees, even in tight backyards and near houses, fences and power lines."
+    },
+    {
+      "name": "Trimming & pruning",
+      "text": "Healthier, better-looking trees, with branches cleared off roofs, driveways and power lines."
+    },
+    {
+      "name": "Storm damage & emergencies",
+      "text": "Fallen trees and broken limbs handled fast, so your home and family are safe again."
+    },
+    {
+      "name": "Stump grinding",
+      "text": "Stumps ground down so you can reseed, plant or build."
+    },
+    {
+      "name": "Full cleanup & hauling",
+      "text": "Every branch and log hauled away. Your yard is left clean."
+    }
+  ],
+  "strengths": [
+    "Same-day help when a storm drops a tree on your house",
+    "Careful work next to decks, fences and homes",
+    "Prices often lower than other quotes",
+    "The owner works right alongside the crew"
+  ],
+  "areas": [
+    "Des Moines",
+    "West Des Moines",
+    "Urbandale",
+    "Ankeny",
+    "Johnston",
+    "Clive",
+    "Altoona",
+    "Pleasant Hill",
+    "Waukee",
+    "Norwalk"
+  ],
+  "created": "2026-12-02"
+}

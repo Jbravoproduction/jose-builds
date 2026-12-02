@@ -1,0 +1,58 @@
+{
+  "slug": "midwest-concrete-construction",
+  "business": "Midwest Concrete Construction & Paving",
+  "trade": "concrete",
+  "city": "Indianola, IA",
+  "phone": "+15157837233",
+  "rating": 5.0,
+  "reviews": 27,
+  "owner": "Spencer",
+  "tagline": "Same-day quotes. Work that speaks for itself.",
+  "services": [
+    {
+      "name": "Driveways",
+      "text": "Tear-out and replacement, extensions and new two-car driveways, poured to last through Iowa winters."
+    },
+    {
+      "name": "Patios",
+      "text": "New patios and backyard spaces, plain or stamped, ready for summer."
+    },
+    {
+      "name": "Sidewalks & steps",
+      "text": "Front steps, stoops and walkways replaced so they're safe and look sharp."
+    },
+    {
+      "name": "Garage floors & slabs",
+      "text": "Garage floors, shed and shop slabs poured flat and strong."
+    },
+    {
+      "name": "Drainage fixes",
+      "text": "Concrete sloped the right way so rain runs away from your foundation."
+    },
+    {
+      "name": "Stamped & colored concrete",
+      "text": "Natural-rock stamped patios, walkways and steps."
+    },
+    {
+      "name": "Commercial repair",
+      "text": "Fast commercial concrete repairs scheduled around your business hours."
+    }
+  ],
+  "strengths": [
+    "Quotes the same day you call",
+    "Patios, walkways and steps done in about 2 days",
+    "Steps in when another contractor leaves you stuck",
+    "Residential and commercial work"
+  ],
+  "areas": [
+    "Indianola",
+    "Norwalk",
+    "Carlisle",
+    "Des Moines",
+    "West Des Moines",
+    "Pleasant Hill",
+    "Ankeny"
+  ],
+  "hours": "Mon\u2013Fri, 7 AM\u20139 PM",
+  "created": "2026-12-02"
+}

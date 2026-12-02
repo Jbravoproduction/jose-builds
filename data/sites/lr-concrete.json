@@ -1,0 +1,52 @@
+{
+  "slug": "lr-concrete",
+  "business": "LR Concrete",
+  "trade": "concrete",
+  "city": "Des Moines, IA",
+  "phone": "+15154145863",
+  "rating": 5.0,
+  "reviews": 28,
+  "owner": "Lorenzo",
+  "tagline": "Old concrete out, new concrete in, in a day.",
+  "services": [
+    {
+      "name": "Driveways",
+      "text": "Tear-out and replacement, extensions and new two-car driveways, poured to last through Iowa winters."
+    },
+    {
+      "name": "Patios",
+      "text": "New patios and backyard spaces, plain or stamped, ready for summer."
+    },
+    {
+      "name": "Sidewalks & steps",
+      "text": "Front steps, stoops and walkways replaced so they're safe and look sharp."
+    },
+    {
+      "name": "Garage floors & slabs",
+      "text": "Garage floors, shed and shop slabs poured flat and strong."
+    },
+    {
+      "name": "Drainage fixes",
+      "text": "Concrete sloped the right way so rain runs away from your foundation."
+    }
+  ],
+  "strengths": [
+    "Tear-out and new pour often in one day",
+    "Job site cleaned up every evening",
+    "Listens to exactly what you want",
+    "Goes above and beyond for customers"
+  ],
+  "areas": [
+    "Des Moines",
+    "West Des Moines",
+    "Urbandale",
+    "Ankeny",
+    "Johnston",
+    "Clive",
+    "Altoona",
+    "Pleasant Hill",
+    "Waukee",
+    "Norwalk"
+  ],
+  "created": "2026-12-02"
+}

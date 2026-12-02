@@ -1,0 +1,54 @@
+{
+  "slug": "iowa-total-concrete",
+  "business": "Iowa Total Concrete",
+  "trade": "concrete",
+  "city": "Indianola, IA",
+  "phone": "+15156572183",
+  "rating": 5.0,
+  "reviews": 26,
+  "owner": "Ricardo",
+  "tagline": "Stamped patios and pool decks people stop to look at.",
+  "services": [
+    {
+      "name": "Driveways",
+      "text": "Tear-out and replacement, extensions and new two-car driveways, poured to last through Iowa winters."
+    },
+    {
+      "name": "Patios",
+      "text": "New patios and backyard spaces, plain or stamped, ready for summer."
+    },
+    {
+      "name": "Sidewalks & steps",
+      "text": "Front steps, stoops and walkways replaced so they're safe and look sharp."
+    },
+    {
+      "name": "Garage floors & slabs",
+      "text": "Garage floors, shed and shop slabs poured flat and strong."
+    },
+    {
+      "name": "Drainage fixes",
+      "text": "Concrete sloped the right way so rain runs away from your foundation."
+    },
+    {
+      "name": "Stamped & decorative concrete",
+      "text": "Stamped pool decks, patios and porches with the look of stone."
+    }
+  ],
+  "strengths": [
+    "Beautiful stamped concrete work",
+    "Unusually clean, tidy job sites",
+    "Careful with your flowers and property",
+    "Finishes on the timeline promised"
+  ],
+  "areas": [
+    "Indianola",
+    "Norwalk",
+    "Carlisle",
+    "Des Moines",
+    "West Des Moines",
+    "Pleasant Hill",
+    "Ankeny"
+  ],
+  "hours": "Mon\u2013Fri, 7 AM\u20135 PM",
+  "created": "2026-12-02"
+}

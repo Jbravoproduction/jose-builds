@@ -1,0 +1,56 @@
+{
+  "slug": "kingdom-tree-service",
+  "business": "Kingdom Tree Service",
+  "trade": "tree",
+  "city": "Urbandale, IA",
+  "phone": "+15155675543",
+  "rating": 5.0,
+  "reviews": 59,
+  "owner": "John",
+  "tagline": "Fallen tree? We're there today.",
+  "services": [
+    {
+      "name": "Tree removal",
+      "text": "Safe removal of large, dead or leaning trees, even in tight backyards and near houses, fences and power lines."
+    },
+    {
+      "name": "Trimming & pruning",
+      "text": "Healthier, better-looking trees, with branches cleared off roofs, driveways and power lines."
+    },
+    {
+      "name": "Storm damage & emergencies",
+      "text": "Fallen trees and broken limbs handled fast, so your home and family are safe again."
+    },
+    {
+      "name": "Stump grinding",
+      "text": "Stumps ground down so you can reseed, plant or build."
+    },
+    {
+      "name": "Full cleanup & hauling",
+      "text": "Every branch and log hauled away. Your yard is left clean."
+    },
+    {
+      "name": "Firewood & mulch",
+      "text": "Seasoned firewood for your stove and mulch for your gardens."
+    }
+  ],
+  "strengths": [
+    "Same-day response for fallen trees",
+    "Helps you with your insurance claim",
+    "Careful around gardens and flower beds",
+    "Honest advice about which trees can be saved"
+  ],
+  "areas": [
+    "Des Moines",
+    "West Des Moines",
+    "Urbandale",
+    "Ankeny",
+    "Johnston",
+    "Clive",
+    "Altoona",
+    "Pleasant Hill",
+    "Waukee",
+    "Norwalk"
+  ],
+  "created": "2026-12-02"
+}

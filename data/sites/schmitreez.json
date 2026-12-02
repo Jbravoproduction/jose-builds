@@ -1,0 +1,50 @@
+{
+  "slug": "schmitreez",
+  "business": "SchmiTreez",
+  "trade": "tree",
+  "city": "Norwalk, IA",
+  "phone": "+15157093788",
+  "rating": 5.0,
+  "reviews": 267,
+  "owner": "Aaron",
+  "tagline": "The crew you call for the tough trees.",
+  "services": [
+    {
+      "name": "Tree removal",
+      "text": "Safe removal of large, dead or leaning trees, even in tight backyards and near houses, fences and power lines."
+    },
+    {
+      "name": "Trimming & pruning",
+      "text": "Healthier, better-looking trees, with branches cleared off roofs, driveways and power lines."
+    },
+    {
+      "name": "Storm damage & emergencies",
+      "text": "Fallen trees and broken limbs handled fast, so your home and family are safe again."
+    },
+    {
+      "name": "Stump grinding",
+      "text": "Stumps ground down so you can reseed, plant or build."
+    },
+    {
+      "name": "Full cleanup & hauling",
+      "text": "Every branch and log hauled away. Your yard is left clean."
+    }
+  ],
+  "strengths": [
+    "Handles dangerous and storm-damaged trees safely",
+    "Fast help when a tree comes down",
+    "Doesn't stop until you're satisfied",
+    "Great value for the work"
+  ],
+  "areas": [
+    "Norwalk",
+    "Des Moines",
+    "West Des Moines",
+    "Indianola",
+    "Carlisle",
+    "Cumming",
+    "Pleasant Hill",
+    "Urbandale"
+  ],
+  "created": "2026-12-02"
+}

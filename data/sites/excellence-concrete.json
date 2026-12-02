@@ -1,0 +1,56 @@
+{
+  "slug": "excellence-concrete",
+  "business": "Excellence Concrete",
+  "trade": "concrete",
+  "city": "Des Moines, IA",
+  "phone": "+15157799224",
+  "rating": 5.0,
+  "reviews": 31,
+  "owner": "Jose",
+  "tagline": "Driveways and patios done fast, done right.",
+  "services": [
+    {
+      "name": "Driveways",
+      "text": "Tear-out and replacement, extensions and new two-car driveways, poured to last through Iowa winters."
+    },
+    {
+      "name": "Patios",
+      "text": "New patios and backyard spaces, plain or stamped, ready for summer."
+    },
+    {
+      "name": "Sidewalks & steps",
+      "text": "Front steps, stoops and walkways replaced so they're safe and look sharp."
+    },
+    {
+      "name": "Garage floors & slabs",
+      "text": "Garage floors, shed and shop slabs poured flat and strong."
+    },
+    {
+      "name": "Drainage fixes",
+      "text": "Concrete sloped the right way so rain runs away from your foundation."
+    },
+    {
+      "name": "Porches & retaining walls",
+      "text": "Porch repairs and retaining walls built to hold up for decades."
+    }
+  ],
+  "strengths": [
+    "Many jobs finished in a single day",
+    "Water drains away from your home the right way",
+    "Affordable rates that beat other bids",
+    "Friendly crew that shows up early"
+  ],
+  "areas": [
+    "Des Moines",
+    "West Des Moines",
+    "Urbandale",
+    "Ankeny",
+    "Johnston",
+    "Clive",
+    "Altoona",
+    "Pleasant Hill",
+    "Waukee",
+    "Norwalk"
+  ],
+  "created": "2026-12-02"
+}

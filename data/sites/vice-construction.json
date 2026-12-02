@@ -1,0 +1,58 @@
+{
+  "slug": "vice-construction",
+  "business": "Vice Construction",
+  "trade": "concrete",
+  "city": "Indianola, IA",
+  "phone": "+15159625914",
+  "rating": 4.9,
+  "reviews": 33,
+  "owner": "Jake",
+  "tagline": "Concrete, grading and dirt work, start to finish.",
+  "services": [
+    {
+      "name": "Driveways",
+      "text": "Tear-out and replacement, extensions and new two-car driveways, poured to last through Iowa winters."
+    },
+    {
+      "name": "Patios",
+      "text": "New patios and backyard spaces, plain or stamped, ready for summer."
+    },
+    {
+      "name": "Sidewalks & steps",
+      "text": "Front steps, stoops and walkways replaced so they're safe and look sharp."
+    },
+    {
+      "name": "Garage floors & slabs",
+      "text": "Garage floors, shed and shop slabs poured flat and strong."
+    },
+    {
+      "name": "Drainage fixes",
+      "text": "Concrete sloped the right way so rain runs away from your foundation."
+    },
+    {
+      "name": "Grading & site prep",
+      "text": "Lots graded before and after your build so everything sits and drains right."
+    },
+    {
+      "name": "Trucking & clearing",
+      "text": "Hauling and land clearing for bigger residential projects."
+    }
+  ],
+  "strengths": [
+    "Long driveways and big residential jobs",
+    "Grading and concrete from one crew",
+    "Professional, respectful crews",
+    "Fair pricing and great communication"
+  ],
+  "areas": [
+    "Indianola",
+    "Norwalk",
+    "Carlisle",
+    "Des Moines",
+    "West Des Moines",
+    "Pleasant Hill",
+    "Ankeny"
+  ],
+  "hours": "Mon\u2013Fri, 8 AM\u20133 PM",
+  "created": "2026-12-02"
+}
