@@ -1,0 +1,48 @@
+{
+  "slug": "ag-outdoors",
+  "business": "AG Outdoors",
+  "trade": "tree",
+  "city": "Ankeny, IA",
+  "phone": "+15157451602",
+  "rating": 5.0,
+  "reviews": 29,
+  "tagline": "Tree work done fast, done right, and cleaned up the same day.",
+  "services": [
+    {
+      "name": "Tree removal",
+      "text": "Dead, damaged or unwanted trees taken down safely, big jobs often finished in a single day."
+    },
+    {
+      "name": "Trimming & shaping",
+      "text": "Pruning and shaping that keeps your trees healthy and your yard looking sharp."
+    },
+    {
+      "name": "Stump grinding",
+      "text": "Leftover stumps ground down so you can mow, plant or build right over the spot."
+    },
+    {
+      "name": "Storm damage cleanup",
+      "text": "Fast help clearing fallen trees and broken limbs after Iowa storms."
+    },
+    {
+      "name": "Land & yard clearing",
+      "text": "Brush, limbs and overgrowth cleared out to open up your property."
+    }
+  ],
+  "strengths": [
+    "Quick replies and clear communication",
+    "Shows up and finishes when promised",
+    "Leaves the yard spotless",
+    "Quality work at a fair price"
+  ],
+  "areas": [
+    "Ankeny",
+    "Altoona",
+    "Des Moines",
+    "West Des Moines",
+    "Bondurant",
+    "Johnston"
+  ],
+  "hours": "Mon–Fri 7:30 AM–8 PM, Sat 7:30 AM–5 PM",
+  "created": "2026-12-03"
+}

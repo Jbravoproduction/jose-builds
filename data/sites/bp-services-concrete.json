@@ -1,0 +1,49 @@
+{
+  "slug": "bp-services-concrete",
+  "business": "B&P Services LLC",
+  "trade": "concrete",
+  "city": "Olathe, KS",
+  "phone": "+19132447299",
+  "rating": 4.9,
+  "reviews": 57,
+  "owner": "Brian",
+  "tagline": "Family-run concrete work with an eye for the finish.",
+  "services": [
+    {
+      "name": "Driveways",
+      "text": "New driveways, approaches and long circle drives, poured to last."
+    },
+    {
+      "name": "Patios",
+      "text": "Plain or stamped patios that make your backyard usable all season."
+    },
+    {
+      "name": "Sidewalks",
+      "text": "Walkways and sidewalks replaced so they're safe and look clean."
+    },
+    {
+      "name": "Garage floors & slabs",
+      "text": "Flat, strong slabs for garages, sheds and shops."
+    },
+    {
+      "name": "Tear-out & retaining walls",
+      "text": "Old concrete removed and retaining walls built, with edges backfilled when done."
+    }
+  ],
+  "strengths": [
+    "Clear, prompt bids at a fair price",
+    "Great communication from start to finish",
+    "Careful finishing and attention to detail",
+    "Repeat customers keep coming back"
+  ],
+  "areas": [
+    "Olathe",
+    "Overland Park",
+    "Lenexa",
+    "Shawnee",
+    "Gardner",
+    "Kansas City"
+  ],
+  "hours": "Mon–Fri, 8 AM–6 PM",
+  "created": "2026-12-03"
+}

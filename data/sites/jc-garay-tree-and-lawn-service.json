@@ -1,0 +1,49 @@
+{
+  "slug": "jc-garay-tree-and-lawn-service",
+  "business": "JC Garay Tree and Lawn Service",
+  "trade": "tree",
+  "city": "Kansas City, MO",
+  "phone": "+18164231387",
+  "rating": 5.0,
+  "reviews": 297,
+  "tagline": "Big trees, fair prices, and a crew that actually answers the phone.",
+  "services": [
+    {
+      "name": "Tree removal",
+      "text": "Large oaks, maples and elms removed safely, even in tight or hard-to-reach spots."
+    },
+    {
+      "name": "Trimming & deadwood",
+      "text": "Dead and overgrown limbs cut back to protect your home and help the tree thrive."
+    },
+    {
+      "name": "Stump grinding",
+      "text": "Stumps ground out so your lawn is clean and level again."
+    },
+    {
+      "name": "Lawn care & landscaping",
+      "text": "Mowing, cleanups and landscaping to keep your whole yard in shape."
+    },
+    {
+      "name": "Cleanup & firewood",
+      "text": "Debris hauled away, and logs cut and stacked as firewood if you want them."
+    }
+  ],
+  "strengths": [
+    "Fast estimates, often next-day scheduling",
+    "Fair, affordable pricing",
+    "Punctual, professional crew",
+    "Thorough cleanup every time"
+  ],
+  "areas": [
+    "Kansas City, MO",
+    "Kansas City, KS",
+    "Overland Park",
+    "Olathe",
+    "Leawood",
+    "Prairie Village",
+    "Independence",
+    "Liberty"
+  ],
+  "created": "2026-12-03"
+}

@@ -1,0 +1,49 @@
+{
+  "slug": "kc-tree-service",
+  "business": "KC Tree Service",
+  "trade": "tree",
+  "city": "Kansas City, MO",
+  "phone": "+18166065775",
+  "rating": 4.9,
+  "reviews": 70,
+  "owner": "Alex",
+  "tagline": "Quick quotes and same-day help when a tree can't wait.",
+  "services": [
+    {
+      "name": "Emergency storm removal",
+      "text": "Fallen and storm-damaged trees cleared fast when you need help now."
+    },
+    {
+      "name": "Tree removal",
+      "text": "Large and leaning trees, even ones right next to the house, taken down safely."
+    },
+    {
+      "name": "Tree trimming",
+      "text": "Branches cut back to keep your trees healthy and your property safe."
+    },
+    {
+      "name": "Roof & line clearing",
+      "text": "Limbs cleared off roofs and away from power lines."
+    },
+    {
+      "name": "Cleanup & wood stacking",
+      "text": "Debris hauled off and wood stacked so you're left with a clean yard."
+    }
+  ],
+  "strengths": [
+    "Comes out quickly to give a quote",
+    "Same-day or next-day service",
+    "Fair, reasonable pricing",
+    "Safe, efficient, professional crew"
+  ],
+  "areas": [
+    "Kansas City",
+    "Raytown",
+    "Independence",
+    "Gladstone",
+    "Grandview",
+    "North Kansas City"
+  ],
+  "hours": "Mon–Fri, 9 AM–5 PM",
+  "created": "2026-12-03"
+}

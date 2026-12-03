@@ -1,0 +1,49 @@
+{
+  "slug": "kingdom-tree-kc",
+  "business": "Kingdom Tree",
+  "trade": "tree",
+  "city": "Kansas City, MO",
+  "phone": "+18168889475",
+  "rating": 4.9,
+  "reviews": 48,
+  "tagline": "Hard-working tree care across the KC metro, both sides of State Line.",
+  "services": [
+    {
+      "name": "Tree trimming & thinning",
+      "text": "Trimming and thinning that lets light in and keeps trees strong."
+    },
+    {
+      "name": "Tree removal",
+      "text": "Large and dead trees removed carefully, with your lawn protected."
+    },
+    {
+      "name": "Stump grinding",
+      "text": "Stumps ground down so you get your yard back."
+    },
+    {
+      "name": "Brush & bush removal",
+      "text": "Overgrown bushes and dead limbs cleared out."
+    },
+    {
+      "name": "Hauling & cleanup",
+      "text": "Debris hauled away and wood stacked on request."
+    }
+  ],
+  "strengths": [
+    "Quick quotes at prices that beat the competition",
+    "On time and flexible with scheduling",
+    "Skilled crew with good equipment",
+    "Thorough cleanup that protects your lawn"
+  ],
+  "areas": [
+    "Kansas City",
+    "Overland Park",
+    "Olathe",
+    "Lee's Summit",
+    "Independence",
+    "Blue Springs",
+    "Liberty",
+    "Shawnee"
+  ],
+  "created": "2026-12-03"
+}
