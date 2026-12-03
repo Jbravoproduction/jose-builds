@@ -1,0 +1,26 @@
+{
+  "slug": "northwest-dental-associates",
+  "business": "Northwest Dental Associates",
+  "city": "Omaha, NE",
+  "kind": "cosmetic dental practice",
+  "receptionist": "Grace",
+  "hours": "Monday to Thursday 8 AM to 5 PM, closed Friday through Sunday",
+  "treatments": [
+    "Porcelain and composite veneers",
+    "Teeth whitening",
+    "Clear aligners",
+    "Dental implants",
+    "Crowns and bridges",
+    "Dentures",
+    "Dental sleep medicine"
+  ],
+  "pricing": "Pricing depends on each patient's goals and is confirmed at a consultation.",
+  "notes": "In-house Dental Savings Plan for patients without insurance. Flexible monthly payment options. Single office at 5200 N. 91st Ave, Omaha.",
+  "tries": [
+    "\"How much do veneers cost?\"",
+    "\"Do you have a plan if I don't have insurance?\"",
+    "\"Can I come in on a Friday?\""
+  ],
+  "color": "#3e7c8c",
+  "created": "2026-12-03"
+}

@@ -1,0 +1,29 @@
+{
+  "slug": "allure-health-and-med-spa",
+  "business": "Allure Health & Med Spa",
+  "city": "Omaha, NE",
+  "kind": "med spa",
+  "owner": "Hilary Muhle, APRN, WHNP-BC",
+  "receptionist": "Chloe",
+  "hours": "Monday, Tuesday and Thursday 8:30 AM to 5:30 PM, Wednesday 9:30 AM to 6:30 PM, Friday 8:30 AM to 1 PM, closed Saturday and Sunday",
+  "treatments": [
+    "Botox and Dysport",
+    "Fillers (Juvederm, Volux, Sculptra, SkinVive)",
+    "HALO laser",
+    "BBL",
+    "Laser hair removal",
+    "HydraFacial and DiamondGlow",
+    "Microneedling",
+    "Bioidentical hormones and pellets",
+    "Medical weight loss"
+  ],
+  "pricing": "Pricing depends on each patient's goals and is confirmed at a consultation.",
+  "notes": "'Allure Beauty Bank VIP' program. Payment plans through Cherry. Gift cards. Second location in Columbus, NE. Online booking through Boulevard.",
+  "tries": [
+    "\"What is the Beauty Bank VIP program?\"",
+    "\"Can I get in Friday afternoon?\"",
+    "\"What's the difference between HALO and BBL?\""
+  ],
+  "color": "#b48a9a",
+  "created": "2026-12-03"
+}

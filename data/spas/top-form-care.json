@@ -1,0 +1,28 @@
+{
+  "slug": "top-form-care",
+  "business": "Top Form Care",
+  "city": "Papillion, NE",
+  "kind": "wellness clinic",
+  "owner": "Angela Vogel, APRN",
+  "receptionist": "Ava",
+  "hours": "Monday, Tuesday and Thursday 8 AM to 5 PM, Wednesday 10 AM to 6 PM, Friday 8 AM to 3 PM, Saturday by appointment, closed Sunday",
+  "treatments": [
+    "GLP-1 medical weight loss (semaglutide and tirzepatide)",
+    "Phentermine program",
+    "Women's hormone health",
+    "Men's health and testosterone",
+    "Peptide therapy",
+    "IV hydration and wellness injections",
+    "Emsculpt Neo and Emsella",
+    "Fourth Trimester postpartum program"
+  ],
+  "pricing": "The LoseIt! Continuous Care membership is $75 a month plus medication, with a 3-month minimum. The initial weight loss consult is $200 (a $50 scheduling deposit goes toward it), the in-office lab panel is $125, women's hormone consults are $250 and men's are $200.",
+  "notes": "Prepay discounts of 5%, 10% and 15% for 3, 6 and 12 months. Members get 2 B12 shots a month, a Tri-Immune shot, 10% off IV and 20% off retail. Flex Care pay-as-you-go option. Cherry payment plans. Saturday appointments at the Elkhorn location inside West O Glow.",
+  "tries": [
+    "\"How much is the weight loss program per month?\"",
+    "\"Do you take Saturday appointments?\"",
+    "\"What's included in the membership?\""
+  ],
+  "color": "#3e6a8a",
+  "created": "2026-12-03"
+}

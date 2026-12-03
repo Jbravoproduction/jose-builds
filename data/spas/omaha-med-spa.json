@@ -1,0 +1,28 @@
+{
+  "slug": "omaha-med-spa",
+  "business": "Omaha Med Spa",
+  "city": "Omaha, NE",
+  "kind": "med spa",
+  "receptionist": "Ava",
+  "hours": "Monday and Friday 8 AM to 4 PM, Tuesday to Thursday 10 AM to 6 PM, closed Saturday and Sunday",
+  "treatments": [
+    "Botox, Jeuveau and Dysport",
+    "Dermal fillers including Evolysse",
+    "SkinVive",
+    "Morpheus8 RF microneedling",
+    "SkinPen with PRP",
+    "IPL and LaseMD",
+    "EvolveX body contouring",
+    "Spider vein sclerotherapy",
+    "The OWL Diet GLP-1 weight loss"
+  ],
+  "pricing": "Botox is $13.50 per unit ($12.50 cash or in your birthday month), Jeuveau is $11 per unit ($10), Dysport is $4 per unit ($3.75), and a lip flip is $100. Other treatments are priced at a consultation.",
+  "notes": "Free aesthetic consultation. Cash and birthday-month discounts. 10% off membership. Monthly specials. Financing available. Pro-Nox for comfort. Founded by Dr. Carter Abbott and serving Omaha for 20 years.",
+  "tries": [
+    "\"How much is Botox per unit?\"",
+    "\"Can I book a free consultation?\"",
+    "\"What is Morpheus8?\""
+  ],
+  "color": "#1f4f55",
+  "created": "2026-12-03"
+}

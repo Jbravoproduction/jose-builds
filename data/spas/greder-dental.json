@@ -1,0 +1,28 @@
+{
+  "slug": "greder-dental",
+  "business": "Greder Dental",
+  "city": "Omaha, NE",
+  "kind": "implant dental practice",
+  "receptionist": "Chloe",
+  "hours": "Monday to Wednesday 7 AM to 4 PM, Thursday 7 AM to 2 PM, Friday emergencies only, closed Saturday and Sunday",
+  "treatments": [
+    "Dental implants (traditional, mini and same-day)",
+    "All-on-4 implants",
+    "Implant-supported dentures",
+    "Porcelain veneers",
+    "Lumineers",
+    "Smile makeovers",
+    "Invisalign",
+    "Teeth whitening",
+    "Same-day CEREC crowns"
+  ],
+  "pricing": "Pricing depends on each patient's goals and is confirmed at a consultation.",
+  "notes": "Serving Omaha since 1970. Dr. Jennifer Greder does the entire implant process on-site. Financing and payment plans available. Accepts most insurance. Located at 9202 W Dodge Rd, Suite 201.",
+  "tries": [
+    "\"Do you do All-on-4?\"",
+    "\"Can I finance implants?\"",
+    "\"Are same-day implants an option for me?\""
+  ],
+  "color": "#2f5d7c",
+  "created": "2026-12-03"
+}

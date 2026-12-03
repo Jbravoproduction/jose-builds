@@ -1,0 +1,29 @@
+{
+  "slug": "harmony-med-spa",
+  "business": "Harmony Med Spa",
+  "city": "Omaha, NE",
+  "kind": "med spa",
+  "owner": "Heidi O'Connell, APRN, and Dr. Tamara Doehner, MD",
+  "receptionist": "Grace",
+  "hours": "Monday to Friday 9 AM to 5 PM, closed Saturday and Sunday",
+  "treatments": [
+    "Botox and Dysport",
+    "Juvederm fillers",
+    "Kybella",
+    "Pixel 8 RF microneedling",
+    "Spectrum laser",
+    "Exosomes",
+    "Emsculpt NEO",
+    "Emsella",
+    "Hormone replacement therapy"
+  ],
+  "pricing": "Pricing depends on each patient's goals and is confirmed at a consultation.",
+  "notes": "Complimentary virtual consultation. 'Get To Goal' weight loss program. Payment plans available. Monthly specials by email. Two locations: Aksarben Village and Legacy (inside Opal).",
+  "tries": [
+    "\"Is the virtual consultation free?\"",
+    "\"Which location is closer to Legacy?\"",
+    "\"How does Emsculpt NEO work?\""
+  ],
+  "color": "#8fa89b",
+  "created": "2026-12-03"
+}

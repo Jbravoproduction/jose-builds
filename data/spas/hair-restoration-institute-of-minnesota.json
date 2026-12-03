@@ -1,0 +1,26 @@
+{
+  "slug": "hair-restoration-institute-of-minnesota",
+  "business": "Hair Restoration Institute of Minnesota",
+  "city": "Bloomington, MN",
+  "kind": "hair restoration clinic",
+  "receptionist": "Sophia",
+  "hours": "Monday to Friday 9 AM to 5 PM, Saturday 9 AM to 4 PM, closed Sunday",
+  "treatments": [
+    "FUE hair transplant",
+    "FUT hair transplant",
+    "Eyebrow and beard transplants",
+    "PRP and growth factor therapy",
+    "Low-level laser therapy",
+    "Scalp micropigmentation",
+    "Non-surgical hair systems"
+  ],
+  "pricing": "PRP and growth factor packages start from $46 a month with financing. Hair transplant pricing depends on each patient's goals and is confirmed at a free consultation.",
+  "notes": "Free in-person consultation with no obligation. Financing through Cherry, PatientFi and CareCredit. 'Hair by Air' program for out-of-town patients with a travel voucher and hotel. Star Tribune Readers' Choice 2023 Gold. Medical director Dr. Gary Petrus.",
+  "tries": [
+    "\"Is the consultation really free?\"",
+    "\"How much does a hair transplant cost per month?\"",
+    "\"What's the difference between FUE and FUT?\""
+  ],
+  "color": "#2b5f75",
+  "created": "2026-12-03"
+}

@@ -1,0 +1,29 @@
+{
+  "slug": "simply-bliss-med-spa-and-wellness",
+  "business": "Simply Bliss Med Spa and Wellness",
+  "city": "Omaha, NE",
+  "kind": "med spa",
+  "owner": "Amy Hunt, RN",
+  "receptionist": "Sophia",
+  "hours": "Monday to Thursday 9 AM to 6 PM, Friday 9 AM to 1 PM, closed Saturday and Sunday",
+  "treatments": [
+    "Botox, Daxxify, Dysport and Jeuveau",
+    "Dermal fillers (Juvederm, Restylane, RHA, Evolysse)",
+    "Sculptra",
+    "Pico laser facial",
+    "Laser hair and tattoo removal",
+    "Microneedling",
+    "VI Peel",
+    "PRP hair restoration",
+    "GLP-1 medical weight loss"
+  ],
+  "pricing": "Current holiday specials: a full syringe of filler is $575, Sculptra is $675 per vial, 100 units of Jeuveau is $935, and full-face microneedling with PDGF is $500. Other pricing is confirmed at a consultation.",
+  "notes": "Founded by Amy Hunt, RN, with 16+ years of experience. Holiday specials are paid at booking and can be used through July 1, 2027, including buy 2 get 1 free filler. Alle payment plans. Their own Skin Bliss Organics skincare line. Quarterly satellite days in Wauneta and Kearney, NE.",
+  "tries": [
+    "\"Is the filler holiday special still available?\"",
+    "\"Can I come in on a Friday afternoon?\"",
+    "\"Do you do GLP-1 weight loss?\""
+  ],
+  "color": "#c9a9a6",
+  "created": "2026-12-03"
+}

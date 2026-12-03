@@ -1,0 +1,28 @@
+{
+  "slug": "elite-aesthetics-by-jackie",
+  "business": "Elite Aesthetics by Jackie",
+  "city": "Elkhorn, NE",
+  "kind": "med spa",
+  "owner": "Jackie Arrick, APRN-NP",
+  "receptionist": "Mia",
+  "hours": "Monday and Wednesday 9 AM to 6 PM, Tuesday, Thursday and Friday 9 AM to 5 PM, closed Saturday and Sunday",
+  "treatments": [
+    "Botox",
+    "Lip and cheek filler",
+    "Sculptra and biostimulators",
+    "CoolPeel CO2 laser",
+    "Microneedling",
+    "Chemical peels",
+    "GLP-1 weight loss",
+    "Women's and men's hormone therapy"
+  ],
+  "pricing": "Pricing depends on each patient's goals and is confirmed at a consultation.",
+  "notes": "$25 off your first treatment. Cherry payment plans. Memberships offered. Gift cards. Online booking available.",
+  "tries": [
+    "\"Do you offer $25 off for new clients?\"",
+    "\"What is CoolPeel?\"",
+    "\"Do you have Saturday appointments?\""
+  ],
+  "color": "#c9ad9a",
+  "created": "2026-12-03"
+}
