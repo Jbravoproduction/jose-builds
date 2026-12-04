@@ -1,0 +1,28 @@
+{
+  "slug": "neighborhood-wellness-clinic-and-medical-spa",
+  "business": "Neighborhood Wellness Clinic & Medical Spa",
+  "city": "New Braunfels, TX",
+  "kind": "wellness clinic",
+  "receptionist": "Mia",
+  "hours": "New Braunfels: Monday to Thursday 8 AM to 5 PM, Friday 8 AM to 3 PM, Saturday aesthetics by appointment, closed Sunday",
+  "treatments": [
+    "Semaglutide and tirzepatide weight loss",
+    "Hormone therapy and TRT",
+    "IV therapy",
+    "Botox, Dysport and fillers",
+    "CO2 resurfacing",
+    "XERF and LaseMD Ultra (K-LUXE)",
+    "truSculpt and SculpSure",
+    "Laser hair removal",
+    "Keralase hair restoration"
+  ],
+  "pricing": "Pricing depends on each patient's goals and is confirmed at a consultation.",
+  "notes": "Family-owned with two locations: New Braunfels (1551 N Walnut Ave) and Schertz (6051 FM 3009). Monthly Neighborhood Aesthetic Club membership.",
+  "tries": [
+    "\"How does your semaglutide program work?\"",
+    "\"What is K-LUXE?\"",
+    "\"Can I come in on a Saturday?\""
+  ],
+  "color": "#5e8c7f",
+  "created": "2026-12-04"
+}

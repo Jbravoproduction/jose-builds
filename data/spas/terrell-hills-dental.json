@@ -1,0 +1,27 @@
+{
+  "slug": "terrell-hills-dental",
+  "business": "Terrell Hills Dental",
+  "city": "San Antonio, TX",
+  "kind": "implant dental practice",
+  "receptionist": "Grace",
+  "hours": "Monday to Thursday 8 AM to 5 PM, Friday 8 AM to 12 PM, closed Saturday and Sunday",
+  "treatments": [
+    "Dental implants",
+    "All-on-X / Teeth in a Day",
+    "Porcelain veneers",
+    "Lumineers",
+    "Smile makeovers",
+    "Invisalign",
+    "Bonding",
+    "Teeth whitening"
+  ],
+  "pricing": "Pricing depends on each patient's goals and is confirmed at a consultation. Financing up to $25,000 is available.",
+  "notes": "Privately owned practice with three doctors. Implants placed and restored in-house with 3D guided surgery and an on-site lab. Financing through CareCredit, Alphaeon, Cherry and Sunbit. Sedation options including nitrous, oral and IV. English and Spanish spoken.",
+  "tries": [
+    "\"How does Teeth in a Day work?\"",
+    "\"Do you offer IV sedation for implants?\"",
+    "\"Can I finance All-on-X?\""
+  ],
+  "color": "#2f4a5e",
+  "created": "2026-12-04"
+}

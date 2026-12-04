@@ -1,0 +1,29 @@
+{
+  "slug": "la-vraie-beaute",
+  "business": "La Vraie Beauté",
+  "city": "Boerne, TX",
+  "kind": "med spa",
+  "owner": "Melanie Fulton-Ruiz, APRN",
+  "receptionist": "Ava",
+  "hours": "Monday to Friday, 9 AM to 5 PM",
+  "treatments": [
+    "Neuromodulators",
+    "Dermal fillers and non-surgical nose and chin shaping",
+    "AlloClae",
+    "Cellfina",
+    "EM-Sculpt Neo",
+    "Kybella",
+    "Pixel-8 and TriLift",
+    "XERF skin tightening",
+    "Telehealth weight loss and BHRT"
+  ],
+  "pricing": "Pricing depends on each patient's goals and is confirmed at a consultation.",
+  "notes": "Two locations: Boerne (609 S Main St) and San Antonio (7979 Broadway, Suite 101). Payment plans through Cherry and CareCredit. Now offering AlloClae.",
+  "tries": [
+    "\"What is AlloClae and is it right for me?\"",
+    "\"Do you have openings at the Broadway location?\"",
+    "\"Can I pay for treatment with Cherry?\""
+  ],
+  "color": "#c9a98b",
+  "created": "2026-12-04"
+}

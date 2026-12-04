@@ -1,0 +1,26 @@
+{
+  "slug": "vitality-testosterone-and-weight-loss",
+  "business": "Vitality Testosterone & Weight Loss",
+  "city": "Boerne, TX",
+  "kind": "medical weight loss clinic",
+  "owner": "Dr. Jamie Lynn Jaqua, MD",
+  "receptionist": "Ava",
+  "hours": "Monday to Friday 8 AM to 5 PM, closed Saturday and Sunday",
+  "treatments": [
+    "Semaglutide",
+    "Tirzepatide",
+    "Lipotropic and B12 injections",
+    "Testosterone replacement therapy",
+    "Peptide therapy",
+    "IV therapy (NAD+, glutathione, Myers cocktail)"
+  ],
+  "pricing": "Pricing depends on each patient's goals and is confirmed at a free consultation.",
+  "notes": "Free initial consultation with no commitment. Physician-led clinic on I-10 in Boerne.",
+  "tries": [
+    "\"Is the consultation really free?\"",
+    "\"Do I need lab work before starting testosterone?\"",
+    "\"What's the difference between semaglutide and tirzepatide?\""
+  ],
+  "color": "#3f6b7a",
+  "created": "2026-12-04"
+}

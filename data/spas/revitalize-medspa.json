@@ -1,0 +1,30 @@
+{
+  "slug": "revitalize-medspa",
+  "business": "Revitalize Medspa",
+  "city": "New Braunfels, TX",
+  "kind": "med spa",
+  "owner": "Janet Moeller",
+  "receptionist": "Sophia",
+  "hours": "Monday to Friday 9 AM to 5 PM, closed Saturday and Sunday",
+  "treatments": [
+    "Dysport and Xeomin",
+    "Dermal fillers",
+    "Sculptra and Radiesse",
+    "PRP and EZ Gel PRF",
+    "Morpheus8 face and body",
+    "Forma and Evoke",
+    "SkinPen microneedling",
+    "Lumecca IPL",
+    "Laser hair removal",
+    "Chemical peels"
+  ],
+  "pricing": "Pricing depends on each patient's goals and is confirmed at a consultation.",
+  "notes": "Downtown New Braunfels location at 152 E. Coll near the plaza. Medical director Dr. Vicente Quintero.",
+  "tries": [
+    "\"How much downtime is there with Morpheus8?\"",
+    "\"Can I book a consultation for filler next week?\"",
+    "\"Do you do laser hair removal for men?\""
+  ],
+  "color": "#8fa89b",
+  "created": "2026-12-04"
+}
