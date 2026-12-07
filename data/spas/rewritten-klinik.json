@@ -1,0 +1,35 @@
+{
+  "slug": "rewritten-klinik",
+  "business": "Rewritten Klinik",
+  "city": "Coeur d'Alene, ID",
+  "kind": "med spa",
+  "owner": "Annette Asper, DNP",
+  "receptionist": "Ava",
+  "hours": "Monday to Friday 8:30 AM to 5 PM, Saturday 11 AM to 3 PM, closed Sunday",
+  "treatments": [
+    "Botox",
+    "Dysport",
+    "Daxxify",
+    "Xeomin",
+    "Dermal fillers",
+    "Biostimulators",
+    "PDO threads",
+    "Kybella",
+    "Microneedling",
+    "Laser facials",
+    "Laser vein and pigment",
+    "IV therapy",
+    "Hormone optimization",
+    "GLP-1 weight loss",
+    "Exosome therapy"
+  ],
+  "pricing": "Wrinkle relaxers are $10 to $14 per unit. Other treatments are priced at a consultation based on each patient's goals.",
+  "notes": "Owner-run by Annette Asper, DNP, with a team of three RNs and an aesthetician. Offers aesthetics, IV therapy, hormone optimization and medically supervised GLP-1 weight loss.",
+  "tries": [
+    "\"How much are wrinkle relaxers per unit?\"",
+    "\"Can I come in on a Saturday?\"",
+    "\"Do you offer GLP-1 weight loss?\""
+  ],
+  "color": "#a3b1a0",
+  "created": "2026-12-07"
+}

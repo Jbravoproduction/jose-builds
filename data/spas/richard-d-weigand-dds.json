@@ -1,0 +1,31 @@
+{
+  "slug": "richard-d-weigand-dds",
+  "business": "Richard D. Weigand, DDS",
+  "city": "Spokane, WA",
+  "kind": "cosmetic dental practice",
+  "owner": "Dr. Richard Weigand",
+  "receptionist": "Mia",
+  "hours": "Monday to Friday 7 AM to 4 PM, closed Saturday and Sunday",
+  "treatments": [
+    "Porcelain veneers",
+    "Smile makeovers",
+    "Dental implants",
+    "Full mouth implants / All-on-4",
+    "Implant-supported dentures",
+    "Full mouth rehabilitation",
+    "Crowns",
+    "Zoom whitening",
+    "Orthodontics",
+    "Laser dentistry",
+    "Gum disease therapy"
+  ],
+  "pricing": "Pricing depends on each patient's goals and is confirmed at a consultation. Financing options are available.",
+  "notes": "Two dentists: Dr. Richard Weigand, with 40+ years in cosmetic dentistry, and Dr. Katie Griffith for family and pediatric care. Digital X-rays, laser cavity detection and laser gum surgery. Financing and a Premier Plan available.",
+  "tries": [
+    "\"How much do veneers cost?\"",
+    "\"Am I a candidate for All-on-4?\"",
+    "\"Can I book a cosmetic consultation?\""
+  ],
+  "color": "#1e8a8c",
+  "created": "2026-12-07"
+}

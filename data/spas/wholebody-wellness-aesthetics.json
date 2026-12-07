@@ -1,0 +1,33 @@
+{
+  "slug": "wholebody-wellness-aesthetics",
+  "business": "WholeBody Wellness Aesthetics",
+  "city": "Spokane Valley, WA",
+  "kind": "wellness clinic",
+  "owner": "Kendra Johnson, ARNP",
+  "receptionist": "Grace",
+  "hours": "Monday to Friday 8 AM to 5 PM, weekends by appointment",
+  "treatments": [
+    "Metabolic Wellness Program (medical weight loss)",
+    "Hormone management",
+    "IV wellness infusions and vitamin shots",
+    "ExoMind TMS",
+    "Low pressure hyperbaric chamber",
+    "PEMF therapy",
+    "Wrinkle relaxers",
+    "Dermal fillers and biostimulators",
+    "Skin resurfacing",
+    "HydraFacials",
+    "Laser hair removal",
+    "Aveli cellulite treatment",
+    "Massage therapy"
+  ],
+  "pricing": "Pricing depends on each patient's goals and is confirmed at a consultation.",
+  "notes": "Private practice founded by Kendra Johnson, a nurse practitioner and certified nurse midwife who is also a Le Cordon Bleu-trained chef with a nutrition degree. Team of 8. Cherry financing. RepeatMD rewards app. No referral needed.",
+  "tries": [
+    "\"How does your Metabolic Wellness Program work?\"",
+    "\"Do I need a referral for hormone therapy?\"",
+    "\"Can I book an IV infusion this week?\""
+  ],
+  "color": "#8fa89b",
+  "created": "2026-12-07"
+}

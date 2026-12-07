@@ -1,0 +1,30 @@
+{
+  "slug": "precision-medical-hair-restoration-and-aesthetics",
+  "business": "Precision Medical Hair Restoration & Aesthetics",
+  "city": "Albuquerque, NM",
+  "kind": "hair restoration clinic",
+  "owner": "Dr. Christopher Plaman",
+  "receptionist": "Sophia",
+  "hours": "Monday to Friday 10 AM to 5 PM, Saturday 11 AM to 3 PM, closed Sunday",
+  "treatments": [
+    "FUE hair transplant",
+    "PRP for hair loss",
+    "Low level laser therapy",
+    "Exosomes",
+    "Hair growth supplements",
+    "LED treatment",
+    "NAD+ injections",
+    "Botox Cosmetic",
+    "Weight management",
+    "Telemedicine consultation"
+  ],
+  "pricing": "Pricing depends on each patient's goals and is confirmed at a free consultation. Financing options are available.",
+  "notes": "Free consultations. Owner and medical director Dr. Christopher Plaman is ABIM board certified, an ISHRS associate member and has performed hundreds of hair transplants. Financing available. Telemedicine consults offered.",
+  "tries": [
+    "\"How much does an FUE hair transplant cost?\"",
+    "\"Is PRP right for my thinning hair?\"",
+    "\"Can I do a virtual consultation?\""
+  ],
+  "color": "#2f4a5c",
+  "created": "2026-12-07"
+}

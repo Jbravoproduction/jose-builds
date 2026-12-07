@@ -1,0 +1,31 @@
+{
+  "slug": "rejuvenate-rx",
+  "business": "Rejuvenate Rx",
+  "city": "Spokane, WA",
+  "kind": "med spa",
+  "owner": "Dr. Gwyn",
+  "receptionist": "Sophia",
+  "hours": "Monday 9 AM to 5 PM, Tuesday 10 AM to 6 PM, Wednesday 9 AM to 5 PM, Thursday 10 AM to 6 PM, Friday 9 AM to 4 PM, closed Saturday and Sunday",
+  "treatments": [
+    "Botox Cosmetic",
+    "Dermal fillers and Juvederm",
+    "Lip injections",
+    "SKINVIVE",
+    "Vivace RF microneedling",
+    "Microneedling",
+    "Ultherapy",
+    "DiamondGlow",
+    "CoolSculpting Elite",
+    "Botox for hyperhidrosis",
+    "SkinCeuticals skincare"
+  ],
+  "pricing": "Botox is $13 per unit, with $50 off for first-time patients and free touch-ups up to 8 weeks. Other treatments are priced at a complimentary consultation.",
+  "notes": "Complimentary consultations. Financing through CareCredit and PatientFi. Alle rewards. Open since 2012, with a physician injector, an RN injector, a master esthetician and a CoolSculpting specialist. First SkinCeuticals Flagship in Washington state.",
+  "tries": [
+    "\"How much is Botox per unit?\"",
+    "\"Do you offer free touch-ups?\"",
+    "\"Can I book a CoolSculpting consultation?\""
+  ],
+  "color": "#8e7bb5",
+  "created": "2026-12-07"
+}

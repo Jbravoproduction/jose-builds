@@ -1,0 +1,34 @@
+{
+  "slug": "renew-aesthetics-and-iv-hydration-bar",
+  "business": "Renew Aesthetics and IV Hydration Bar",
+  "city": "Coeur d'Alene, ID",
+  "kind": "med spa",
+  "receptionist": "Chloe",
+  "hours": "Monday to Friday 10 AM to 6 PM, closed Saturday and Sunday",
+  "treatments": [
+    "Botox",
+    "Dysport",
+    "Dermal fillers",
+    "Sculptra",
+    "PRP and PRF",
+    "Kybella and Liquid Lipo",
+    "PDO threads",
+    "RF microneedling",
+    "Chemical peels",
+    "Laser facials",
+    "Laser hair reduction",
+    "IV infusions",
+    "NAD+",
+    "Hormone optimization",
+    "Medical weight loss"
+  ],
+  "pricing": "The monthly IV Hydration Membership is $140. Injectable and laser pricing depends on each patient's goals and is confirmed at a consultation.",
+  "notes": "Nursing team are national trainers for five companies. Memberships and financing options available. Call or text the main line.",
+  "tries": [
+    "\"What's in your 12 Deals of Christmas sale?\"",
+    "\"How does the IV membership work?\"",
+    "\"Do you do Sculptra?\""
+  ],
+  "color": "#9db7c2",
+  "created": "2026-12-07"
+}
