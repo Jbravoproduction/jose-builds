@@ -53,8 +53,8 @@ export default async function EditorialPreview({ params }: { params: Promise<{ s
   const who = spa ? (s.owner ?? "Our team") : s.owner ? `${s.owner} and the crew` : "Our crew";
   const st = L.statement(who, town);
   const book = s.booking ?? sms;
-  const mood = "mood" in m ? m.mood : photos[1] ?? m.hero[0];
-  const close = "close" in m ? m.close : m.hero[1] ?? m.hero[0];
+  const mood: string = photos[1] ?? m.hero[0];
+  const close: string = m.hero[1] ?? m.hero[0];
   const nav = ["Services", spa ? "Reviews" : "Our work"];
 
   return (
