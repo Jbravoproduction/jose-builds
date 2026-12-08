@@ -40,7 +40,19 @@
     "Advanced treatments like threads and Sculptra",
     "Easy online booking"
   ],
-  "areas": ["Urbandale", "Des Moines", "West Des Moines", "Johnston", "Clive", "Grimes", "Waukee", "Ankeny"],
+  "areas": [
+    "Urbandale",
+    "Des Moines",
+    "West Des Moines",
+    "Johnston",
+    "Clive",
+    "Grimes",
+    "Waukee",
+    "Ankeny"
+  ],
   "booking": "https://squareup.com/appointments/buyer/widget/9121111d-2391-4545-9856-12165011707b/L43229953214Q",
-  "created": "2026-12-07"
+  "created": "2026-12-07",
+  "address": "4555 NW 156th St, Suite 7, Urbandale, IA 50323",
+  "ownerFull": "Nadia Clark",
+  "credential": "ARNP"
 }

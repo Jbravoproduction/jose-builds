@@ -3,6 +3,7 @@ import { notFound } from "next/navigation";
 import { BeforeAfter, EstimatePicker, HeroVideo, Reveal } from "@/components/site/interactive";
 import { BigCount, ServiceExplorer, SlowZoom } from "@/components/site/editorial";
 import { THEME, TRADE, allSites, getSite, prettyPhone } from "@/lib/sites";
+import { SpaSite } from "@/components/site/spa-site";
 
 export function generateStaticParams() {
   return allSites().map((s) => ({ slug: s.slug }));
@@ -40,6 +41,7 @@ const sans = { fontFamily: 'Jost, "Inter", Arial, sans-serif' };
 export default async function EditorialPreview({ params }: { params: Promise<{ slug: string }> }) {
   const s = getSite((await params).slug);
   if (!s) notFound();
+  if (s.trade === "medspa") return <SpaSite s={s} />;
   const t = THEME[s.trade];
   const L = LOOK[s.trade];
   const m = TRADE[s.trade];

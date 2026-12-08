@@ -22,6 +22,9 @@ export type SitePreview = {
   hours?: string;
   /** Their existing online booking page, if any (Square, Jane, Vagaro...). */
   booking?: string;
+  address?: string;
+  ownerFull?: string;
+  credential?: string;
   created: string;
 };
 
