@@ -203,7 +203,7 @@ export function HeroVideo({ videos, photos }: { videos: string[]; photos: string
   return (
     <div className="absolute inset-0 overflow-hidden bg-black">
       <HeroReel photos={photos} />
-      {!failed && (
+      {!failed && videos.length > 0 && (
         <video
           key={videos[n]}
           className="absolute inset-0 h-full w-full object-cover"

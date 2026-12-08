@@ -21,10 +21,17 @@ export async function generateMetadata({ params }: { params: Promise<{ slug: str
 }
 
 /** Editorial palette per trade: a deep brand tone, warm paper, and a brass accent. */
-const LOOK = {
-  tree: { ink: "#13251a", paper: "#f3eee4", brass: "#b8925a", line: "Rooted in Des Moines" },
-  concrete: { ink: "#1f1c19", paper: "#f2ede6", brass: "#c07a3a", line: "Built to last decades" },
-} as const;
+const LOOK: Record<
+  "tree" | "concrete" | "medspa",
+  { ink: string; paper: string; brass: string; line: string; why: string; statement: (who: string, town: string) => [string, string, string] }
+> = {
+  tree: { ink: "#13251a", paper: "#f3eee4", brass: "#b8925a", line: "Rooted in Des Moines", why: "WHY {T} CALLS US",
+    statement: (who, town) => [`${who} treat every yard in ${town} like it's our own: `, "on time, careful, and spotless", " when we leave."] },
+  concrete: { ink: "#1f1c19", paper: "#f2ede6", brass: "#c07a3a", line: "Built to last decades", why: "WHY {T} CALLS US",
+    statement: (who, town) => [`${who} pour every job in ${town} like it's our own driveway: `, "level, clean, and built to last", "."] },
+  medspa: { ink: "#2e1f24", paper: "#f7f1ec", brass: "#b8946a", line: "Natural results, beautifully done", why: "WHY CLIENTS COME BACK",
+    statement: (who, town) => [`${who} takes the time to get to know every client in ${town}: `, "honest advice, natural results, never overdone", "."] },
+};
 
 const serif = { fontFamily: '"Cormorant Garamond", Georgia, serif' };
 const sans = { fontFamily: 'Jost, "Inter", Arial, sans-serif' };
@@ -40,7 +47,13 @@ export default async function EditorialPreview({ params }: { params: Promise<{ s
   const sms = `sms:${s.phone}`;
   const town = s.city.split(",")[0];
   const photos = m.gallery.map((g) => g.src);
-  const nav = ["Services", "Our work", "Reviews", "Estimate"];
+  const spa = s.trade === "medspa";
+  const who = spa ? (s.owner ?? "Our team") : s.owner ? `${s.owner} and the crew` : "Our crew";
+  const st = L.statement(who, town);
+  const book = s.booking ?? sms;
+  const mood = "mood" in m ? m.mood : photos[1] ?? m.hero[0];
+  const close = "close" in m ? m.close : m.hero[1] ?? m.hero[0];
+  const nav = ["Services", spa ? "Reviews" : "Our work"];
 
   return (
     <div style={{ ...sans, background: L.paper, color: L.ink }} className="min-h-screen pb-20 md:pb-0">
@@ -84,8 +97,8 @@ export default async function EditorialPreview({ params }: { params: Promise<{ s
               <span style={{ color: "#f2c14e" }}>★★★★★</span> {s.rating.toFixed(1)} from {s.reviews} Google reviews
             </p>
             <div className="mt-9 flex flex-wrap justify-center gap-3">
-              <a href={sms} className="rounded-full px-8 py-4 text-sm font-medium tracking-wide text-black transition hover:scale-105" style={{ background: "#fff" }}>
-                Text for a free estimate
+              <a href={spa ? book : sms} className="rounded-full px-8 py-4 text-sm font-medium tracking-wide text-black transition hover:scale-105" style={{ background: "#fff" }}>
+                {spa ? "Book an appointment" : "Text for a free estimate"}
               </a>
               <a href="#services" className="rounded-full border border-white/60 px-8 py-4 text-sm tracking-wide backdrop-blur transition hover:bg-white/10">
                 Explore our services
@@ -102,8 +115,9 @@ export default async function EditorialPreview({ params }: { params: Promise<{ s
             {L.line.toUpperCase()}
           </p>
           <p style={serif} className="mt-6 text-[clamp(30px,4.4vw,54px)] leading-[1.12]">
-            {s.owner ? `${s.owner} and the crew` : "Our crew"} treat every yard in {town} like it&apos;s our own:{" "}
-            <em style={{ color: L.brass }}>on time, careful, and spotless</em> when we leave.
+            {st[0]}
+            <em style={{ color: L.brass }}>{st[1]}</em>
+            {st[2]}
           </p>
           <div className="mx-auto mt-14 grid max-w-3xl grid-cols-3 gap-4">
             {[
@@ -131,11 +145,11 @@ export default async function EditorialPreview({ params }: { params: Promise<{ s
 
       {/* Story over photo */}
       <section className="relative overflow-hidden px-5 py-32 text-white">
-        <SlowZoom src={photos[1] ?? m.hero[0]} />
+        <SlowZoom src={mood} />
         <div className="absolute inset-0" style={{ background: `${L.ink}c7` }} />
         <Reveal className="relative mx-auto max-w-4xl text-center">
           <p className="text-xs tracking-[0.35em]" style={{ color: L.brass }}>
-            WHY {town.toUpperCase()} CALLS US
+            {L.why.replace("{T}", town.toUpperCase())}
           </p>
           <h2 style={serif} className="mt-6 text-[clamp(34px,5vw,64px)] font-medium leading-[1.05]">
             {s.strengths.map((x, n) => (
@@ -148,6 +162,7 @@ export default async function EditorialPreview({ params }: { params: Promise<{ s
       </section>
 
       {/* Before / after */}
+      {m.before && (
       <section id="our-work" className="px-5 py-24">
         <div className="mx-auto grid max-w-7xl items-center gap-12 md:grid-cols-[1fr_1.3fr]">
           <Reveal>
@@ -166,6 +181,7 @@ export default async function EditorialPreview({ params }: { params: Promise<{ s
           </Reveal>
         </div>
       </section>
+      )}
 
       {/* Reviews */}
       <section id="reviews" className="px-5 py-24" style={{ background: L.ink, color: L.paper }}>
@@ -178,7 +194,7 @@ export default async function EditorialPreview({ params }: { params: Promise<{ s
               <BigCount to={s.reviews} />
             </p>
             <p className="mt-2 text-lg">
-              <span style={{ color: "#f2c14e" }}>★★★★★</span> {s.rating.toFixed(1)} average from real customers
+              <span style={{ color: "#f2c14e" }}>★★★★★</span> {s.rating.toFixed(1)} average from real {spa ? "clients" : "customers"}
             </p>
           </Reveal>
           <div className="grid gap-4 sm:grid-cols-2">
@@ -189,7 +205,7 @@ export default async function EditorialPreview({ params }: { params: Promise<{ s
                   <p style={serif} className="mt-3 text-2xl leading-snug">
                     {x}
                   </p>
-                  <p className="mt-3 text-xs tracking-widest opacity-60">WHAT CUSTOMERS MENTION MOST</p>
+                  <p className="mt-3 text-xs tracking-widest opacity-60">{spa ? "WHAT CLIENTS LOVE" : "WHAT CUSTOMERS MENTION MOST"}</p>
                 </div>
               </Reveal>
             ))}
@@ -202,16 +218,30 @@ export default async function EditorialPreview({ params }: { params: Promise<{ s
         <div className="mx-auto grid max-w-6xl items-center gap-12 md:grid-cols-2">
           <Reveal>
             <p className="text-xs tracking-[0.35em]" style={{ color: L.brass }}>
-              FREE ESTIMATE
+              {spa ? "BOOK YOUR VISIT" : "FREE ESTIMATE"}
             </p>
             <h2 style={serif} className="mt-4 text-5xl font-semibold leading-[1.02]">
-              Tell us about the job. We&apos;ll text you back.
+              {spa ? "Your first step is a conversation." : "Tell us about the job. We'll text you back."}
             </h2>
             <p className="mt-5 text-black/60">Serving {s.areas.join(" · ")}.</p>
           </Reveal>
           <Reveal delay={120}>
             <div className="rounded-[24px] bg-white p-6 text-[#1d1d1b] shadow-[0_40px_80px_-50px_#0006] sm:p-8">
-              <EstimatePicker phone={s.phone} business={s.business} accent={L.ink} jobs={[...m.jobs]} sizes={[...m.sizes]} />
+              {spa ? (
+                <div className="flex flex-col gap-4">
+                  <p style={serif} className="text-3xl">Book online in under a minute</p>
+                  <p className="text-black/60">Pick your treatment and a time that works. New clients start with a consultation.</p>
+                  <a href={book} className="rounded-full py-4 text-center text-sm font-medium tracking-wide text-white" style={{ background: L.ink }}>
+                    Book an appointment
+                  </a>
+                  <div className="grid grid-cols-2 gap-3">
+                    <a href={tel} className="rounded-full border border-black/15 py-3 text-center text-sm">Call</a>
+                    <a href={sms} className="rounded-full border border-black/15 py-3 text-center text-sm">Text</a>
+                  </div>
+                </div>
+              ) : (
+                <EstimatePicker phone={s.phone} business={s.business} accent={L.ink} jobs={[...m.jobs]} sizes={[...m.sizes]} />
+              )}
             </div>
           </Reveal>
         </div>
@@ -219,7 +249,7 @@ export default async function EditorialPreview({ params }: { params: Promise<{ s
 
       {/* Cinematic close */}
       <section className="relative flex min-h-[80vh] items-end overflow-hidden px-5 pb-16 pt-40 text-white">
-        <SlowZoom src={m.hero[1] ?? m.hero[0]} />
+        <SlowZoom src={close} />
         <div className="absolute inset-0" style={{ background: `linear-gradient(180deg, #0000 0%, ${L.ink}ee 75%)` }} />
         <div className="relative mx-auto w-full max-w-5xl text-center">
           <h2 style={serif} className="text-[clamp(40px,7vw,88px)] font-medium leading-[0.98]">
@@ -229,8 +259,8 @@ export default async function EditorialPreview({ params }: { params: Promise<{ s
             <a href={tel} className="rounded-full bg-white px-8 py-4 text-sm font-medium tracking-wide text-black">
               Call {prettyPhone(s.phone)}
             </a>
-            <a href={sms} className="rounded-full border border-white/60 px-8 py-4 text-sm tracking-wide">
-              Text us
+            <a href={spa ? book : sms} className="rounded-full border border-white/60 px-8 py-4 text-sm tracking-wide">
+              {spa ? "Book online" : "Text us"}
             </a>
           </div>
           <p className="mt-14 text-xs tracking-widest text-white/60">
@@ -245,8 +275,8 @@ export default async function EditorialPreview({ params }: { params: Promise<{ s
         <a href={tel} className="rounded-full bg-white py-3 text-center text-sm font-medium text-black">
           Call
         </a>
-        <a href={sms} className="rounded-full border border-white/50 py-3 text-center text-sm text-white">
-          Text
+        <a href={spa ? book : sms} className="rounded-full border border-white/50 py-3 text-center text-sm text-white">
+          {spa ? "Book" : "Text"}
         </a>
       </div>
     </div>

@@ -1,0 +1,46 @@
+{
+  "slug": "beauty-tox-medical-spa",
+  "business": "Beauty Tox Medical Spa",
+  "trade": "medspa",
+  "city": "Urbandale, IA",
+  "phone": "+15154230168",
+  "rating": 4.9,
+  "reviews": 67,
+  "owner": "Nadia",
+  "tagline": "Natural results, beautifully done.",
+  "services": [
+    {
+      "name": "Botox, Dysport & Jeuveau",
+      "text": "Soften forehead lines, crow's feet and frown lines with natural-looking results that still let you be you."
+    },
+    {
+      "name": "Dermal fillers",
+      "text": "Restore volume and balance to lips, cheeks and jawline. Filler can also be dissolved with Hylenex if needed."
+    },
+    {
+      "name": "Sculptra & PRP",
+      "text": "Rebuild collagen gradually for firmer, fuller skin that keeps improving over time."
+    },
+    {
+      "name": "PDO threads",
+      "text": "A subtle lift and tightening without surgery, for the face and neck."
+    },
+    {
+      "name": "Microneedling",
+      "text": "Smoother texture, softer scars and a fresh glow, with PRP available for even better results."
+    },
+    {
+      "name": "Dermaplane",
+      "text": "Gentle exfoliation that removes dead skin and peach fuzz for an instantly smooth, bright finish."
+    }
+  ],
+  "strengths": [
+    "Natural-looking results, never overdone",
+    "One-on-one with Nadia at every visit",
+    "Advanced treatments like threads and Sculptra",
+    "Easy online booking"
+  ],
+  "areas": ["Urbandale", "Des Moines", "West Des Moines", "Johnston", "Clive", "Grimes", "Waukee", "Ankeny"],
+  "booking": "https://squareup.com/appointments/buyer/widget/9121111d-2391-4545-9856-12165011707b/L43229953214Q",
+  "created": "2026-12-07"
+}
