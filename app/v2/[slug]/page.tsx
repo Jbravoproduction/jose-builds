@@ -49,7 +49,7 @@ export default async function EditorialPreview({ params }: { params: Promise<{ s
   const sms = `sms:${s.phone}`;
   const town = s.city.split(",")[0];
   const photos = m.gallery.map((g) => g.src);
-  const spa = s.trade === "medspa";
+  const spa = (s.trade as string) === "medspa";
   const who = spa ? (s.owner ?? "Our team") : s.owner ? `${s.owner} and the crew` : "Our crew";
   const st = L.statement(who, town);
   const book = s.booking ?? sms;
