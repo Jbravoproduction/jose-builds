@@ -1,0 +1,28 @@
+{
+  "slug": "acqua-blu-medical-spa",
+  "business": "Acqua Blu Medical Spa",
+  "city": "Wexford, PA",
+  "kind": "med spa",
+  "owner": "Dr. Brian Heil",
+  "receptionist": "Sophia",
+  "hours": "Monday to Friday, 8 AM to 5 PM (Upper St. Clair office 9 AM to 5 PM), closed Saturday and Sunday",
+  "treatments": [
+    "Botox, Dysport and Daxxify",
+    "Juvederm and Restylane fillers",
+    "HALO and BBL Hero lasers",
+    "Sciton MOXI",
+    "Laser hair removal",
+    "Emsculpt NEO",
+    "HydraFacial",
+    "RF microneedling"
+  ],
+  "pricing": "Pricing depends on each patient's goals and is confirmed at a consultation.",
+  "notes": "Two offices: Wexford (724) 933-1800 and Upper St. Clair (412) 835-5544. Injectables by surgeon-trained physician assistants. Monthly specials and financing available.",
+  "tries": [
+    "\"How much is Botox?\"",
+    "\"Can I book a HALO laser consult in Upper St. Clair?\"",
+    "\"Is Emsculpt NEO right for me?\""
+  ],
+  "color": "#6a93b8",
+  "created": "2026-12-08"
+}

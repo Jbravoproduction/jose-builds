@@ -1,0 +1,28 @@
+{
+  "slug": "beleza-plastic-surgery-and-medi-spa",
+  "business": "Beleza Plastic Surgery & Medi Spa",
+  "city": "Sewickley, PA",
+  "kind": "med spa",
+  "owner": "Dr. Anna Wooten",
+  "receptionist": "Ava",
+  "hours": "Monday to Friday, 8:30 AM to 5 PM, closed Saturday and Sunday",
+  "treatments": [
+    "Botox, Dysport and Daxxify",
+    "Juvederm Voluma and Volux jawline filler",
+    "Restylane Kysse lip filler",
+    "Sculptra and Radiesse",
+    "Skinvive",
+    "Liquid facelift",
+    "CoolSculpting",
+    "Microneedling"
+  ],
+  "pricing": "Pricing depends on each patient's goals and is confirmed at a consultation.",
+  "notes": "Second office downtown at 606 Liberty Ave, Pittsburgh. Virtual consultations offered. Loyalty rewards app earns points toward free injection visits. Financing and monthly specials available.",
+  "tries": [
+    "\"How does your rewards app work?\"",
+    "\"Can I do a virtual consult for jawline filler?\"",
+    "\"Do you have any Botox specials this month?\""
+  ],
+  "color": "#b89b7a",
+  "created": "2026-12-08"
+}

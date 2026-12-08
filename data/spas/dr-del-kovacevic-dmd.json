@@ -1,0 +1,27 @@
+{
+  "slug": "dr-del-kovacevic-dmd",
+  "business": "Dr. Del Kovacevic, DMD: Cosmetic, Family & Implant Dentistry",
+  "city": "Greensburg, PA",
+  "kind": "implant dental practice",
+  "owner": "Dr. Del Kovacevic",
+  "receptionist": "Sophia",
+  "hours": "Monday 9 AM to 6 PM, Tuesday to Thursday 7:30 AM to 4:30 PM, Friday and Saturday by appointment only, closed Sunday",
+  "treatments": [
+    "Dental implants",
+    "Full-arch implants",
+    "Implant-supported dentures",
+    "Bone grafting",
+    "Porcelain veneers",
+    "Teeth whitening",
+    "ClearCorrect aligners"
+  ],
+  "pricing": "Pricing depends on each patient's goals and is confirmed at a consultation.",
+  "notes": "CareCredit financing and a VIP Membership Club in-house plan. Takes cash, checks and credit cards.",
+  "tries": [
+    "\"Am I a candidate for full-arch implants?\"",
+    "\"How does the VIP Membership Club work?\"",
+    "\"Can I come in on a Saturday?\""
+  ],
+  "color": "#2f6f8f",
+  "created": "2026-12-08"
+}

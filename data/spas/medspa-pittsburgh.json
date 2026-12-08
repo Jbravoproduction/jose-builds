@@ -1,0 +1,27 @@
+{
+  "slug": "medspa-pittsburgh",
+  "business": "MedSpa Pittsburgh",
+  "city": "North Huntingdon, PA",
+  "kind": "med spa",
+  "receptionist": "Grace",
+  "hours": "Monday 9 AM to 5 PM, Tuesday 8 AM to 4 PM, Wednesday 10 AM to 6 PM, Thursday and Friday 8 AM to 4 PM, closed weekends",
+  "treatments": [
+    "Botox and Dysport",
+    "Dermal fillers",
+    "Laser hair removal",
+    "Emsculpt Neo",
+    "Morpheus8",
+    "HydraFacial",
+    "Spider and varicose vein treatment",
+    "Permanent makeup"
+  ],
+  "pricing": "Botox is $12 per unit (forehead plus frown lines $240, lip flip $120). Filler is $750 per syringe. HydraFacial starts at $190 and laser hair removal at $85 per session.",
+  "notes": "Cherry financing up to $10,000 with no hard credit check, plus CareCredit. Payment plans on packages at no extra cost. Filler special: second syringe half off, or buy two get one free.",
+  "tries": [
+    "\"How much is a lip flip?\"",
+    "\"Do you have the filler special still?\"",
+    "\"Can I pay with Cherry?\""
+  ],
+  "color": "#7fa7a3",
+  "created": "2026-12-08"
+}

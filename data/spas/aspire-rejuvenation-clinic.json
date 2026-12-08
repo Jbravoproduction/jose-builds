@@ -1,0 +1,27 @@
+{
+  "slug": "aspire-rejuvenation-clinic",
+  "business": "Aspire Rejuvenation Clinic",
+  "city": "Wexford, PA",
+  "kind": "wellness clinic",
+  "owner": "Tomo Marjanovic",
+  "receptionist": "Mia",
+  "hours": "Monday to Friday, 8 AM to 4:30 PM, closed weekends",
+  "treatments": [
+    "Medical weight loss with semaglutide and tirzepatide",
+    "Testosterone replacement therapy",
+    "Bioidentical hormone therapy for women",
+    "Thyroid optimization",
+    "Peptide therapy",
+    "NAD+ and IV therapy",
+    "Botox and fillers"
+  ],
+  "pricing": "The weight loss Quick Start is $350 and covers initial labs and the consultation. Medication is priced separately.",
+  "notes": "Physician-led since 2019. No membership fees. HSA and FSA accepted. First weight loss visit is in person, with video check-ins after. Labs drawn in-house or at Quest.",
+  "tries": [
+    "\"How much does it cost to start weight loss?\"",
+    "\"Do you take HSA cards?\"",
+    "\"Can I do my follow-ups by video?\""
+  ],
+  "color": "#2f5d7c",
+  "created": "2026-12-08"
+}

@@ -1,0 +1,28 @@
+{
+  "slug": "leong-aesthetics",
+  "business": "Leong Aesthetics",
+  "city": "Pittsburgh, PA",
+  "kind": "med spa",
+  "owner": "Dr. Paul Leong",
+  "receptionist": "Chloe",
+  "hours": "Monday, Tuesday, Thursday and Friday, 8 AM to 4 PM",
+  "treatments": [
+    "Botox, Dysport and Daxxify",
+    "Restylane, Juvederm and RHA fillers",
+    "Sculptra and Radiesse",
+    "Non-surgical rhinoplasty",
+    "Ultherapy",
+    "IPL photofacial",
+    "Pixel8 RF microneedling",
+    "HydraFacial"
+  ],
+  "pricing": "Pricing depends on each patient's goals and is confirmed at a consultation.",
+  "notes": "Offices in Highland Park, Sewickley, Wexford, South Hills and Morgantown WV, all on one phone number. Loyalty program and Leong Skincare subscription.",
+  "tries": [
+    "\"Which office is closest to Wexford?\"",
+    "\"What is a non-surgical nose job?\"",
+    "\"How long does Ultherapy last?\""
+  ],
+  "color": "#8a9ba8",
+  "created": "2026-12-08"
+}

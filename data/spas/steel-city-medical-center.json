@@ -1,0 +1,27 @@
+{
+  "slug": "steel-city-medical-center",
+  "business": "Steel City Medical Center",
+  "city": "Pittsburgh, PA",
+  "kind": "wellness clinic",
+  "owner": "Bo Hamlett",
+  "receptionist": "Ava",
+  "hours": "Monday to Friday, 8 AM to 5 PM",
+  "treatments": [
+    "Medical weight loss with GLP-1 injections",
+    "Testosterone replacement therapy",
+    "Bioidentical hormone replacement for women",
+    "Hormone pellet therapy",
+    "Thyroid optimization",
+    "Peptide therapy",
+    "IV therapy"
+  ],
+  "pricing": "Testosterone replacement is advertised at $99 a month. Other pricing is confirmed at a consultation.",
+  "notes": "Concierge model, does not accept insurance. Care starts with a brief phone consultation, then an in-person or telehealth visit. Offices in Pittsburgh, Cranberry Twp, Murrysville, Canonsburg and Indiana, PA.",
+  "tries": [
+    "\"Is testosterone really $99 a month?\"",
+    "\"Do you treat women too?\"",
+    "\"Which office is closest to Cranberry?\""
+  ],
+  "color": "#4a6a8a",
+  "created": "2026-12-08"
+}

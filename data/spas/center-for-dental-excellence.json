@@ -1,0 +1,27 @@
+{
+  "slug": "center-for-dental-excellence",
+  "business": "Center for Dental Excellence",
+  "city": "Monroeville, PA",
+  "kind": "cosmetic dental practice",
+  "owner": "Dr. Edward Narcisi",
+  "receptionist": "Grace",
+  "hours": "Monday and Friday 8 AM to 1 PM, Tuesday and Thursday 12 PM to 6 PM, closed Wednesday, Saturday and Sunday",
+  "treatments": [
+    "Dental implants",
+    "All-on-4",
+    "Teeth-in-a-Day",
+    "Implant-retained overdentures",
+    "Porcelain veneers",
+    "Smile makeovers",
+    "Crowns and bridges"
+  ],
+  "pricing": "Pricing depends on each patient's goals and is confirmed at a consultation.",
+  "notes": "Family-owned practice. Out-of-network, but the office helps file insurance claims. Cash, major credit cards and CareCredit financing. Member of the American Academy of Cosmetic Dentistry and the Academy of Osseointegration.",
+  "tries": [
+    "\"Do you do Teeth-in-a-Day?\"",
+    "\"Can I use CareCredit for veneers?\"",
+    "\"Are you open on Wednesdays?\""
+  ],
+  "color": "#3e5c76",
+  "created": "2026-12-08"
+}
