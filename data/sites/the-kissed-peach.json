@@ -1,0 +1,45 @@
+{
+  "slug": "the-kissed-peach",
+  "business": "The Kissed Peach",
+  "city": "Waukee, IA",
+  "phone": "+15154346918",
+  "rating": 4.9,
+  "reviews": 148,
+  "tagline": "Injectables, skin and IV therapy in Waukee's Triangle.",
+  "services": [
+    {
+      "name": "Botox & neurotoxins",
+      "text": "Smooth forehead lines, frown lines and crow's feet with natural-looking results."
+    },
+    {
+      "name": "Dermal fillers",
+      "text": "Lips, cheeks and contour, done with balance so it always looks like you."
+    },
+    {
+      "name": "Skin treatments",
+      "text": "Treatments that refresh texture and tone for a brighter, healthier glow."
+    },
+    {
+      "name": "IV therapy",
+      "text": "Hydration and vitamin IVs to help you feel your best, inside and out."
+    }
+  ],
+  "strengths": [
+    "Serving Waukee for 10 years",
+    "Injectables, skin and IV under one roof",
+    "Brand-new space in the Historic Triangle",
+    "Fast text-to-book"
+  ],
+  "areas": [
+    "Waukee",
+    "West Des Moines",
+    "Clive",
+    "Adel",
+    "Urbandale",
+    "Grimes"
+  ],
+  "address": "540 Walnut St, Waukee, IA 50263",
+  "booking": "https://tinyurl.com/KPBookHere",
+  "trade": "medspa",
+  "created": "2026-12-08"
+}

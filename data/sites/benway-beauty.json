@@ -1,0 +1,48 @@
+{
+  "slug": "benway-beauty",
+  "business": "Benway Beauty",
+  "city": "Ankeny, IA",
+  "phone": "",
+  "rating": 5.0,
+  "reviews": 88,
+  "owner": "Anastasia",
+  "ownerFull": "Anastasia Peterson",
+  "credential": "PA-C",
+  "tagline": "Natural results. Master-level injecting.",
+  "services": [
+    {
+      "name": "Botox & neurotoxins",
+      "text": "Soften lines on the forehead, between the brows and around the eyes while keeping natural expression."
+    },
+    {
+      "name": "Dermal fillers",
+      "text": "Restore volume and contour to lips, cheeks, chin and jawline with a light, natural hand."
+    },
+    {
+      "name": "Facial balancing",
+      "text": "A full-face plan that brings your features into harmony instead of treating one spot at a time."
+    },
+    {
+      "name": "Full face rejuvenation",
+      "text": "A complete refresh that combines treatments for results that look like you, just rested."
+    }
+  ],
+  "strengths": [
+    "Natural-looking results",
+    "Over 7 years practicing medicine",
+    "Facial balancing specialist",
+    "Easy online booking"
+  ],
+  "areas": [
+    "Ankeny",
+    "Des Moines",
+    "Johnston",
+    "Polk City",
+    "Bondurant",
+    "Altoona"
+  ],
+  "address": "1515 SW Main St, Suite 101, Ankeny, IA",
+  "booking": "https://benwaybeauty.janeapp.com",
+  "trade": "medspa",
+  "created": "2026-12-08"
+}

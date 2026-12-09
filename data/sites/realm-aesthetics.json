@@ -1,0 +1,56 @@
+{
+  "slug": "realm-aesthetics",
+  "business": "REALM aesthetics",
+  "city": "Grimes, IA",
+  "phone": "+15158054600",
+  "rating": 5.0,
+  "reviews": 102,
+  "owner": "Krystal",
+  "ownerFull": "Krystal Blomgren",
+  "credential": "RN",
+  "tagline": "Personalized aesthetics for Grimes and beyond.",
+  "services": [
+    {
+      "name": "Botox",
+      "text": "Soften lines and refresh your look with natural, personalized dosing."
+    },
+    {
+      "name": "Juvederm filler",
+      "text": "Lips, cheeks and contour restored with balance and care."
+    },
+    {
+      "name": "Kybella",
+      "text": "Reduce stubborn fullness under the chin without surgery."
+    },
+    {
+      "name": "Hydrafacial",
+      "text": "Cleanse, exfoliate and hydrate for an instant glow."
+    },
+    {
+      "name": "Microneedling & peels",
+      "text": "Smoother texture, softer scars and brighter tone over a series of visits."
+    },
+    {
+      "name": "Vitamin injections",
+      "text": "A quick boost to support how you feel day to day."
+    }
+  ],
+  "strengths": [
+    "Personalized, unhurried consults",
+    "Injector and esthetician on one team",
+    "Affordable, transparent care",
+    "Easy online booking"
+  ],
+  "areas": [
+    "Grimes",
+    "Johnston",
+    "Urbandale",
+    "Ankeny",
+    "Dallas Center",
+    "Waukee"
+  ],
+  "address": "1220 NE Station Crossing Dr, Suite 110, Grimes, IA 50111",
+  "booking": "https://realmaesthetics.janeapp.com",
+  "trade": "medspa",
+  "created": "2026-12-08"
+}

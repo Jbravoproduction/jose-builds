@@ -4,6 +4,7 @@ import { Reveal } from "@/components/site/interactive";
 import { BigCount } from "@/components/site/editorial";
 import { ExplodedSlab, ScrollFilm } from "@/components/site/build-film";
 import { allSites, getSite, prettyPhone } from "@/lib/sites";
+import { SpaFilm } from "@/components/site/spa-film";
 
 const u = (id: string, w = 1800) => `https://images.unsplash.com/photo-${id}?auto=format&fit=crop&w=${w}&q=78`;
 
@@ -32,7 +33,7 @@ const PROCESS = [
 
 export function generateStaticParams() {
   return allSites()
-    .filter((s) => s.trade === "concrete")
+    .filter((s) => s.trade === "concrete" || s.trade === "medspa")
     .map((s) => ({ slug: s.slug }));
 }
 
@@ -49,7 +50,9 @@ const DARK = "#0c0d0b";
 
 export default async function BuildSite({ params }: { params: Promise<{ slug: string }> }) {
   const s = getSite((await params).slug);
-  if (!s || s.trade !== "concrete") notFound();
+  if (!s) notFound();
+  if (s.trade === "medspa") return <SpaFilm s={s} />;
+  if (s.trade !== "concrete") notFound();
   const tel = `tel:${s.phone}`;
   const sms = `sms:${s.phone}`;
   const [first, ...rest] = s.business.split(" ");
