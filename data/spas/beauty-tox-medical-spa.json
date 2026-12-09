@@ -1,0 +1,27 @@
+{
+  "slug": "beauty-tox-medical-spa",
+  "business": "Beauty Tox Medical Spa",
+  "city": "Urbandale, IA",
+  "kind": "med spa",
+  "owner": "Nadia Clark, ARNP",
+  "receptionist": "Ava",
+  "hours": "By appointment. Available times are shown on the online booking page, and the team confirms by text.",
+  "treatments": [
+    "Botox, Dysport and Jeuveau",
+    "Dermal fillers",
+    "Hylenex filler dissolving",
+    "Sculptra",
+    "PDO threads",
+    "Microneedling with PRP",
+    "Dermaplaning"
+  ],
+  "pricing": "Pricing depends on each client's goals and is confirmed at a consultation.",
+  "notes": "Located at 4555 NW 156th St, Suite 7, Urbandale. Solo practice, so clients see Nadia at every visit. Online booking through Square. Phone (515) 423-0168.",
+  "tries": [
+    "\"How much is Botox?\"",
+    "\"Do you do lip filler?\"",
+    "\"Can I book a PDO thread consult?\""
+  ],
+  "color": "#b07a6e",
+  "created": "2026-12-08"
+}

@@ -1,0 +1,24 @@
+{
+  "slug": "benway-beauty",
+  "business": "Benway Beauty",
+  "city": "Ankeny, IA",
+  "kind": "med spa",
+  "owner": "Anastasia Peterson, PA-C",
+  "receptionist": "Ava",
+  "hours": "By appointment. Available times are shown on the online booking page, and the team confirms by text.",
+  "treatments": [
+    "Botox and neurotoxins",
+    "Dermal fillers",
+    "Facial balancing",
+    "Full face rejuvenation"
+  ],
+  "pricing": "Pricing depends on each client's goals and is confirmed at a consultation.",
+  "notes": "Located at 1515 SW Main St, Suite 101, Ankeny. Anastasia is the owner and founder, a master-level injector practicing medicine for over 7 years, known for natural-looking results. Online booking through Jane.",
+  "tries": [
+    "\"What's facial balancing?\"",
+    "\"Can I book a filler consult?\"",
+    "\"How long does Botox last?\""
+  ],
+  "color": "#9b7a8a",
+  "created": "2026-12-08"
+}

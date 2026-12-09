@@ -1,0 +1,23 @@
+{
+  "slug": "the-kissed-peach",
+  "business": "The Kissed Peach",
+  "city": "Waukee, IA",
+  "kind": "med spa",
+  "receptionist": "Ava",
+  "hours": "By appointment. Available times are shown on the online booking page, and the team confirms by text.",
+  "treatments": [
+    "Botox and neurotoxins",
+    "Dermal fillers",
+    "Skin treatments",
+    "IV and IM vitamin therapy"
+  ],
+  "pricing": "Pricing depends on each client's goals and is confirmed at a consultation.",
+  "notes": "Located at 540 Walnut St in Waukee's Historic Triangle. Serving Waukee for 10 years. Call 515-822-3493 or text 515-434-6918. They sometimes offer model pricing spots; the team confirms details by text.",
+  "tries": [
+    "\"Do you have any model pricing spots?\"",
+    "\"How much is lip filler?\"",
+    "\"Can I book an IV this week?\""
+  ],
+  "color": "#e08a6a",
+  "created": "2026-12-08"
+}

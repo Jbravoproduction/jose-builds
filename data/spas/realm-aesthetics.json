@@ -1,0 +1,27 @@
+{
+  "slug": "realm-aesthetics",
+  "business": "REALM aesthetics",
+  "city": "Grimes, IA",
+  "kind": "med spa",
+  "owner": "Krystal Blomgren, RN",
+  "receptionist": "Ava",
+  "hours": "By appointment. Available times are shown on the online booking page, and the team confirms by text.",
+  "treatments": [
+    "Botox",
+    "Juvederm filler",
+    "Kybella",
+    "Hydrafacial",
+    "Microneedling",
+    "Chemical peels",
+    "Vitamin injections"
+  ],
+  "pricing": "Pricing depends on each client's goals and is confirmed at a consultation.",
+  "notes": "Located at 1220 NE Station Crossing Dr, Suite 110, Grimes. Krystal is the founder and lead injector, with a nurse practitioner medical director. Text 515-805-4600 with questions. Online booking through Jane.",
+  "tries": [
+    "\"What's Kybella?\"",
+    "\"Can I book a Hydrafacial?\"",
+    "\"How much is Botox?\""
+  ],
+  "color": "#7d8b8f",
+  "created": "2026-12-08"
+}
