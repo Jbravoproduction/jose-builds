@@ -85,7 +85,11 @@ export default async function SpaDemo({ params }: { params: Promise<{ slug: stri
             We set everything up for you and connect it to your current booking software and phone number. Live in about
             two weeks.
           </p>
-          {CRESCIA_BOOKING_URL ? (
+          {s.from === "jose" ? (
+            <p className="mt-6 font-semibold">
+              Call or text Jose at (515) 390-4770. I&apos;m local in Des Moines and happy to show you in person.
+            </p>
+          ) : CRESCIA_BOOKING_URL ? (
             <a
               href={CRESCIA_BOOKING_URL}
               className="mt-6 inline-block rounded-full bg-white px-8 py-3.5 font-semibold text-[#2b2220]"
@@ -93,13 +97,7 @@ export default async function SpaDemo({ params }: { params: Promise<{ slug: stri
               Book a 15-minute call
             </a>
           ) : (
-            {s.from === "jose" ? (
-              <p className="mt-6 font-semibold">
-                Text Jose at (515) 390-4770. I&apos;m local in Des Moines and happy to show you in person.
-              </p>
-            ) : (
-              <p className="mt-6 font-semibold">Just reply to our email and we&apos;ll show you how it works on your line.</p>
-            )}
+            <p className="mt-6 font-semibold">Just reply to our email and we&apos;ll show you how it works on your line.</p>
           )}
         </section>
 
