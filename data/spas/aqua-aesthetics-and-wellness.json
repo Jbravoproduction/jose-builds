@@ -1,0 +1,32 @@
+{
+  "slug": "aqua-aesthetics-and-wellness",
+  "business": "Aqua Aesthetics & Wellness",
+  "city": "East Lansing, MI",
+  "kind": "med spa",
+  "receptionist": "Mia",
+  "hours": "Monday to Friday, 9 AM to 5 PM; closed Saturday and Sunday",
+  "treatments": [
+    "Botox and wrinkle relaxers",
+    "Dermal fillers",
+    "Morpheus8",
+    "BBL photofacial",
+    "Microneedling",
+    "Laser hair removal",
+    "Chemical peels",
+    "PRP/PRF treatments",
+    "Body contouring",
+    "Hair restoration",
+    "Hormone replacement therapy",
+    "Medical weight loss (GLP-1)",
+    "IV therapy"
+  ],
+  "pricing": "Pricing depends on each patient's goals and is confirmed at a consultation.",
+  "notes": "Every new client starts with a consultation. Beauty Bank membership (monthly payments into an Aqua wallet). Payment plans available. Sells Skinbetter skincare. Formerly Aqua Body Lab.",
+  "tries": [
+    "\"How does the Beauty Bank membership work?\"",
+    "\"Is Morpheus8 right for my jawline?\"",
+    "\"Can I talk to someone about weight loss after 5 PM?\""
+  ],
+  "color": "#6cc3dc",
+  "created": "2026-12-09"
+}

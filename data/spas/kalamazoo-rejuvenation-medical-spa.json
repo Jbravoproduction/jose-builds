@@ -1,0 +1,32 @@
+{
+  "slug": "kalamazoo-rejuvenation-medical-spa",
+  "business": "Kalamazoo Rejuvenation Medical Spa",
+  "city": "Kalamazoo, MI",
+  "kind": "med spa",
+  "owner": "Heather Rarick, NP",
+  "receptionist": "Chloe",
+  "hours": "Monday 10 AM to 5 PM, Tuesday 10 AM to 3 PM, Wednesday 10 AM to 4 PM, Thursday and Friday 10 AM to 5 PM; closed Saturday and Sunday",
+  "treatments": [
+    "Neurotoxins",
+    "Dermal fillers",
+    "Lip filler",
+    "Sculptra",
+    "MOXI laser",
+    "BBL HEROic",
+    "Laser hair removal",
+    "HydraFacial",
+    "Chemical peels",
+    "Microneedling",
+    "Medical weight loss",
+    "PDGF hair restoration"
+  ],
+  "pricing": "Winter specials through Dec 23: Deluxe HydraFacial Holiday Glow $175; Microneedling + PDGF series of 3 $1,500; MOXI Face + Neck $800 (Dec 7-11); laser hair reduction lip/chin or underarms, 6 sessions $600 (Dec 14-18). Other pricing is confirmed at a free consultation.",
+  "notes": "Free consultations. Payment plans, Beauty Bank and gift cards. Co-owned by Heather Rarick, NP and Ryan Rarick, with a Sciton-certified laser tech, a master esthetician and an RN injector.",
+  "tries": [
+    "\"Is the MOXI special still available this week?\"",
+    "\"Can I book a free consultation for fillers?\"",
+    "\"Do you have any Saturday appointments?\""
+  ],
+  "color": "#b89a86",
+  "created": "2026-12-09"
+}

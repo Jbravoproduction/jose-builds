@@ -1,0 +1,31 @@
+{
+  "slug": "proper-eu-medical-and-aesthetics-center",
+  "business": "Proper Eu Medical & Aesthetics Center",
+  "city": "Caledonia, MI",
+  "kind": "med spa",
+  "owner": "Ena Osterhouse, PA-C",
+  "receptionist": "Grace",
+  "hours": "Monday, Tuesday and Thursday 9 AM to 5 PM, Wednesday 9 AM to 7 PM, Friday 9 AM to 3 PM; closed Saturday and Sunday",
+  "treatments": [
+    "Botox, Dysport and Xeomin",
+    "Dermal fillers (Restylane, Juvederm, Sculptra, Bellafill, Radiesse)",
+    "PDO and InstaLift threads",
+    "Laser treatments and Soprano ICE laser hair removal",
+    "SkinPen microneedling",
+    "PRP and exosomes",
+    "Aveli cellulite treatment",
+    "GLP-1 weight loss",
+    "Bioidentical hormone therapy",
+    "IV infusion",
+    "DiamondGlow and chemical peels"
+  ],
+  "pricing": "Pricing depends on each patient's goals and is confirmed at a consultation.",
+  "notes": "Founded in 2022. Three PA-C providers. Membership program with savings and events. Cherry financing. Also runs Proper Eu Academy aesthetics training.",
+  "tries": [
+    "\"What is the membership and what does it include?\"",
+    "\"Do you do Aveli for cellulite?\"",
+    "\"Can I come in Wednesday evening?\""
+  ],
+  "color": "#9fb3ac",
+  "created": "2026-12-09"
+}

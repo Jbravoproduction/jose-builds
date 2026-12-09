@@ -1,0 +1,33 @@
+{
+  "slug": "inspirations-med-spa",
+  "business": "Inspirations Med Spa",
+  "city": "Portage, MI",
+  "kind": "med spa",
+  "receptionist": "Sophia",
+  "hours": "Monday and Tuesday 10 AM to 5 PM, Wednesday 8:30 AM to 5:30 PM, Thursday 8:30 AM to 7 PM, Friday 8 AM to 3 PM; closed weekends",
+  "treatments": [
+    "Botox and Dysport",
+    "Dermal fillers",
+    "Sculptra",
+    "PDO threads",
+    "Custom facials",
+    "Chemical peels",
+    "MOXI laser",
+    "HALO laser resurfacing",
+    "BBL photofacial",
+    "Tixel",
+    "Emsculpt NEO",
+    "Emsella",
+    "Laser hair removal",
+    "BHRT (Biote)"
+  ],
+  "pricing": "Pricing depends on each patient's goals and is confirmed at a consultation.",
+  "notes": "Free consultations. Membership program and financing. All-women team with 30+ years of combined experience. 536 Romence Rd Suite 105, Portage.",
+  "tries": [
+    "\"What is the 4-Defy Skin Transformation package?\"",
+    "\"How many Emsculpt NEO sessions do I need?\"",
+    "\"Can I come in Thursday evening?\""
+  ],
+  "color": "#a98bb0",
+  "created": "2026-12-09"
+}

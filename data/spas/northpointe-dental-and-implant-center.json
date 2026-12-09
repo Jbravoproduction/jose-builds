@@ -1,0 +1,30 @@
+{
+  "slug": "northpointe-dental-and-implant-center",
+  "business": "NorthPointe Dental & Implant Center",
+  "city": "Grand Rapids, MI",
+  "kind": "implant dental practice",
+  "owner": "Dr. Suk Jun Yun",
+  "receptionist": "Chloe",
+  "hours": "Monday, Wednesday to Friday 7:30 AM to 3:30 PM, Tuesday 10 AM to 7 PM; closed weekends",
+  "treatments": [
+    "Dental implants",
+    "All-on-6 implants",
+    "Implant-supported dentures",
+    "Mini dental implants",
+    "Guided implant surgery",
+    "Porcelain veneers",
+    "Cosmetic bonding",
+    "Crowns and bridges",
+    "Sedation dentistry",
+    "Teeth whitening"
+  ],
+  "pricing": "Single dental implant special: $3,000 (includes surgical guide, implant, abutment, crown and a free dental CT scan). All-on-6: $2,000 off per arch with a CBCT scan at no charge. Membership plans from $299 to $349 a year.",
+  "notes": "Two locations: Grand Rapids (680 3 Mile Rd NW) and Wyoming (5601 Wilson Ave SW). Financing and payment plans available with credit approval. In-house membership members get 15% off other procedures.",
+  "tries": [
+    "\"What is included in the $3,000 implant special?\"",
+    "\"Am I a candidate for All-on-6?\"",
+    "\"Can I come in after work on Tuesday?\""
+  ],
+  "color": "#3e9a6a",
+  "created": "2026-12-09"
+}

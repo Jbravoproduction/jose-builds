@@ -1,0 +1,30 @@
+{
+  "slug": "aesthetic-evolution",
+  "business": "Aesthetic Evolution",
+  "city": "Grand Rapids, MI",
+  "kind": "med spa",
+  "owner": "Haley Outcalt, FNP",
+  "receptionist": "Ava",
+  "hours": "Monday to Friday, 9 AM to 7 PM; closed Saturday and Sunday",
+  "treatments": [
+    "Wrinkle relaxers (Botox, Dysport, Xeomin)",
+    "Dermal fillers",
+    "Lip augmentation",
+    "Sculptra and Radiesse",
+    "Facial balancing",
+    "Full face rejuvenation",
+    "SkinPen microneedling",
+    "Chemical peels",
+    "Medical-grade skincare",
+    "Medical weight loss (Metabolic Method)"
+  ],
+  "pricing": "Pricing depends on each patient's goals and is confirmed at a consultation.",
+  "notes": "Consultations are booked by phone or the contact form. Haley co-founded the Functional Aesthetics Training Center of Michigan. Located at 900 Michigan St NE #3, Grand Rapids.",
+  "tries": [
+    "\"Do you offer lip filler for first-timers?\"",
+    "\"Can I book a consultation for Sculptra?\"",
+    "\"Are you open on Saturdays?\""
+  ],
+  "color": "#b8a89a",
+  "created": "2026-12-09"
+}

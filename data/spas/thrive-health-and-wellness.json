@@ -1,0 +1,31 @@
+{
+  "slug": "thrive-health-and-wellness",
+  "business": "Thrive Health & Wellness",
+  "city": "Kalamazoo, MI",
+  "kind": "wellness clinic",
+  "owner": "Dr. Allie Chatson, DNP, FNP-C",
+  "receptionist": "Ava",
+  "hours": "Monday 10 AM to 5 PM, Tuesday 9 AM to 5 PM, Wednesday to Friday 10 AM to 5 PM, Saturday 11 AM to 3 PM; closed Sunday",
+  "treatments": [
+    "Medical weight loss (semaglutide and tirzepatide)",
+    "Lipotropic injections",
+    "IV therapy",
+    "Bioidentical hormone replacement therapy",
+    "Vitamin injections",
+    "InBody scan",
+    "PRP and PRF hair restoration",
+    "Botox and neurotoxins",
+    "Dermal fillers",
+    "Microneedling",
+    "HydraFacial"
+  ],
+  "pricing": "Pricing depends on each patient's goals and is confirmed at a consultation.",
+  "notes": "Weight loss program starts with an EKG, physical exam and InBody scan, with monthly visits included. VIP Membership. Financing through Cherry.",
+  "tries": [
+    "\"What happens at the first weight loss visit?\"",
+    "\"Do you offer hormone therapy for women?\"",
+    "\"Can I come in on Saturday?\""
+  ],
+  "color": "#7fa6c9",
+  "created": "2026-12-09"
+}

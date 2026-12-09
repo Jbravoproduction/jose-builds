@@ -1,0 +1,30 @@
+{
+  "slug": "skin-envy-non-surgical-weight-loss-centers",
+  "business": "Skin Envy Non-Surgical Weight Loss Centers",
+  "city": "Grand Rapids, MI",
+  "kind": "medical weight loss clinic",
+  "receptionist": "Grace",
+  "hours": "Monday to Thursday, 9 AM to 5 PM; Friday, 9 AM to 3 PM; by appointment only",
+  "treatments": [
+    "Semaglutide",
+    "Tirzepatide",
+    "HCG injections",
+    "Sermorelin",
+    "B12/MIC injections",
+    "NAD injections",
+    "BodyFX and MiniFX fat reduction",
+    "Hydrafacial",
+    "IPL photofacial",
+    "Laser hair removal",
+    "Infrared sauna"
+  ],
+  "pricing": "GLP-1 plans are currently offered at 40% reduced pricing for a limited time. Exact pricing is confirmed at a consultation.",
+  "notes": "Celebrating 23 years in business. Payment plans available; accepts all major credit cards. Free B12/MIC with a year of Sermorelin (current promotion).",
+  "tries": [
+    "\"How does the semaglutide program work?\"",
+    "\"Is the 40% off GLP-1 deal still going?\"",
+    "\"Can I book an appointment for Friday afternoon?\""
+  ],
+  "color": "#c9939e",
+  "created": "2026-12-09"
+}
