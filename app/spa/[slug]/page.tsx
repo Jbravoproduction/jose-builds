@@ -11,7 +11,7 @@ export function generateStaticParams() {
 export async function generateMetadata({ params }: { params: Promise<{ slug: string }> }): Promise<Metadata> {
   const s = getSpa((await params).slug);
   return {
-    title: s ? `Meet ${s.business}'s AI front desk · Crescia` : "Crescia AI front desk demo",
+    title: s ? `Meet ${s.business}'s AI front desk${s.from === "jose" ? "" : " · Crescia"}` : "AI front desk demo",
     robots: { index: false, follow: false },
   };
 }
@@ -36,7 +36,7 @@ export default async function SpaDemo({ params }: { params: Promise<{ slug: stri
   return (
     <div className="min-h-screen bg-[#faf7f2] font-sans text-[#2b2220]">
       <div className="bg-[#2b2220] px-4 py-2.5 text-center text-xs text-[#f3ebe1] sm:text-sm">
-        Free demo made for {s.business} by Crescia. Not connected to your phone line yet.
+        Free demo made for {s.business} by {s.from === "jose" ? "Jose Bravo" : "Crescia"}. Not connected to your phone line yet.
       </div>
 
       <main className="mx-auto flex max-w-3xl flex-col items-center gap-12 px-5 py-14 text-center">
@@ -65,7 +65,7 @@ export default async function SpaDemo({ params }: { params: Promise<{ slug: stri
 
         <section className="w-full text-left">
           <h2 className="mb-5 text-center text-3xl" style={serif}>
-            The full Crescia Booking System
+            {s.from === "jose" ? "Everything it can do for you" : "The full Crescia Booking System"}
           </h2>
           <div className="grid gap-4 sm:grid-cols-2">
             {system.map(([h, t]) => (
@@ -93,11 +93,17 @@ export default async function SpaDemo({ params }: { params: Promise<{ slug: stri
               Book a 15-minute call
             </a>
           ) : (
-            <p className="mt-6 font-semibold">Just reply to our email and we&apos;ll show you how it works on your line.</p>
+            {s.from === "jose" ? (
+              <p className="mt-6 font-semibold">
+                Text Jose at (515) 390-4770. I&apos;m local in Des Moines and happy to show you in person.
+              </p>
+            ) : (
+              <p className="mt-6 font-semibold">Just reply to our email and we&apos;ll show you how it works on your line.</p>
+            )}
           )}
         </section>
 
-        <p className="text-xs text-[#9a8b80]">Crescia · AI booking systems for med spas and clinics</p>
+        <p className="text-xs text-[#9a8b80]">{s.from === "jose" ? "Jose Bravo · Des Moines, Iowa" : "Crescia · AI booking systems for med spas and clinics"}</p>
       </main>
     </div>
   );

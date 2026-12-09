@@ -21,6 +21,8 @@ export type Spa = {
   tries?: string[];
   color: string;
   created: string;
+  /** "jose" = Jose's own outreach by text (his name and number on the page); default is Crescia email outreach. */
+  from?: "jose" | "crescia";
 };
 
 const DIR = path.join(process.cwd(), "data", "spas");
