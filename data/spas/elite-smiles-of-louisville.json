@@ -1,0 +1,27 @@
+{
+  "slug": "elite-smiles-of-louisville",
+  "business": "Elite Smiles of Louisville",
+  "city": "Louisville, KY",
+  "kind": "cosmetic dental practice",
+  "receptionist": "Sophia",
+  "hours": "Monday, Wednesday and Thursday 8 AM to 5 PM, Tuesday 8 AM to 7 PM, Friday 8 AM to 1 PM, one Saturday a month 8 AM to 1 PM",
+  "treatments": [
+    "Cosmetic dentistry",
+    "Dental implants",
+    "Invisalign",
+    "Teeth whitening",
+    "Crowns and bridges",
+    "Sedation dentistry",
+    "Emergency dentistry",
+    "Family and preventive care"
+  ],
+  "pricing": "Pricing depends on each patient's goals and is confirmed at a consultation.",
+  "notes": "Family-owned practice. 100% financing available. Elite Smiles Club in-house plan for patients without insurance. Accepts most insurance.",
+  "tries": [
+    "\"Do you have financing for implants?\"",
+    "\"I don't have insurance, how does the Elite Smiles Club work?\"",
+    "\"Can I come in Tuesday evening?\""
+  ],
+  "color": "#2f5d8a",
+  "created": "2026-12-10"
+}

@@ -1,0 +1,28 @@
+{
+  "slug": "kainos-aesthetics",
+  "business": "Kainos Aesthetics",
+  "city": "Lexington, KY",
+  "kind": "med spa",
+  "receptionist": "Mia",
+  "hours": "Monday to Friday, 9 AM to 5 PM",
+  "treatments": [
+    "Botox and Dysport",
+    "Dermal fillers",
+    "Sculptra",
+    "PRF",
+    "Facials",
+    "Microneedling",
+    "Chemical peels",
+    "BBL and MOXI lasers",
+    "Hormone replacement"
+  ],
+  "pricing": "Pricing depends on each patient's goals and is confirmed at a consultation.",
+  "notes": "Founded by nurse practitioners Mallory Guagenti and Rachael Bradford. Second location in Ft. Mitchell, KY. 'The Club' membership available.",
+  "tries": [
+    "\"What does The Club membership include?\"",
+    "\"Can I book a MOXI laser treatment?\"",
+    "\"Which location is closest to Cincinnati?\""
+  ],
+  "color": "#a8b5a2",
+  "created": "2026-12-10"
+}

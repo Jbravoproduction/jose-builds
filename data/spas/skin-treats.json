@@ -1,0 +1,30 @@
+{
+  "slug": "skin-treats",
+  "business": "Skin Treats",
+  "city": "Louisville, KY",
+  "kind": "med spa",
+  "owner": "Jenny Giudice, CRNA, APRN",
+  "receptionist": "Grace",
+  "hours": "Monday to Thursday 8:30 AM to 5 PM, Friday and Saturday 8:30 AM to 3 PM; closed Sunday",
+  "treatments": [
+    "Botox, Xeomin, Dysport, Jeuveau and Daxxify",
+    "Fillers and biostimulators",
+    "SkinPen and RF microneedling",
+    "Pico laser",
+    "Erbium resurfacing",
+    "Tixel",
+    "Ultherapy PRIME",
+    "VI Peel",
+    "PRP facials",
+    "PRP hair restoration"
+  ],
+  "pricing": "Treatment pricing is shared on request and confirmed at a complimentary consultation. Current special: $50 off any new service over $249.",
+  "notes": "Founder Jenny Giudice spent 20 years in anesthesia before opening Skin Treats. Complimentary consultations, memberships and payment plans.",
+  "tries": [
+    "\"How much is Ultherapy?\"",
+    "\"Is the $50 off special for new clients?\"",
+    "\"Do I need a consultation before Tixel?\""
+  ],
+  "color": "#c9a9a6",
+  "created": "2026-12-10"
+}

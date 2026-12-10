@@ -1,0 +1,30 @@
+{
+  "slug": "schaefer-advanced-dentistry",
+  "business": "Schaefer Advanced Dentistry",
+  "city": "Louisville, KY",
+  "kind": "cosmetic dental practice",
+  "receptionist": "Chloe",
+  "hours": "Monday and Tuesday 8 AM to 5 PM, Wednesday and Thursday 7 AM to 2:30 PM, Friday by appointment; closed weekends",
+  "treatments": [
+    "Dental implants",
+    "Porcelain veneers",
+    "Invisalign",
+    "Full Smile Upgrade",
+    "Teeth whitening",
+    "Cosmetic bonding",
+    "Crowns and bridges",
+    "Dentures",
+    "Botox",
+    "TMJ treatment",
+    "Sedation dentistry"
+  ],
+  "pricing": "Pricing depends on each patient's goals and is confirmed at a consultation.",
+  "notes": "Dr. David Schaefer, DMD and Dr. Anna Malone. Cosmetic-focused practice on Shelbyville Rd.",
+  "tries": [
+    "\"What is the Full Smile Upgrade?\"",
+    "\"Am I a candidate for dental implants?\"",
+    "\"Do you offer sedation for nervous patients?\""
+  ],
+  "color": "#4a6a8a",
+  "created": "2026-12-10"
+}

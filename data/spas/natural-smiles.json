@@ -1,0 +1,29 @@
+{
+  "slug": "natural-smiles",
+  "business": "Natural Smiles",
+  "city": "Louisville, KY",
+  "kind": "cosmetic dental practice",
+  "receptionist": "Grace",
+  "hours": "Monday to Wednesday 9 AM to 5 PM, Thursday 9 AM to 2 PM; closed Friday to Sunday",
+  "treatments": [
+    "Porcelain veneers",
+    "Microthin veneers",
+    "Smile makeovers",
+    "Invisalign",
+    "Teeth whitening (KoR and ZOOM)",
+    "Cosmetic bonding",
+    "Gummy smile treatment",
+    "Dental implants",
+    "Full-mouth reconstruction",
+    "TMJ treatment"
+  ],
+  "pricing": "New Patient Special: $149 for exam and X-rays (in absence of gum disease). Smile Care plan members get 10% off cosmetic work paid in full. Other treatment pricing is confirmed at a consultation.",
+  "notes": "Founded by Dr. Kiran Gill, DMD, with Dr. Dave Watkins, DMD. CareCredit accepted. Calls itself the first Clean Air Dental Office in Louisville.",
+  "tries": [
+    "\"What's the difference between microthin veneers and regular veneers?\"",
+    "\"What's included in the $149 new patient special?\"",
+    "\"Can I get in on a Friday?\""
+  ],
+  "color": "#5e9c94",
+  "created": "2026-12-10"
+}

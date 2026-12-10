@@ -1,0 +1,29 @@
+{
+  "slug": "wolf-hair-restoration",
+  "business": "Wolf Hair Restoration",
+  "city": "Cincinnati, OH",
+  "kind": "hair restoration clinic",
+  "receptionist": "Mia",
+  "hours": "Monday to Friday 9 AM to 5 PM; closed weekends",
+  "treatments": [
+    "FUE hair transplant",
+    "FUT hair transplant",
+    "ARTAS robotic hair transplant",
+    "PRP for hair loss",
+    "Prescription hair loss treatments",
+    "Laser hair therapy",
+    "Women's hair restoration",
+    "Hormone replacement",
+    "IV therapy",
+    "Medical weight loss"
+  ],
+  "pricing": "Pricing depends on each patient's goals and is confirmed at a consultation. In-person consultations are free for a limited time, and online photo consultations are free.",
+  "notes": "Celebrating 30 years. Medical Director Dr. Scott Welden. Free virtual consultations: send 2 photos for Dr. Welden to review. Interest-free financing and flexible payment plans.",
+  "tries": [
+    "\"Is the consultation really free?\"",
+    "\"How does the online photo consultation work?\"",
+    "\"Do you offer financing for a hair transplant?\""
+  ],
+  "color": "#2f4a6d",
+  "created": "2026-12-10"
+}

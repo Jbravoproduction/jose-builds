@@ -1,0 +1,31 @@
+{
+  "slug": "louwellspa",
+  "business": "LouWellSpa",
+  "city": "Louisville, KY",
+  "kind": "wellness clinic",
+  "owner": "Genny Sanders, DNP, APRN",
+  "receptionist": "Ava",
+  "hours": "Monday, Tuesday, Thursday and Friday 10 AM to 4 PM; closed Wednesday and weekends",
+  "treatments": [
+    "Medical weight loss (semaglutide)",
+    "Hormone optimization and pellets",
+    "IV therapy and NAD+",
+    "Vitamin injections",
+    "Botox and Dysport",
+    "Fillers and Sculptra",
+    "PDO threads",
+    "Morpheus8",
+    "IPL",
+    "DiamondGlow",
+    "Microneedling"
+  ],
+  "pricing": "Weight loss: free consultation, $450 medical management fee (includes first labs), medication extra. IV hydration with nutrients $159 (500 ml) or $179 (1000 ml), buy 4 get 1 free. NAD drip $250 to $725. Vitamin shots $30 or 4 for $100. Hormone labs and consult $199, then $150 a month or $1,500 a year. Botox from $4.25 a unit, fillers from $375. Spa membership $175 a month.",
+  "notes": "Medical boutique and IV lounge. Free weight loss consultations. Cherry financing and Alle accepted. Monthly memberships and a text rewards club.",
+  "tries": [
+    "\"How much is the weight loss program?\"",
+    "\"Is the weight loss consultation free?\"",
+    "\"Can I get an IV drip on Friday?\""
+  ],
+  "color": "#2f5d62",
+  "created": "2026-12-10"
+}

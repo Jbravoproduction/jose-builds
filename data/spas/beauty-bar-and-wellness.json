@@ -1,0 +1,30 @@
+{
+  "slug": "beauty-bar-and-wellness",
+  "business": "Beauty Bar & Wellness",
+  "city": "Louisville, KY",
+  "kind": "med spa",
+  "receptionist": "Chloe",
+  "hours": "Tuesday and Wednesday 9 AM to 7 PM, Thursday and Friday 9 AM to 5 PM, Saturday 9 AM to 4 PM by appointment only; closed Sunday and Monday",
+  "treatments": [
+    "Botox, Dysport, Jeuveau, Xeomin, Letybo and Daxxify",
+    "Dermal fillers and biostimulators",
+    "PDO threads",
+    "Virtue RF microneedling",
+    "UltraClear laser resurfacing",
+    "Laser hair removal",
+    "Spider vein and tattoo removal",
+    "Chemical peels",
+    "Biote hormone therapy",
+    "IV and NAD+ therapy",
+    "Medical weight loss"
+  ],
+  "pricing": "Pricing depends on each patient's goals and is confirmed at a consultation.",
+  "notes": "Three nurse practitioner providers on La Grange Rd in east Louisville. Payment plans available. Over 300 five-star reviews.",
+  "tries": [
+    "\"Can I come in on a Saturday for Botox?\"",
+    "\"What is UltraClear laser resurfacing?\"",
+    "\"Do you offer payment plans?\""
+  ],
+  "color": "#d8a7b1",
+  "created": "2026-12-10"
+}

@@ -1,0 +1,31 @@
+{
+  "slug": "xo-aesthetic-refinery",
+  "business": "XO Aesthetic Refinery",
+  "city": "Louisville, KY",
+  "kind": "med spa",
+  "receptionist": "Ava",
+  "hours": "Monday to Friday, 9 AM to 5 PM",
+  "treatments": [
+    "Botox, Dysport and Xeomin",
+    "Dermal fillers",
+    "Sculptra and Radiesse",
+    "PDO threads",
+    "SkinVive",
+    "HydraFacial",
+    "RF microneedling",
+    "CO2 laser resurfacing",
+    "IPL",
+    "Laser hair removal",
+    "Weight management",
+    "IV therapy"
+  ],
+  "pricing": "Pricing depends on each patient's goals and is confirmed at a consultation.",
+  "notes": "Boutique med spa on Frankfort Ave in St. Matthews with private treatment rooms. Medical Director Jana Brewer, CRNA. Cherry financing, memberships and gift cards available.",
+  "tries": [
+    "\"I'm a new client, can I book a Botox appointment?\"",
+    "\"Do you offer financing for CO2 laser?\"",
+    "\"What's the difference between Sculptra and filler?\""
+  ],
+  "color": "#b89a8e",
+  "created": "2026-12-10"
+}

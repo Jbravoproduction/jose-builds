@@ -1,0 +1,27 @@
+{
+  "slug": "dermcare-practitioners",
+  "business": "DermCARE Practitioners",
+  "city": "Louisville, KY",
+  "kind": "med spa",
+  "receptionist": "Sophia",
+  "hours": "Monday to Thursday 8:30 AM to 4:30 PM, Friday 9 AM to 12 PM; closed weekends",
+  "treatments": [
+    "Botox, Xeomin, Jeuveau, Letybo and Dysport",
+    "Dermal fillers (Juvederm, Restylane, Radiesse, Teosyal)",
+    "Microneedling",
+    "VI Peel",
+    "Glass Skin Micro-Infusion",
+    "Diode laser hair reduction",
+    "Plasma pen skin tightening",
+    "Benign lesion and skin tag removal"
+  ],
+  "pricing": "Filler: $550 per 1 cc, $300 per 1/2 cc. Microneedling with HA $299, with exosomes and PDRN $375, 3-pack $750. VI Peel from $299. Glass Skin Micro-Infusion $280. Laser hair reduction 6-pack: small area $359, medium area $499. Plasma pen from $150. DermCARE Club membership $350 a year. $50 off tox plus $50 off a VI Peel done the same visit.",
+  "notes": "Serving Louisville since 2018. Cosmetic care led by Christy Quire Baker, DCNP, APRN, with 25+ years of experience. Cherry financing available.",
+  "tries": [
+    "\"How much is filler per syringe?\"",
+    "\"What comes with the DermCARE Club membership?\"",
+    "\"Can I get Botox and a VI Peel on the same visit?\""
+  ],
+  "color": "#5e8c9a",
+  "created": "2026-12-10"
+}
