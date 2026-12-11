@@ -2,7 +2,7 @@ import { put, list } from "@vercel/blob";
 import { generateText } from "ai";
 
 /** The Website Lab: AI-built sites that owners claim for $179/mo. */
-export const MODEL = "anthropic/claude-sonnet-5.5";
+export const MODEL = process.env.LAB_MODEL || "anthropic/claude-sonnet-5.5";
 export const PRICE = "$179/mo";
 
 export type Brief = {

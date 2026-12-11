@@ -91,6 +91,38 @@ img{display:block;max-width:100%}
 .reach p{margin-top:28px;font-size:15px}
 footer{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;padding:24px;font-size:12px;letter-spacing:.08em;text-transform:uppercase}
 :focus-visible{outline:3px solid var(--ink);outline-offset:4px}
+
+/* ---------- sales ---------- */
+.buildcta{background:var(--ink);color:var(--paper);padding:14vh 0;text-align:center;position:relative;overflow:hidden}
+.buildcta h2{font:400 clamp(70px,13vw,210px)/.85 Anton,sans-serif;text-transform:uppercase}
+.buildcta h2 em{font-style:normal;color:var(--lime)}
+.buildcta p{max-width:560px;margin:26px auto 0;font-size:19px;color:#cfcfc6}
+.pill{display:inline-flex;align-items:center;gap:12px;margin-top:36px;padding:22px 36px;border-radius:999px;background:var(--lime);color:var(--ink);font-size:18px;font-weight:800;letter-spacing:.02em;transition:transform .25s var(--ease)}
+.pill:hover{transform:scale(1.05) rotate(-1deg)}
+.compare{padding:16vh 0}
+.compare h2,.how h2,.faq h2{font:400 clamp(60px,9vw,140px)/.85 Anton,sans-serif;text-transform:uppercase}
+.cols{display:grid;grid-template-columns:1fr 1fr;gap:20px;margin-top:7vh}
+.col{border:3px solid var(--ink);border-radius:32px;padding:34px}
+.col.us{background:var(--ink);color:var(--lime);transform:rotate(-1deg)}
+.col h3{font:400 40px/1 Anton,sans-serif;text-transform:uppercase}
+.col .price{font:400 clamp(54px,7vw,96px)/1 Anton,sans-serif;margin:18px 0}
+.col ul{list-style:none;display:grid;gap:12px;font-size:17px}
+.col li::before{content:"→ ";font-weight:800}
+.col.them li::before{content:"✕ "}
+.src{margin-top:18px;font-size:12px;opacity:.65}
+.src a{text-decoration:underline}
+.how{padding:6vh 0 16vh}
+.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;margin-top:7vh}
+.st{border-top:3px solid var(--ink);padding-top:20px}
+.st b{display:block;font:400 72px/1 Anton,sans-serif}
+.st h3{font-size:22px;margin:10px 0 6px;font-weight:800}
+.faq{padding:0 0 16vh}
+.faq details{border-top:3px solid var(--ink);padding:22px 0}
+.faq summary{cursor:pointer;font-size:24px;font-weight:800;list-style:none;display:flex;justify-content:space-between}
+.faq summary::after{content:"+";font:400 32px/1 Anton,sans-serif}
+.faq details[open] summary::after{content:"–"}
+.faq details p{margin-top:12px;font-size:17px;max-width:760px;font-weight:500}
+@media (max-width:900px){.cols,.steps{grid-template-columns:1fr}.col.us{transform:none}}
 @media (max-width:900px){.grid{grid-template-columns:1fr 1fr}.device{width:72vw}.nav ul{display:none}.hero__script{right:4vw;top:62%}}
 @media (max-width:560px){.grid{grid-template-columns:1fr}.big-text{text-indent:0}}
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}.hero__word span{transform:none}.squiggle path{stroke-dashoffset:0}.big-text .w{opacity:1}}
@@ -107,7 +139,7 @@ footer{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;paddin
 <header class="nav">
   <a class="x" href="#top" aria-label="The Website Lab, back to top">✕</a>
   <span class="badge" aria-hidden="true"><i></i></span>
-  <ul><li><a href="#work">Work</a></li><li><a href="#about">Studio</a></li><li><a href="#contact">Contact</a></li></ul>
+  <ul><li><a href="#work">Work</a></li><li><a href="#pricing">Pricing</a></li><li><a href="/build">Build yours</a></li></ul>
 </header>
 
 <main id="top">
@@ -144,11 +176,67 @@ footer{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;paddin
     </div>
   </section>
 
+
+  <section class="buildcta" aria-labelledby="build-h">
+    <div class="wrap">
+      <p class="label" style="color:var(--lime)">Try it now, free</p>
+      <h2 id="build-h">Build yours<br><em>in 60 seconds</em></h2>
+      <p>Chat with Lab, our AI builder. Tell it about your business, add your photos, and watch your website get built while you wait. Ask for changes in plain words.</p>
+      <a class="pill" href="/build">Build my website →</a>
+    </div>
+  </section>
+
+  <section class="compare" id="pricing" aria-labelledby="price-h">
+    <div class="wrap">
+      <p class="label">Pricing</p>
+      <h2 id="price-h">Why pay thousands?</h2>
+      <div class="cols">
+        <div class="col them">
+          <h3>A typical agency</h3>
+          <div class="price">$3,000+</div>
+          <ul><li>Thousands due up front</li><li>Weeks before your site is live</li><li>Edits billed by the hour</li><li>Hosting and upkeep paid separately</li></ul>
+          <p class="src">Agency design commonly runs $3,000 to $30,000+, per <a href="https://www.webfx.com/web-design/pricing/website-costs~/" target="_blank" rel="noopener">WebFX's 2026 pricing guide</a>.</p>
+        </div>
+        <div class="col us">
+          <h3>The Website Lab</h3>
+          <div class="price">$179/mo</div>
+          <ul><li>$0 up front</li><li>Your site built today, live on your domain within a day</li><li>Changes anytime, done by Jose</li><li>Hosting, SSL and upkeep included</li><li>12-month minimum, then month to month</li></ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="how" aria-labelledby="how-h">
+    <div class="wrap">
+      <p class="label">How it works</p>
+      <h2 id="how-h">Four steps</h2>
+      <div class="steps">
+        <div class="st"><b>01</b><h3>Chat with Lab</h3><p>Answer a few questions about your business and add your photos.</p></div>
+        <div class="st"><b>02</b><h3>See it live</h3><p>Your site appears in about a minute. Ask for any change.</p></div>
+        <div class="st"><b>03</b><h3>Claim it</h3><p>Love it? Claim it for $179/mo with a card on a secure Stripe checkout.</p></div>
+        <div class="st"><b>04</b><h3>Go live</h3><p>Jose texts you within a day to connect your domain and add final touches.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="faq" aria-labelledby="faq-h">
+    <div class="wrap">
+      <h2 id="faq-h">Questions</h2>
+      <div style="margin-top:6vh">
+        <details><summary>Is it really built for my business?</summary><p>Yes. It uses your name, services, area and photos, and Jose personally checks and finishes every site before it goes on your domain.</p></details>
+        <details><summary>What do I get for $179 a month?</summary><p>The website, hosting, SSL security, connecting your domain, and changes whenever you need them: new photos, new services, new hours, new sections.</p></details>
+        <details><summary>What if I want to cancel?</summary><p>After the first 12 months you can cancel anytime. When service ends, the site is taken offline at the end of the paid month.</p></details>
+        <details><summary>Can I use my own photos and logo?</summary><p>Yes. Add them in the chat with Lab, or send them to Jose anytime and he'll swap them in.</p></details>
+        <details><summary>Who builds it?</summary><p>Lab, our AI builder, makes the first version in a minute. Jose Bravo, a web designer in Des Moines, finishes it and looks after it.</p></details>
+      </div>
+    </div>
+  </section>
+
   <section class="reach" id="contact" aria-labelledby="reach-h">
     <div>
       <h2 id="reach-h">Reach <em>out</em></h2>
-      <a class="mag" id="mag" href="sms:+15153904770"><span>Text Jose</span></a>
-      <p>(515) 390-4770 · A free preview of your new site, made for your business</p>
+      <a class="mag" id="mag" href="/build"><span>Build yours</span></a>
+      <p>Rather talk first? Text Jose at <a href="sms:+15153904770" style="text-decoration:underline">(515) 390-4770</a></p>
     </div>
   </section>
 </main>
