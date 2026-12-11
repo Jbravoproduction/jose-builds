@@ -1,0 +1,3 @@
+[{"id":"phone-number","match":"(515) 390-4770","reason":"Jose Bravo's own business line in the demo credit; it is the point of the demo (CLAUDE.md rule)"},
+ {"id":"assets","reason":"the build sandbox blocks images.unsplash.com and Google Fonts; checked on the deployed page instead"},
+ {"id":"empty-visual","reason":"same sandbox block: the Unsplash photos load on the deployed page"}]

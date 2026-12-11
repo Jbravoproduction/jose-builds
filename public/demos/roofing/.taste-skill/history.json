@@ -1,0 +1,25 @@
+{
+  "moments": [
+    {
+      "id": "photo-chapters",
+      "at": "2026-12-11T06:02:43.462Z",
+      "seed": "2116da0d"
+    },
+    {
+      "id": "word-highlight",
+      "at": "2026-12-11T06:02:43.462Z",
+      "seed": "2116da0d"
+    }
+  ],
+  "palettes": [
+    "cobalt-on-sand"
+  ],
+  "types": [
+    "albert"
+  ],
+  "dealt": [
+    "albert",
+    "source-serif",
+    "hanken"
+  ]
+}
