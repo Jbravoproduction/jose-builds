@@ -1,0 +1,27 @@
+{
+  "slug": "adp-medical-services",
+  "business": "ADP Medical Services",
+  "city": "Tucson, AZ",
+  "kind": "medical weight loss clinic",
+  "owner": "Jackie L. Camargo, FNP-C",
+  "receptionist": "Ava",
+  "hours": "Tuesday to Friday with some evening and Saturday hours; closed Sunday and Monday",
+  "treatments": [
+    "Supervised weight loss (Metabolic Reset Program)",
+    "HCG detox program",
+    "B12 injections",
+    "Women's bioidentical hormones",
+    "Men's testosterone therapy",
+    "Peptide therapy",
+    "Botox and Xeomin"
+  ],
+  "pricing": "Pricing depends on each patient's goals and is confirmed at a consultation.",
+  "notes": "Free consultation. Owned by nurse practitioner Jackie L. Camargo, FNP-C. Call, text or email to schedule.",
+  "tries": [
+    "\"Is the consultation free?\"",
+    "\"How does the Metabolic Reset Program work?\"",
+    "\"Can I come in on a Saturday?\""
+  ],
+  "color": "#5a9fbd",
+  "created": "2026-12-11"
+}

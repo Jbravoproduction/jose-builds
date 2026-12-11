@@ -1,0 +1,28 @@
+{
+  "slug": "schumer-dental",
+  "business": "Schumer Dental",
+  "city": "Tucson, AZ",
+  "kind": "cosmetic dental practice",
+  "owner": "Dr. Corey Schumer",
+  "receptionist": "Grace",
+  "hours": "Monday to Thursday 8 AM to 5 PM, Friday 8 AM to 2 PM; closed weekends",
+  "treatments": [
+    "Porcelain veneers",
+    "Teeth whitening",
+    "Clear aligners",
+    "Implant crowns",
+    "Same-day crowns",
+    "Bridges",
+    "Dentures and hybrid dentures",
+    "Emergency care"
+  ],
+  "pricing": "Pricing depends on each patient's goals and is confirmed at a consultation.",
+  "notes": "Free 5-minute Meet & Greet with Dr. Schumer. Doctor-owned and independent: Dr. Schumer personally handles every case. Offices in East Tucson and Oro Valley. CareCredit, Cherry, HSA and FSA. No walk-ins.",
+  "tries": [
+    "\"Can I meet Dr. Schumer before booking?\"",
+    "\"How much do veneers cost?\"",
+    "\"Do you have an office in Oro Valley?\""
+  ],
+  "color": "#3e6a7a",
+  "created": "2026-12-11"
+}

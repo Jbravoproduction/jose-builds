@@ -1,0 +1,29 @@
+{
+  "slug": "dr-rejali-hair-and-skin-institute",
+  "business": "Dr. Rejali Hair & Skin Institute",
+  "city": "Scottsdale, AZ",
+  "kind": "hair restoration clinic",
+  "owner": "Dr. Farhad Rejali",
+  "receptionist": "Chloe",
+  "hours": "Monday to Friday, 9:20 AM to 5 PM; closed weekends",
+  "treatments": [
+    "FUE hair transplant",
+    "FUT hair transplant",
+    "Long Hair and Non-Shaven FUE",
+    "Beard and eyebrow transplants",
+    "Chest-to-scalp FUE",
+    "PRP for hair loss",
+    "Female hair restoration",
+    "Dermal fillers",
+    "Microneedling"
+  ],
+  "pricing": "Megasession pricing is $4 to $5 per graft. Your total depends on how many grafts you need, confirmed at a free consultation.",
+  "notes": "Free consultation with Dr. Rejali himself. Payment plans available. Travel and hotel packages for out-of-state patients, including Denver and Las Vegas.",
+  "tries": [
+    "\"How much is a hair transplant per graft?\"",
+    "\"Can I get a consultation if I live in Denver?\"",
+    "\"Do you do non-shaven FUE?\""
+  ],
+  "color": "#6e5a45",
+  "created": "2026-12-11"
+}

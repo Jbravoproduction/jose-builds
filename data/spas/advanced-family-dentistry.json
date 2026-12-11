@@ -1,0 +1,30 @@
+{
+  "slug": "advanced-family-dentistry",
+  "business": "Advanced Family Dentistry",
+  "city": "Tucson, AZ",
+  "kind": "implant dental practice",
+  "receptionist": "Sophia",
+  "hours": "Monday and Thursday 8 AM to 5 PM, Tuesday and Wednesday 7 AM to 6 PM, Friday 8 AM to 2 PM; closed weekends",
+  "treatments": [
+    "Dental implants",
+    "All-on-4",
+    "Invisalign",
+    "Veneers",
+    "Teeth whitening",
+    "Full-mouth reconstruction",
+    "Dentures and partials",
+    "IV sedation",
+    "Root canals",
+    "Wisdom teeth",
+    "Emergency care"
+  ],
+  "pricing": "Single-tooth implant packages start at $3,000 for straightforward cases, including placement, the implant, a standard abutment and the final crown. Other pricing is confirmed at a consultation.",
+  "notes": "Implants placed in-house. Dentists include Payam K. Asadi DMD, Chris Sun DMD, Ron Malakpour DDS MS and Justin Rider DDS. Implant consults include a 3D CBCT scan. Financing and payment plans. Contracted with most insurance plans. Accepting new patients.",
+  "tries": [
+    "\"How much is a single implant?\"",
+    "\"Do you do All-on-4?\"",
+    "\"Can I be sedated for my implant?\""
+  ],
+  "color": "#2f5d73",
+  "created": "2026-12-11"
+}

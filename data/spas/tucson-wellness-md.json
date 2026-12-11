@@ -1,0 +1,31 @@
+{
+  "slug": "tucson-wellness-md",
+  "business": "Tucson Wellness MD",
+  "city": "Tucson, AZ",
+  "kind": "wellness clinic",
+  "receptionist": "Mia",
+  "hours": "Tuesday to Thursday 8 AM to 5 PM (after 5 by appointment), Friday 8 AM to 4 PM; closed Monday",
+  "treatments": [
+    "Medical weight loss",
+    "Fat loss injections",
+    "Peptide therapy",
+    "Testosterone therapy for men and women",
+    "Menopause therapy",
+    "NAD+ IV therapy",
+    "Regenerative medicine",
+    "PRP",
+    "Botox and Dysport",
+    "Dermal fillers",
+    "Medical microneedling",
+    "Peels"
+  ],
+  "pricing": "The first consultation is $150 with Dr. Minor or $50 with our other clinicians. Cancellations within 24 hours or no-shows have a $25 fee. Program pricing is confirmed at the consultation.",
+  "notes": "Three Tucson-area locations: Tanque Verde, Oro Valley and Vail. Cherry financing. HSA and FSA accepted, no insurance.",
+  "tries": [
+    "\"How much is the first consultation?\"",
+    "\"Which location is closest to Oro Valley?\"",
+    "\"Do you do testosterone therapy for women?\""
+  ],
+  "color": "#5e7d6f",
+  "created": "2026-12-11"
+}

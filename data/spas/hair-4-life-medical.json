@@ -1,0 +1,28 @@
+{
+  "slug": "hair-4-life-medical",
+  "business": "Hair 4 Life Medical",
+  "city": "Scottsdale, AZ",
+  "kind": "hair restoration clinic",
+  "owner": "Dr. Ramona Kelemen",
+  "receptionist": "Mia",
+  "hours": "Tuesday to Saturday, 9 AM to 5 PM; closed Sunday and Monday",
+  "treatments": [
+    "FUE hair transplant (Long Hair, Non-Shave, Sapphire)",
+    "FUT strip",
+    "DHI",
+    "ARTAS robotic hair transplant",
+    "Body hair transplant",
+    "Corrective hair transplant",
+    "PRP",
+    "Scalp micropigmentation"
+  ],
+  "pricing": "Pricing depends on each patient's goals and is confirmed at a consultation.",
+  "notes": "Medical Director Dr. Ramona Kelemen. Payment plans available. Moving to 14269 N 87th St, Suite A 205, Scottsdale on January 1, 2027.",
+  "tries": [
+    "\"Where is your new office?\"",
+    "\"What's the difference between FUE and FUT?\"",
+    "\"Do you offer payment plans?\""
+  ],
+  "color": "#3a5268",
+  "created": "2026-12-11"
+}

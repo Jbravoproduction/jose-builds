@@ -1,0 +1,33 @@
+{
+  "slug": "about-faces-cosmetic-surgery-and-med-spa",
+  "business": "About Faces Cosmetic Surgery and Med Spa",
+  "city": "Tucson, AZ",
+  "kind": "med spa",
+  "owner": "Dr. Mikel Lo",
+  "receptionist": "Ava",
+  "hours": "Monday to Friday, 8 AM to 4 PM",
+  "treatments": [
+    "Botox, Dysport and Daxxify",
+    "Juvederm, Restylane and RHA fillers",
+    "Sculptra",
+    "Skinvive",
+    "Morpheus8 Cool",
+    "RF microneedling",
+    "CoolPeel",
+    "ClearLift laser",
+    "Hydrafacial",
+    "Derma PRP",
+    "Accufit body sculpting",
+    "Medical weight loss",
+    "Eyelid, brow, face and neck lift surgery"
+  ],
+  "pricing": "Consultations are $150, charged at booking. A Morpheus8 Cool series of 3 is $3,600. Dysport Wednesdays are $50 off. Other pricing is confirmed at a consultation.",
+  "notes": "Founded by oculofacial plastic surgeon Dr. Mikel Lo, a Castle Connolly Top Doctor. Injector Dr. Janaki Ramanathan. Over 20 years serving Tucson. Cherry payment plans, Alle and Aspire rewards, regular open-house events.",
+  "tries": [
+    "\"Is the Morpheus8 Cool series still $3,600?\"",
+    "\"Can I see Dr. Lo about my eyelids?\"",
+    "\"When is Dysport Wednesday?\""
+  ],
+  "color": "#7c8fb5",
+  "created": "2026-12-11"
+}

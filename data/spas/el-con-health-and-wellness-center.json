@@ -1,0 +1,35 @@
+{
+  "slug": "el-con-health-and-wellness-center",
+  "business": "El Con Health & Wellness Center",
+  "city": "Tucson, AZ",
+  "kind": "med spa",
+  "owner": "Mena Latas",
+  "receptionist": "Chloe",
+  "hours": "Tuesday to Friday 8 AM to 5 PM, Saturday 8 AM to 3 PM; Monday by appointment only; closed Sunday",
+  "treatments": [
+    "Botox",
+    "Dermal fillers",
+    "Kybella",
+    "Vampire Facelift",
+    "NovaThreads",
+    "Endolift",
+    "Potenza",
+    "SculpSure",
+    "Laser treatments",
+    "Laser tattoo removal",
+    "Chemical peels",
+    "PRP hair restoration",
+    "Sclerotherapy",
+    "Hormone therapy",
+    "Medical weight loss"
+  ],
+  "pricing": "Pricing depends on each patient's goals and is confirmed at a consultation.",
+  "notes": "Founded by Mena Latas (originally Mena's Aesthetics). Five providers, including Mark Chorebanian, MD. 10% off your first visit when you join the email list. Arizona Daily Star Readers' Choice winner 2017 to 2021. Insurance accepted for medical services.",
+  "tries": [
+    "\"What is Endolift and is it right for my jawline?\"",
+    "\"Can I come in on a Saturday?\"",
+    "\"Do you take insurance for hormone therapy?\""
+  ],
+  "color": "#5e8c8a",
+  "created": "2026-12-11"
+}

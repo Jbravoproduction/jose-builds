@@ -1,0 +1,32 @@
+{
+  "slug": "oro-valley-aesthetics",
+  "business": "Oro Valley Aesthetics",
+  "city": "Oro Valley, AZ",
+  "kind": "med spa",
+  "receptionist": "Sophia",
+  "hours": "Tuesday to Thursday 9 AM to 5 PM, Friday 9 AM to 3 PM; closed Saturday, Sunday and Monday",
+  "treatments": [
+    "Botox, Daxxify and Xeomin",
+    "Dermal fillers",
+    "Sculptra",
+    "PRF injections",
+    "Morpheus8 RF microneedling",
+    "BBL HEROic",
+    "MOXI and HALO Tribrid lasers",
+    "Laser hair removal",
+    "SkinPen microneedling",
+    "Facials and peels",
+    "EvolveX body contouring",
+    "Hormone therapy",
+    "Medical weight loss"
+  ],
+  "pricing": "December 2026 specials: SkinPen microneedling $450 (members $405) and HALO Tribrid $1,950 (members $1,755), each with a complimentary chest add-on. Consultations need a $50 deposit. Other pricing is confirmed at a consultation.",
+  "notes": "Lead nurse practitioner Natalie Uden, MSN, FNP-C. Membership with member pricing. Cherry financing. Referral program: your friend gets $50 off and you get a $50 credit. 2023 Readers' Choice Favorite.",
+  "tries": [
+    "\"Is the HALO special still on?\"",
+    "\"Can I book a Botox appointment on a Friday?\"",
+    "\"What does the membership include?\""
+  ],
+  "color": "#b9a58c",
+  "created": "2026-12-11"
+}

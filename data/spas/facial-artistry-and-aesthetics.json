@@ -1,0 +1,33 @@
+{
+  "slug": "facial-artistry-and-aesthetics",
+  "business": "Facial Artistry & Aesthetics",
+  "city": "Tucson, AZ",
+  "kind": "med spa",
+  "owner": "Danielle Moser, PA-C",
+  "receptionist": "Grace",
+  "hours": "Monday to Friday 8 AM to 5 PM, Saturday 9 AM to 3 PM; closed Sunday",
+  "treatments": [
+    "Botox, Dysport and Daxxify",
+    "Dermal fillers",
+    "Sculptra",
+    "Kybella",
+    "Laser hair removal",
+    "IPL",
+    "ResurFX",
+    "Cool Peel laser",
+    "RF microneedling",
+    "SkinPen microneedling",
+    "VI Peel",
+    "DiamondGlow facial",
+    "Wellness injections"
+  ],
+  "pricing": "Pricing depends on each patient's goals and is confirmed at a consultation.",
+  "notes": "Complimentary consultations. Danielle Moser, PA-C, is a national trainer for Allergan with 24+ years of injecting. Cherry financing. Monthly specials, mention the promo when you book.",
+  "tries": [
+    "\"Is the consultation free?\"",
+    "\"What's the special this month?\"",
+    "\"Can I get Botox on a Saturday?\""
+  ],
+  "color": "#6e4a86",
+  "created": "2026-12-11"
+}
