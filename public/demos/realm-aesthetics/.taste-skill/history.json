@@ -1,0 +1,20 @@
+{
+ "palettes": [
+  "three-stones"
+ ],
+ "types": [
+  "rethink"
+ ],
+ "dealt": [
+  "rethink",
+  "schibsted",
+  "red-hat"
+ ],
+ "moments": [
+  {
+   "id": "photo-chapters",
+   "at": "2026-12-11T05:32:31.605Z",
+   "seed": "0d3f501f"
+  }
+ ]
+}
