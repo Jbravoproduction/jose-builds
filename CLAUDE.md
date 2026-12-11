@@ -10,7 +10,7 @@ Jose Bravo sells websites ($179/mo) and AI front desks to local businesses, and 
   `assets/starter.html` and the dealt hero, then run `copy-lint.mjs` and `assets/layout/check.mjs` until clean.
 - `emil-design-eng`, `review-animations`, `choreograph`, `animate`, `apple-design`: motion and interaction polish.
 - `fix-layout-shift`, `break-ui`, `mobile-native`: checks for jumpy loads, worst-case content and phones.
-- `learn-taste`: when Jose corrects a design, turn the correction into a rule in DESIGN.md.
+- `learn-taste`: when Jose corrects a design, turn the correction into a rule in DESIGN.md. Read DESIGN.md before every demo: Jose's taste overrides the skills' defaults.
 
 ## Before designing: references (from Jose's video, Nick Saraev's "5 links")
 
