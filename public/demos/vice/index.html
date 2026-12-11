@@ -198,6 +198,18 @@ footer{padding:56px 0 40px;border-top:1px solid var(--line);font-size:14px;color
 .t1{grid-column:span 7;grid-row:span 2}.t2,.t3{grid-column:span 5}.t4,.t5,.t6{grid-column:span 4}
 .hours{display:inline-flex;gap:8px;align-items:center;margin-left:14px;font-size:13px;color:var(--muted);letter-spacing:.06em;text-transform:uppercase;font-weight:700}
 @media (max-width:520px){.hero h1{font-size:clamp(42px,11.5vw,60px)}.hours{display:none}}
+
+.ba{position:relative;aspect-ratio:16/9;border-radius:var(--r);overflow:hidden;border:1px solid var(--line);user-select:none;touch-action:pan-y;cursor:ew-resize;--p:50%}
+.ba img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;pointer-events:none}
+.ba__before{clip-path:inset(0 calc(100% - var(--p)) 0 0)}
+.ba__line{position:absolute;top:0;bottom:0;left:var(--p);width:2px;margin-left:-1px;background:var(--ink);box-shadow:0 0 24px rgba(0,0,0,.5)}
+.ba__knob{position:absolute;top:50%;left:var(--p);width:58px;height:58px;margin:-29px 0 0 -29px;border-radius:50%;background:var(--amb);color:var(--bg);display:grid;place-items:center;box-shadow:0 10px 30px -8px rgba(0,0,0,.6);border:0;cursor:ew-resize}
+.ba__knob svg{width:26px;height:26px}
+.ba__tag{position:absolute;top:18px;padding:8px 14px;border-radius:999px;font-size:13px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;background:rgba(0,0,0,.55);backdrop-filter:blur(8px);color:#fff}
+.ba__tag--b{left:18px}.ba__tag--a{right:18px;background:var(--amb);color:var(--bg)}
+.ba-note{margin-top:14px;font-size:13px;color:var(--muted)}
+.ba-sec .head{margin-bottom:36px}
+@media (max-width:520px){.ba{aspect-ratio:4/5}.ba__knob{width:48px;height:48px;margin:-24px 0 0 -24px}}
 </style>
 </head>
 <body>
@@ -250,6 +262,19 @@ footer{padding:56px 0 40px;border-top:1px solid var(--line);font-size:14px;color
   <div class="steps"><article class="step glass" data-img="https://images.unsplash.com/photo-1742036953114-86479b041e81?auto=format&fit=crop&q=80&w=1200" data-alt="Cracked, broken concrete before replacement"><span class="n">01</span><h3>Tear-out</h3><p>The old, cracked slab is broken up and hauled away.</p></article><article class="step glass" data-img="https://images.unsplash.com/photo-1685464197644-41d9b07e1e73?auto=format&fit=crop&q=80&w=1200" data-alt="A crew spreading and leveling fresh concrete"><span class="n">02</span><h3>Grade &amp; form</h3><p>The base is graded so water runs away from the house, then the forms go in.</p></article><article class="step glass" data-img="https://images.unsplash.com/photo-1633319987325-aae32f3d8dd3?auto=format&fit=crop&q=80&w=1200" data-alt="A smooth, new concrete surface"><span class="n">03</span><h3>Pour &amp; finish</h3><p>Poured, leveled and finished smooth, then left to cure before you drive on it.</p></article></div>
  </div>
 </section>
+<section class="ba-sec" id="before-after">
+ <div class="wrap">
+  <div class="head rv"><h2 class="display">Before &amp; after</h2><p>Drag the handle. Cracked, failing concrete versus a fresh, smooth pour.</p></div>
+  <div class="ba rv" data-ba>
+   <img src="https://images.unsplash.com/photo-1633319987325-aae32f3d8dd3?auto=format&fit=crop&q=80&w=1800" alt="A smooth, new concrete surface" loading="lazy">
+   <img class="ba__before" src="https://images.unsplash.com/photo-1742036953114-86479b041e81?auto=format&fit=crop&q=80&w=1800" alt="Cracked, broken concrete before replacement" loading="lazy">
+   <span class="ba__tag ba__tag--b">Before</span><span class="ba__tag ba__tag--a">After</span>
+   <span class="ba__line" aria-hidden="true"></span>
+   <button class="ba__knob" type="button" role="slider" aria-label="Drag to compare before and after" aria-valuemin="0" aria-valuemax="100" aria-valuenow="50"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M9 6l-6 6 6 6M15 6l6 6-6 6"/></svg></button>
+  </div>
+  <p class="ba-note">Stock photos for this demo. Real job photos go here.</p>
+ </div>
+</section>
 <section id="why">
  <div class="wrap why__grid">
   <div class="score glass rv"><b>4.9</b><div class="st" aria-hidden="true">★★★★★</div><p>From 33 Google reviews</p><small>Owner Jake runs every job, Monday to Friday, 8 to 3.</small></div>
@@ -298,6 +323,20 @@ footer{padding:56px 0 40px;border-top:1px solid var(--line);font-size:14px;color
  let t=false;
  addEventListener('scroll',()=>{if(t)return;t=true;requestAnimationFrame(()=>{const y=scrollY;nav.classList.toggle('solid',y>40);if(!reduce&&y<innerHeight*1.2)hero.style.transform=`scale(1.06) translateY(${y*0.18}px)`;t=false})},{passive:true});
 })();
+</script>
+<script>
+document.querySelectorAll('[data-ba]').forEach(el=>{
+ const knob=el.querySelector('.ba__knob');let drag=false,done=false;
+ const set=p=>{p=Math.max(0,Math.min(100,p));el.style.setProperty('--p',p+'%');knob.setAttribute('aria-valuenow',Math.round(p))};
+ const at=x=>{const r=el.getBoundingClientRect();set((x-r.left)/r.width*100)};
+ el.addEventListener('pointerdown',e=>{drag=done=true;el.setPointerCapture(e.pointerId);at(e.clientX)});
+ el.addEventListener('pointermove',e=>{if(drag)at(e.clientX)});
+ el.addEventListener('pointerup',()=>drag=false);el.addEventListener('pointercancel',()=>drag=false);
+ knob.addEventListener('keydown',e=>{const v=+knob.getAttribute('aria-valuenow');if(e.key==='ArrowLeft'){set(v-5);e.preventDefault()}if(e.key==='ArrowRight'){set(v+5);e.preventDefault()}});
+ if(matchMedia('(prefers-reduced-motion: reduce)').matches)return;
+ new IntersectionObserver((es,o)=>es.forEach(e=>{if(!e.isIntersecting||done)return;o.disconnect();const t0=performance.now();
+  const f=t=>{if(done)return;const k=Math.min(1,(t-t0)/2200);set(50+40*Math.sin(k*Math.PI*2)*(1-k));if(k<1)requestAnimationFrame(f)};requestAnimationFrame(f)}),{threshold:.6}).observe(el);
+});
 </script>
 </body>
 </html>

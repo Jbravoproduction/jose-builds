@@ -18,3 +18,13 @@
 - Every demo is built to help the business rank locally: city in the title, meta description and H1, one H1,
   LocalBusiness JSON-LD with real rating, phone and service areas, descriptive alt text, fast loading.
 - Showcase page (The Website Lab): calm dark navy with a warm apricot accent, not bright lime; easy on the eyes.
+
+## Cinematic standard (Jose approved, Dec 11 2026)
+
+- Every client demo uses the cinematic system in `tools/demos/` (base.css/base.js from the approved Kingdom Tree page):
+  full-screen photo hero with big type and a glass info card, scrolling service strip, photo bento services,
+  sticky step story, big rating block, town chips, full-photo closing CTA. Each business gets its own fonts and accent.
+- Generate with `python3 tools/demos/make.py` (add a new business block there).
+- Before/after slider (`tools/demos/ba.py`) goes on every trade site with visible results (tree, concrete, roofing,
+  junk removal, landscaping, cleaning). Use the client's real job photos once they send them; stock photos are labeled.
+  Not on med spa sites (no result claims).

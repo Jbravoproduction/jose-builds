@@ -105,7 +105,7 @@ export default async function Admin({ searchParams }: { searchParams: Promise<{ 
           </nav>
         </header>
 
-        <section style={{ display: "grid", gridTemplateColumns: "repeat(auto-fit,minmax(200px,1fr))", gap: 14, marginBottom: 14 }}>
+        <section style={{ display: "grid", gridTemplateColumns: "repeat(auto-fit,minmax(180px,1fr))", gap: 14, marginBottom: 14 }}>
           {kpis.map(([l, v, sub], i) => (
             <div key={l} style={{ ...card, ...(i === 4 ? { background: C.acc, color: C.bg, border: "none" } : {}) }}>
               <p style={{ fontSize: 13, fontWeight: 700, opacity: .8 }}>{l}</p>
