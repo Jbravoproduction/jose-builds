@@ -283,7 +283,7 @@ addEventListener('pageshow',e=>{if(e.persisted)curtain(-1)});
 
 /* ---------- hero device: tilt + glitching screen ---------- */
 const dev=document.getElementById('device'),stage=document.getElementById('stage');
-const shots=['vice','realm-film','roofing','peach','kingdom'];let si=0;
+const shots=['kingdom','peach','vice','realm'];let si=0;
 const shot=document.getElementById('shot'),gR=document.getElementById('ghostR'),gB=document.getElementById('ghostB');
 shots.forEach(s=>{const i=new Image();i.src='/demos/lab/img/'+s+'.jpg'});
 if(!reduce)setInterval(()=>{si=(si+1)%shots.length;const src='/demos/lab/img/'+shots[si]+'.jpg';stage.classList.remove('glitch');void stage.offsetWidth;stage.classList.add('glitch');setTimeout(()=>{shot.src=gR.src=gB.src=src},120)},2600);

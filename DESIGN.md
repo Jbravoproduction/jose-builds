@@ -9,3 +9,12 @@
   highlight, parallax hero). Reference: public/demos/roofing/.
 - Taste Skill's "no effects on local businesses" rule does not apply to Jose's demos; its copy rules
   (plain headings, verb+object buttons, nothing invented) and layout checks still do.
+
+
+## Balance over flash (Jose, Dec 2026)
+
+- Client sites must be really good AND easy to use: "a good balance", not "so so fancy" with crazy effects.
+- One or two quiet dealt moments per page at most; content, photos and a clear "Get a quote" / "Book" action come first.
+- Every demo is built to help the business rank locally: city in the title, meta description and H1, one H1,
+  LocalBusiness JSON-LD with real rating, phone and service areas, descriptive alt text, fast loading.
+- Showcase page (The Website Lab): calm dark navy with a warm apricot accent, not bright lime; easy on the eyes.
