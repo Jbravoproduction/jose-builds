@@ -315,5 +315,17 @@ mag.addEventListener('pointermove',e=>{const r=mag.getBoundingClientRect(),x=e.c
 mag.addEventListener('pointerleave',()=>{mag.style.transform='';mag.firstElementChild.style.transform=''});
 })();
 </script>
+<script>
+(()=>{try{
+ const q=new URLSearchParams(location.search),r=q.get('ref')||q.get('utm_source');
+ let sid=localStorage.getItem('lab_sid');if(!sid){sid=Math.random().toString(36).slice(2,12);localStorage.setItem('lab_sid',sid)}
+ if(r)localStorage.setItem('lab_ref',r.slice(0,40));
+ const ref=localStorage.getItem('lab_ref')||(document.referrer&&!document.referrer.includes(location.host)?new URL(document.referrer).hostname:'');
+ const t=(type,extra)=>fetch('/api/lab/track',{method:'POST',headers:{'content-type':'application/json'},body:JSON.stringify(Object.assign({type,sid,ref,path:location.pathname},extra||{})),keepalive:true}).catch(()=>{});
+ t('visit');
+ document.addEventListener('click',e=>{const a=e.target.closest('a');if(!a)return;const h=a.getAttribute('href')||'';
+  if(h.startsWith('/build'))t('build_click');else if(h.startsWith('/demos/')&&a.closest('#grid'))t('demo',{name:(a.querySelector('.item__meta b')||a).textContent.trim().slice(0,60)})},true);
+}catch(e){}})();
+</script>
 </body>
 </html>

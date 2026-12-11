@@ -14,10 +14,7 @@ export default async function LabSitePage({ params, searchParams }: { params: Pr
   const s = await loadSite((await params).id);
   if (!s) notFound();
   const hideBar = (await searchParams).bar === "0";
-  const link = process.env.NEXT_PUBLIC_LAB_PAYMENT_LINK;
-  const claim = link
-    ? `${link}?client_reference_id=${s.id}${s.brief.email ? `&prefilled_email=${encodeURIComponent(s.brief.email)}` : ""}`
-    : `sms:+15153904770?&body=${encodeURIComponent(`Hi Jose, I want to claim my website: ${s.brief.business} (${s.id})`)}`;
+  const claim = `/lab/go?id=${s.id}`;
   return (
     <>
       <SiteView s={s} />

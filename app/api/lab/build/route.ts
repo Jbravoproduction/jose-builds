@@ -1,10 +1,11 @@
 import { NextResponse } from "next/server";
+import { logEvent } from "@/lib/track";
 import { ACCENTS, CONTENT_RULES, CONTENT_SHAPE, assignPhotos, askJson, newId, saveSite, type Brief, type LabSite } from "@/lib/lab";
 
 export const maxDuration = 120;
 
 export async function POST(req: Request) {
-  const body = (await req.json().catch(() => null)) as { brief?: Brief; uploads?: string[] } | null;
+  const body = (await req.json().catch(() => null)) as { brief?: Brief; uploads?: string[]; sid?: string; ref?: string } | null;
   const b = body?.brief;
   if (!b?.business || !b?.trade) return NextResponse.json({ error: "Missing business details" }, { status: 400 });
   const brief: Brief = {
@@ -37,6 +38,7 @@ export async function POST(req: Request) {
       edits: 0,
     };
     await saveSite(site);
+    await logEvent({ type: "site_built", site: site.id, sid: body?.sid, ref: body?.ref, meta: { business: brief.business, trade: brief.trade, city: brief.city, phone: brief.phone, email: brief.email, photos: uploads.length } });
     return NextResponse.json({ id: site.id });
   } catch (err) {
     console.error("lab build failed", err);

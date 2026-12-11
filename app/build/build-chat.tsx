@@ -7,6 +7,14 @@ type Msg = { role: "user" | "assistant"; content: string };
 const HELLO = "Hey! I'm Lab. I'll build your business a website right now, while we chat. What's the name of your business?";
 const EDIT_HELLO = "Welcome back. Tell me what to change: the headline, colors, services, anything. I'll update your site live.";
 
+function visitor() {
+  try {
+    let sid = localStorage.getItem("lab_sid");
+    if (!sid) { sid = Math.random().toString(36).slice(2, 12); localStorage.setItem("lab_sid", sid); }
+    return { sid, ref: localStorage.getItem("lab_ref") ?? "" };
+  } catch { return { sid: "", ref: "" }; }
+}
+
 async function shrink(file: File): Promise<Blob> {
   const img = await createImageBitmap(file).catch(() => null);
   if (!img) return file;
@@ -37,7 +45,7 @@ export default function BuildChat({ initialSite }: { initialSite?: string }) {
   async function build(brief: unknown, ups: string[]) {
     setStage("building");
     say({ role: "assistant", content: "Building your site now. This takes about a minute…" });
-    const r = await fetch("/api/lab/build", { method: "POST", headers: { "content-type": "application/json" }, body: JSON.stringify({ brief, uploads: ups }) });
+    const r = await fetch("/api/lab/build", { method: "POST", headers: { "content-type": "application/json" }, body: JSON.stringify({ brief, uploads: ups, ...visitor() }) });
     const d = await r.json().catch(() => ({}));
     if (!r.ok || !d.id) { setStage("chat"); say({ role: "assistant", content: d.error || "The build hit a snag. Say 'build it' to try again." }); return; }
     setSite(d.id); setStage("built");
@@ -50,6 +58,7 @@ export default function BuildChat({ initialSite }: { initialSite?: string }) {
     if (!t || busy) return;
     setText(""); setBusy(true);
     const next: Msg[] = [...msgs, { role: "user", content: t }];
+    if (!site && !msgs.some((m) => m.role === "user")) fetch("/api/lab/track", { method: "POST", headers: { "content-type": "application/json" }, body: JSON.stringify({ type: "chat_start", path: "/build", ...visitor() }), keepalive: true }).catch(() => {});
     setMsgs(next);
     try {
       if (stage === "built" && site) {
@@ -117,7 +126,7 @@ export default function BuildChat({ initialSite }: { initialSite?: string }) {
             <span>Like it? Make it yours: own domain, edits anytime, $179/mo.</span>
             <span style={{ display: "flex", gap: 8 }}>
               <a href={`/s/${site}`} target="_blank" style={{ padding: "10px 16px", borderRadius: 999, border: "2px solid #0b0b0b", color: "#0b0b0b", textDecoration: "none" }}>Open full screen</a>
-              <a href={`/s/${site}#claim`} target="_blank" style={{ padding: "10px 18px", borderRadius: 999, background: "#0b0b0b", color: "#c8ff2e", textDecoration: "none" }}>Claim my site</a>
+              <a href={`/lab/go?id=${site}&sid=${visitor().sid}`} target="_blank" style={{ padding: "10px 18px", borderRadius: 999, background: "#0b0b0b", color: "#c8ff2e", textDecoration: "none" }}>Claim my site</a>
             </span>
           </div>
         </section>

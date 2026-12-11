@@ -1,4 +1,5 @@
 import { NextResponse } from "next/server";
+import { logEvent } from "@/lib/track";
 import { ACCENTS, CONTENT_RULES, CONTENT_SHAPE, askJson, assignPhotos, loadSite, saveSite } from "@/lib/lab";
 
 export const maxDuration = 120;
@@ -25,6 +26,7 @@ export async function POST(req: Request) {
       edits: site.edits + 1,
     });
     await saveSite(site);
+    await logEvent({ type: "edit", site: site.id, meta: { business: site.brief.business, instruction: String(body?.instruction ?? "").slice(0, 140) } });
     return NextResponse.json({ reply: reply || "Done. Take a look." });
   } catch (err) {
     console.error("lab edit failed", err);
