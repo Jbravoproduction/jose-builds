@@ -1,0 +1,233 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>The Website Lab: websites for local businesses, by Jose Bravo</title>
+<meta name="description" content="Custom websites for local businesses in Des Moines, designed and built by Jose Bravo. See the demos.">
+<meta name="theme-color" content="#c8ff2e">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Inter+Tight:wght@500;600;700;800&family=Caveat+Brush&display=swap" rel="stylesheet">
+<style>
+:root{--lime:#c8ff2e;--ink:#0b0b0b;--paper:#f6f6ef;--ease:cubic-bezier(.2,.75,.1,1);--wrap:min(1320px,calc(100vw - 48px))}
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{background:var(--lime);color:var(--ink);font:600 16px/1.45 "Inter Tight",system-ui,sans-serif;-webkit-font-smoothing:antialiased}
+body{overflow-x:hidden;cursor:default}
+a{color:inherit;text-decoration:none}
+img{display:block;max-width:100%}
+.wrap{width:var(--wrap);margin:0 auto}
+.up{text-transform:uppercase}
+/* ---------- dot-grid curtain ---------- */
+#curtain{position:fixed;inset:0;z-index:100;pointer-events:none}
+/* ---------- nav ---------- */
+.nav{position:fixed;inset:18px 24px auto;z-index:40;display:flex;justify-content:space-between;align-items:center;mix-blend-mode:difference;color:var(--lime)}
+.nav .x{font:800 26px/1 "Inter Tight";letter-spacing:-.02em}
+.nav .badge{width:58px;height:22px;border:2px solid currentColor;border-radius:999px;display:grid;place-items:center}
+.nav .badge i{width:36px;height:8px;border-top:2px solid currentColor;border-bottom:2px solid currentColor}
+.nav ul{display:flex;gap:8px;list-style:none}
+.nav ul a{display:block;padding:6px 14px;border:2px solid currentColor;border-radius:999px;font-size:12px;letter-spacing:.08em;text-transform:uppercase;transition:background .2s,color .2s}
+.nav ul a:hover{background:var(--lime);color:var(--ink)}
+/* ---------- hero ---------- */
+.hero{position:relative;height:100svh;min-height:640px;overflow:hidden;display:grid;place-items:center}
+.hero__word{position:absolute;left:0;right:0;top:50%;transform:translateY(-55%);text-align:center;font:400 clamp(120px,24vw,380px)/.82 Anton,Impact,sans-serif;letter-spacing:-.01em;white-space:nowrap;user-select:none}
+.hero__word span{display:inline-block;transform:translateY(110%);transition:transform 1.1s var(--ease)}
+.ready .hero__word span{transform:none}
+.hero__script{position:absolute;right:6vw;top:56%;font:400 clamp(60px,9vw,150px)/1 "Caveat Brush",cursive;transform:rotate(-8deg);z-index:3;pointer-events:none}
+.squiggle{position:absolute;inset:0;z-index:1;pointer-events:none}
+.squiggle path{fill:none;stroke:var(--ink);stroke-width:46;stroke-linecap:round;stroke-dasharray:3000;stroke-dashoffset:3000;transition:stroke-dashoffset 2.2s var(--ease) .5s}
+.ready .squiggle path{stroke-dashoffset:0}
+.stage{position:relative;z-index:2;perspective:1400px}
+.device{width:min(44vw,560px);transform-style:preserve-3d;transition:transform .5s var(--ease);will-change:transform}
+.device__lid{position:relative;padding:14px 14px 18px;border-radius:22px 22px 8px 8px;background:linear-gradient(145deg,#f3f3f3,#b9b9b9 40%,#e9e9e9 60%,#8d8d8d);box-shadow:0 60px 80px -40px rgba(0,0,0,.55),inset 0 2px 0 #fff}
+.screen{position:relative;aspect-ratio:16/10;border-radius:10px;overflow:hidden;background:#111}
+.screen img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.screen::after{content:"";position:absolute;inset:0;background:linear-gradient(120deg,rgba(255,255,255,.28),transparent 35%);pointer-events:none}
+.glitch .screen img{animation:glitch .5s steps(2) 1}
+.screen .ghost{mix-blend-mode:screen;opacity:0}
+.glitch .screen .ghost.r{animation:ghostR .5s steps(3) 1}
+.glitch .screen .ghost.b{animation:ghostB .5s steps(3) 1}
+@keyframes glitch{0%{clip-path:inset(0 0 60% 0);transform:translateX(-12px)}30%{clip-path:inset(40% 0 20% 0);transform:translateX(14px)}60%{clip-path:inset(70% 0 0 0);transform:translateX(-6px)}100%{clip-path:inset(0);transform:none}}
+@keyframes ghostR{0%,100%{opacity:0}20%,60%{opacity:.85;transform:translate(-10px,2px);filter:url(#onlyR)}}
+@keyframes ghostB{0%,100%{opacity:0}20%,60%{opacity:.85;transform:translate(10px,-2px);filter:url(#onlyB)}}
+.device__base{height:16px;margin:0 -6%;border-radius:0 0 26px 26px;background:linear-gradient(#d6d6d6,#8e8e8e);transform:rotateX(70deg) translateZ(-4px);transform-origin:top;box-shadow:0 30px 40px -10px rgba(0,0,0,.4)}
+.hero__meta{position:absolute;left:24px;right:24px;bottom:22px;display:flex;justify-content:space-between;font-size:12px;letter-spacing:.1em;text-transform:uppercase;z-index:3}
+.scrolldot{width:10px;height:10px;border-radius:50%;background:var(--ink);animation:bob 1.4s ease-in-out infinite}
+@keyframes bob{50%{transform:translateY(8px)}}
+/* ---------- statement ---------- */
+.statement{position:relative;padding:22vh 0 18vh;overflow:hidden}
+.label{font-size:12px;letter-spacing:.14em;text-transform:uppercase}
+.big-text{margin-top:20px;font:800 clamp(40px,6.4vw,104px)/.98 "Inter Tight";letter-spacing:-.035em;text-transform:uppercase;text-indent:18%}
+.big-text .w{opacity:.16;transition:opacity .35s}
+.big-text .w.on{opacity:1}
+.blob{position:fixed;left:0;top:0;width:170px;height:170px;margin:-85px 0 0 -85px;border-radius:50%;background:var(--ink);mix-blend-mode:difference;pointer-events:none;z-index:30;transform:scale(0);transition:transform .35s var(--ease)}
+.blob.show{transform:scale(1)}
+/* ---------- work ---------- */
+.work{padding:10vh 0 16vh;position:relative}
+.work__head{display:flex;justify-content:space-between;align-items:end;margin-bottom:6vh}
+.work__head h2{font:400 clamp(70px,11vw,170px)/.85 Anton,sans-serif;text-transform:uppercase}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:7vh 3vw}
+.item{position:relative;display:block;padding:6% 6% 0}
+.item .liquid{position:absolute;left:50%;top:44%;width:150%;aspect-ratio:1;translate:-50% -50%;z-index:0;pointer-events:none}
+.item .liquid path{transform-origin:center;transform-box:fill-box;transform:scale(0);transition:transform .7s var(--ease)}
+.item:hover .liquid path{transform:scale(1)}
+.card{position:relative;z-index:1;transform-style:preserve-3d;transition:transform .45s var(--ease)}
+.card .device__lid{padding:9px 9px 12px;border-radius:14px 14px 6px 6px}
+.card .screen{border-radius:6px}
+.card .device__base{height:10px}
+.item:hover .card{transform:translateY(-12px) rotateX(8deg) rotateZ(-2deg) scale(1.04)}
+.item__meta{position:relative;z-index:1;display:flex;justify-content:space-between;margin-top:22px;font-size:14px}
+.item__meta b{font-weight:800;letter-spacing:-.01em}
+.item__meta span{opacity:.6;font-size:12px;letter-spacing:.08em;text-transform:uppercase}
+/* ---------- marquee + reach ---------- */
+.band{background:var(--ink);color:var(--lime);overflow:hidden;padding:2.2vh 0;transform:rotate(-2deg);margin:0 -4vw}
+.band__track{display:flex;gap:4vw;width:max-content;animation:mq 22s linear infinite;font:400 clamp(40px,6vw,90px)/1 Anton,sans-serif;text-transform:uppercase}
+.band__track span::after{content:"✳";margin-left:4vw}
+@keyframes mq{to{transform:translateX(-50%)}}
+.reach{position:relative;min-height:100svh;display:grid;place-items:center;text-align:center;overflow:hidden}
+.reach h2{font:400 clamp(110px,22vw,340px)/.8 Anton,sans-serif;text-transform:uppercase;position:relative;z-index:1}
+.reach h2 em{font:400 .55em/1 "Caveat Brush",cursive;font-style:normal;display:block;transform:rotate(-6deg);margin-top:-.1em}
+.reach .mag{position:relative;z-index:2;display:inline-grid;place-items:center;width:200px;height:200px;border-radius:50%;background:var(--ink);color:var(--lime);font-size:14px;letter-spacing:.1em;text-transform:uppercase;margin-top:5vh;transition:transform .3s var(--ease)}
+.reach .mag span{display:block;transition:transform .3s var(--ease)}
+.reach p{margin-top:28px;font-size:15px}
+footer{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;padding:24px;font-size:12px;letter-spacing:.08em;text-transform:uppercase}
+:focus-visible{outline:3px solid var(--ink);outline-offset:4px}
+@media (max-width:900px){.grid{grid-template-columns:1fr 1fr}.device{width:72vw}.nav ul{display:none}.hero__script{right:4vw;top:62%}}
+@media (max-width:560px){.grid{grid-template-columns:1fr}.big-text{text-indent:0}}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}.hero__word span{transform:none}.squiggle path{stroke-dashoffset:0}.big-text .w{opacity:1}}
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <filter id="onlyR"><feColorMatrix type="matrix" values="1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1 0"/></filter>
+  <filter id="onlyB"><feColorMatrix type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 1 0 0 0 0 0 1 0"/></filter>
+</svg>
+<canvas id="curtain" aria-hidden="true"></canvas>
+<div class="blob" id="blob" aria-hidden="true"></div>
+
+<header class="nav">
+  <a class="x" href="#top" aria-label="The Website Lab, back to top">✕</a>
+  <span class="badge" aria-hidden="true"><i></i></span>
+  <ul><li><a href="#work">Work</a></li><li><a href="#about">Studio</a></li><li><a href="#contact">Contact</a></li></ul>
+</header>
+
+<main id="top">
+  <section class="hero" aria-label="The Website Lab">
+    <h1 class="hero__word" aria-label="The Website Lab"><span>Website</span></h1>
+    <svg class="squiggle" viewBox="0 0 1440 900" preserveAspectRatio="none" aria-hidden="true"><path d="M-40 720 C 220 560, 380 860, 620 700 S 980 420, 1120 610 S 1380 820, 1500 560"/></svg>
+    <div class="stage" id="stage">
+      <div class="device" id="device">
+        <div class="device__lid"><div class="screen" id="screen">
+          <img id="shot" src="/demos/lab/img/vice.jpg" alt="A website made by The Website Lab">
+          <img class="ghost r" id="ghostR" src="/demos/lab/img/vice.jpg" alt="">
+          <img class="ghost b" id="ghostB" src="/demos/lab/img/vice.jpg" alt="">
+        </div></div>
+        <div class="device__base"></div>
+      </div>
+    </div>
+    <div class="hero__script" aria-hidden="true">lab</div>
+    <div class="hero__meta"><span>Des Moines, Iowa</span><span class="scrolldot" aria-hidden="true"></span><span>Websites for local businesses</span></div>
+  </section>
+
+  <section class="statement" id="about" aria-labelledby="about-h">
+    <div class="wrap">
+      <p class="label" id="about-h">Who we are</p>
+      <p class="big-text" id="big">The Website Lab is a one-person studio in Des Moines. I design and build websites for local businesses that look like nobody else's, load fast, and turn visitors into calls.</p>
+    </div>
+  </section>
+
+  <div class="band" aria-hidden="true"><div class="band__track"><span>Med spas</span><span>Roofers</span><span>Concrete</span><span>Tree service</span><span>Restaurants</span><span>Med spas</span><span>Roofers</span><span>Concrete</span><span>Tree service</span><span>Restaurants</span></div></div>
+
+  <section class="work" id="work" aria-labelledby="work-h">
+    <div class="wrap">
+      <div class="work__head"><h2 id="work-h">Recent work</h2><p class="label">Demo sites, 2026</p></div>
+      <div class="grid" id="grid"></div>
+    </div>
+  </section>
+
+  <section class="reach" id="contact" aria-labelledby="reach-h">
+    <div>
+      <h2 id="reach-h">Reach <em>out</em></h2>
+      <a class="mag" id="mag" href="sms:+15153904770"><span>Text Jose</span></a>
+      <p>(515) 390-4770 · A free preview of your new site, made for your business</p>
+    </div>
+  </section>
+</main>
+<footer><span>© 2026 The Website Lab</span><span>Designed and built by Jose Bravo</span><span>Demos use sample photos</span></footer>
+
+<script>
+(()=>{
+const reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
+const WORK=[
+ {name:'Vice Construction',kind:'Concrete · Indianola',img:'vice',href:'/v3/vice-construction',color:'#ff5a1f'},
+ {name:'REALM aesthetics',kind:'Med spa · Grimes',img:'realm-film',href:'/v3/realm-aesthetics',color:'#f4b6a6'},
+ {name:'Northpitch Roofing',kind:'Roofing · sample',img:'roofing',href:'/demos/roofing/',color:'#0b0b0b'},
+ {name:'The Kissed Peach',kind:'Med spa · Waukee',img:'peach',href:'/v2/the-kissed-peach',color:'#b9a2ff'},
+ {name:'Kingdom Tree Service',kind:'Tree service · Urbandale',img:'kingdom',href:'/v2/kingdom-tree-service',color:'#2e7d4f'},
+ {name:'REALM, calm cut',kind:'Med spa · Grimes',img:'realm',href:'/demos/realm-aesthetics/',color:'#5c6b54'}];
+const blobs=['M47,-58C61,-48,72,-31,75,-13C78,6,72,26,60,41C48,56,30,66,10,70C-10,74,-33,72,-50,60C-67,48,-79,26,-80,4C-81,-18,-71,-40,-55,-52C-39,-64,-19,-66,0,-66C19,-66,33,-68,47,-58Z',
+ 'M42,-49C55,-40,66,-27,70,-11C74,5,71,23,61,37C51,51,34,61,15,67C-4,73,-25,75,-41,66C-57,57,-68,37,-72,16C-76,-5,-73,-27,-61,-42C-49,-57,-28,-65,-9,-63C10,-61,29,-58,42,-49Z',
+ 'M51,-61C64,-49,70,-30,72,-11C74,8,72,28,61,42C50,56,30,64,9,69C-12,74,-35,76,-51,65C-67,54,-76,30,-77,8C-78,-14,-71,-35,-57,-48C-43,-61,-22,-66,-1,-65C20,-64,38,-73,51,-61Z'];
+const grid=document.getElementById('grid');
+WORK.forEach((w,i)=>{const a=document.createElement('a');a.className='item';a.href=w.href;a.dataset.go=w.href;
+ a.innerHTML=`<svg class="liquid" viewBox="-100 -100 200 200" aria-hidden="true"><path fill="${w.color}" d="${blobs[i%3]}"/></svg>
+ <div class="card"><div class="device__lid"><div class="screen"><img src="/demos/lab/img/${w.img}.jpg" alt="${w.name} website" loading="lazy"></div></div><div class="device__base"></div></div>
+ <div class="item__meta"><b>${w.name}</b><span>${w.kind}</span></div>`;grid.appendChild(a)});
+
+/* ---------- dot-grid curtain (intro + page change) ---------- */
+const cv=document.getElementById('curtain'),cx=cv.getContext('2d');let W,H,dpr=Math.min(2,devicePixelRatio||1);
+function size(){W=innerWidth;H=innerHeight;cv.width=W*dpr;cv.height=H*dpr;cx.setTransform(dpr,0,0,dpr,0,0)}size();addEventListener('resize',size);
+function curtain(dir,done){ // dir 1: cover (black dots grow), -1: reveal (dots shrink away)
+ if(reduce){cx.clearRect(0,0,W,H);done&&done();return}
+ const s=Math.max(38,Math.min(W,H)/14),cols=Math.ceil(W/s)+1,rows=Math.ceil(H/s)+1,ox=W/2,oy=H/2,maxd=Math.hypot(W,H)/2,T=900,t0=performance.now();
+ const cols3=['#ff3df0','#3dd9ff','#c8ff2e'];
+ (function f(now){const t=Math.min(1,(now-t0)/T);cx.clearRect(0,0,W,H);
+  for(let y=0;y<rows;y++)for(let x=0;x<cols;x++){const px=x*s,py=y*s,d=Math.hypot(px-ox,py-oy)/maxd;
+   let k=dir>0? (t*1.6-d*0.6) : (1-(t*1.6-d*0.6));k=Math.max(0,Math.min(1,k));if(k<=0)continue;
+   const r=s*k*0.62,rad=r*0.42;
+   if(k<1){cx.fillStyle=cols3[(x+y)%3];cx.globalAlpha=.55;rr(px-r-2,py-r,r*2,r*2,rad);cx.globalAlpha=1}
+   cx.fillStyle='#0b0b0b';rr(px-r,py-r,r*2+ (k>=1?2:0),r*2+(k>=1?2:0),k>=1?0:rad)}
+  if(t<1)requestAnimationFrame(f);else{if(dir<0)cx.clearRect(0,0,W,H);done&&done()}})(t0);
+ function rr(x,y,w,h,r){cx.beginPath();cx.roundRect?cx.roundRect(x,y,w,h,r):cx.rect(x,y,w,h);cx.fill()}}
+// intro: start fully covered, then reveal
+cx.fillStyle='#0b0b0b';cx.fillRect(0,0,W,H);
+addEventListener('load',()=>setTimeout(()=>{curtain(-1);document.body.classList.add('ready')},250));
+setTimeout(()=>{if(!document.body.classList.contains('ready')){curtain(-1);document.body.classList.add('ready')}},2500);
+document.addEventListener('click',e=>{const a=e.target.closest('a[data-go]');if(!a||e.metaKey||e.ctrlKey)return;e.preventDefault();curtain(1,()=>location.href=a.dataset.go)});
+addEventListener('pageshow',e=>{if(e.persisted)curtain(-1)});
+
+/* ---------- hero device: tilt + glitching screen ---------- */
+const dev=document.getElementById('device'),stage=document.getElementById('stage');
+const shots=['vice','realm-film','roofing','peach','kingdom'];let si=0;
+const shot=document.getElementById('shot'),gR=document.getElementById('ghostR'),gB=document.getElementById('ghostB');
+shots.forEach(s=>{const i=new Image();i.src='/demos/lab/img/'+s+'.jpg'});
+if(!reduce)setInterval(()=>{si=(si+1)%shots.length;const src='/demos/lab/img/'+shots[si]+'.jpg';stage.classList.remove('glitch');void stage.offsetWidth;stage.classList.add('glitch');setTimeout(()=>{shot.src=gR.src=gB.src=src},120)},2600);
+let mx=0,my=0,tx=0,ty=0;
+addEventListener('pointermove',e=>{mx=e.clientX/innerWidth-.5;my=e.clientY/innerHeight-.5});
+(function loop(){tx+=(mx-tx)*.08;ty+=(my-ty)*.08;const sy=Math.min(1,scrollY/innerHeight);
+ if(!reduce)dev.style.transform=`translateY(${sy*-120}px) rotateY(${tx*28}deg) rotateX(${12-ty*18+sy*30}deg) rotateZ(${-4+tx*4}deg) scale(${1-sy*.25})`;
+ requestAnimationFrame(loop)})();
+
+/* ---------- statement: words + inverting blob ---------- */
+const big=document.getElementById('big');big.innerHTML=big.textContent.split(' ').map(w=>`<span class="w">${w}</span>`).join(' ');
+const ws=[...big.querySelectorAll('.w')],blob=document.getElementById('blob'),stmt=document.querySelector('.statement');
+let bx=innerWidth/2,by=innerHeight/2,px=bx,py=by;
+addEventListener('pointermove',e=>{px=e.clientX;py=e.clientY});
+(function b(){bx+=(px-bx)*.15;by+=(py-by)*.15;blob.style.left=bx+'px';blob.style.top=by+'px';requestAnimationFrame(b)})();
+stmt.addEventListener('pointerenter',()=>blob.classList.add('show'));stmt.addEventListener('pointerleave',()=>blob.classList.remove('show'));
+function words(){const r=big.getBoundingClientRect(),p=(innerHeight*.85-r.top)/(r.height+innerHeight*.2);ws.forEach((w,i)=>w.classList.toggle('on',reduce||i/ws.length<p))}
+addEventListener('scroll',words,{passive:true});words();
+
+/* ---------- work cards follow the pointer a little ---------- */
+document.querySelectorAll('.item').forEach(it=>{const c=it.querySelector('.card'),l=it.querySelector('.liquid');
+ it.addEventListener('pointermove',e=>{const r=it.getBoundingClientRect(),x=(e.clientX-r.left)/r.width-.5,y=(e.clientY-r.top)/r.height-.5;
+  c.style.transform=`translateY(-12px) rotateY(${x*18}deg) rotateX(${8-y*14}deg) scale(1.04)`;l.style.translate=`calc(-50% + ${x*40}px) calc(-50% + ${y*40}px)`});
+ it.addEventListener('pointerleave',()=>{c.style.transform='';l.style.translate=''})});
+
+/* ---------- magnetic button ---------- */
+const mag=document.getElementById('mag');
+mag.addEventListener('pointermove',e=>{const r=mag.getBoundingClientRect(),x=e.clientX-r.left-r.width/2,y=e.clientY-r.top-r.height/2;mag.style.transform=`translate(${x*.35}px,${y*.35}px)`;mag.firstElementChild.style.transform=`translate(${x*.15}px,${y*.15}px)`});
+mag.addEventListener('pointerleave',()=>{mag.style.transform='';mag.firstElementChild.style.transform=''});
+})();
+</script>
+</body>
+</html>
