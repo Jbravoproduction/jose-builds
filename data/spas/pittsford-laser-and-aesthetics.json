@@ -1,0 +1,29 @@
+{
+  "slug": "pittsford-laser-and-aesthetics",
+  "business": "Pittsford Laser & Aesthetics",
+  "city": "Rochester, NY",
+  "kind": "med spa",
+  "owner": "Monica Breakingbury",
+  "receptionist": "Mia",
+  "hours": "Tuesday 10 AM to 7 PM, Wednesday 12 PM to 3 PM, Thursday 10 AM to 7 PM, Friday 10 AM to 3 PM, Saturday 10 AM to 2 PM; closed Sunday and Monday; by appointment only",
+  "treatments": [
+    "Laser hair removal",
+    "IPL photofacial",
+    "Laser vein removal",
+    "Sublative rejuvenation",
+    "RF skin tightening",
+    "CryoSkin and CryoSlimming",
+    "Hydrafacial",
+    "Chemical peels",
+    "Microblading"
+  ],
+  "pricing": "Laser hair removal runs from $39 for the glabella to $199 for full legs or chest; for example lip is $69, underarms $79 and Brazilian $179.",
+  "notes": "Payment plans and Cherry financing. Specials and gift certificates. Located at 3300 Monroe Ave, Suite 203.",
+  "tries": [
+    "\"How much is laser hair removal for underarms?\"",
+    "\"Do you have payment plans?\"",
+    "\"Can I come in Wednesday afternoon?\""
+  ],
+  "color": "#6f8f8a",
+  "created": "2026-12-14"
+}

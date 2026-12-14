@@ -1,0 +1,27 @@
+{
+  "slug": "vitalize-medical-and-aesthetics",
+  "business": "Vitalize Medical & Aesthetics",
+  "city": "Rochester, NY",
+  "kind": "wellness clinic",
+  "receptionist": "Ava",
+  "hours": "Monday 9 AM to 5 PM, Tuesday 8:30 AM to 5 PM, Wednesday 9 AM to 6:30 PM, Thursday 9 AM to 5 PM, Friday 9 AM to 4 PM; closed weekends",
+  "treatments": [
+    "Medical weight loss",
+    "IV hydration therapy",
+    "Hormone therapy for men and women",
+    "Peptide therapy",
+    "PRP and exosome hair restoration",
+    "O-Shot and P-Shot",
+    "Laser hair removal",
+    "Hydrafacial MD"
+  ],
+  "pricing": "Most treatments are priced at a consultation based on each patient's goals. The Vitalize Custom Facial is $120.",
+  "notes": "Financing through CareCredit, Cherry and PatientFi. Gift cards available. Located in Clover Commons near Monroe Ave and Clover St.",
+  "tries": [
+    "\"How does your weight loss program work?\"",
+    "\"Do you offer financing?\"",
+    "\"Can I buy a gift card for the holidays?\""
+  ],
+  "color": "#7a9a7e",
+  "created": "2026-12-14"
+}

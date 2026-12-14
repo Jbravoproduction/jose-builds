@@ -1,0 +1,28 @@
+{
+  "slug": "quatela-center-for-hair-restoration",
+  "business": "Quatela Center for Hair Restoration",
+  "city": "Rochester, NY",
+  "kind": "hair restoration clinic",
+  "owner": "Dr. Vito C. Quatela",
+  "receptionist": "Mia",
+  "hours": "Monday to Friday, 8:30 AM to 5 PM",
+  "treatments": [
+    "FUE hair transplant",
+    "FUT hair transplant",
+    "Hairline lowering",
+    "Eyebrow hair transplant",
+    "PRP for hair loss",
+    "PRFM for hair loss",
+    "Hair transplant revision",
+    "Medical management of hair loss"
+  ],
+  "pricing": "Pricing depends on each patient's goals and is confirmed at a consultation.",
+  "notes": "Three hair surgeons: Dr. Vito Quatela, Dr. Heather Lee and Dr. Alex Montague. Consultations at the Lindsay House, 973 East Ave, include a personal quote that covers the procedure and six months of follow-up care. Financing is discussed at the consultation. Patients come from Buffalo and Syracuse too.",
+  "tries": [
+    "\"Should I get FUE or FUT?\"",
+    "\"What does the quote include?\"",
+    "\"I live in Buffalo, how many trips would I need?\""
+  ],
+  "color": "#5d6b7a",
+  "created": "2026-12-14"
+}

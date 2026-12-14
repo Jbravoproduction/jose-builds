@@ -1,0 +1,28 @@
+{
+  "slug": "luminescence-aesthetics",
+  "business": "Luminescence Aesthetics",
+  "city": "Buffalo, NY",
+  "kind": "med spa",
+  "receptionist": "Chloe",
+  "hours": "Monday 8 AM to 4 PM, Tuesday and Wednesday 8 AM to 6 PM, Thursday 10 AM to 6 PM, Friday 8 AM to 4 PM; closed weekends; by appointment only",
+  "treatments": [
+    "Botox, Dysport, Xeomin and Daxxify",
+    "RHA, Restylane, Belotero and Radiesse fillers",
+    "Aerolase laser",
+    "Laser hair removal",
+    "PDO threads",
+    "Kybella",
+    "Microneedling with PRF",
+    "VI Peel",
+    "Medical weight loss"
+  ],
+  "pricing": "Pricing depends on each patient's goals and is confirmed at a consultation.",
+  "notes": "Cherry payment plans, a rewards program, packages and monthly specials. December product of the month: SkinCeuticals SPF 50.",
+  "tries": [
+    "\"Do you offer payment plans with Cherry?\"",
+    "\"What's the special this month?\"",
+    "\"How long do PDO threads last?\""
+  ],
+  "color": "#b89a6e",
+  "created": "2026-12-14"
+}

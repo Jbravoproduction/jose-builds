@@ -1,0 +1,28 @@
+{
+  "slug": "chellino-health",
+  "business": "Chellino Health",
+  "city": "Williamsville, NY",
+  "kind": "wellness clinic",
+  "owner": "Tracy L. Chellino, NP",
+  "receptionist": "Sophia",
+  "hours": "Monday to Friday, 9 AM to 5 PM",
+  "treatments": [
+    "Bioidentical hormone replacement therapy",
+    "IV therapy and vitamin infusions",
+    "Peptide therapy",
+    "V-Shot PRP",
+    "Radial shockwave therapy",
+    "Sexual health",
+    "Aesthetic injectables",
+    "Medical-grade skincare"
+  ],
+  "pricing": "Pricing depends on each patient's goals and is confirmed at a consultation.",
+  "notes": "New patients start with an in-person consultation and bloodwork at a lab of their choice. Cold and flu season immunity IV specials run through March 2027. Providers include Tracy Chellino ANP, Tracie Cotton NP-C and Bridget Burruano PA.",
+  "tries": [
+    "\"How do I get started with hormone therapy?\"",
+    "\"What's in the immunity IV?\"",
+    "\"Do I need bloodwork before my first visit?\""
+  ],
+  "color": "#9b84b8",
+  "created": "2026-12-14"
+}

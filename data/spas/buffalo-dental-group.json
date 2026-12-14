@@ -1,0 +1,27 @@
+{
+  "slug": "buffalo-dental-group",
+  "business": "Buffalo Dental Group",
+  "city": "Williamsville, NY",
+  "kind": "cosmetic dental practice",
+  "receptionist": "Chloe",
+  "hours": "Monday to Thursday 8 AM to 5 PM, Friday 8 AM to 4 PM; closed weekends",
+  "treatments": [
+    "Porcelain veneers",
+    "Virtual smile design",
+    "Invisalign",
+    "Dental implants",
+    "CEREC one-visit crowns",
+    "Composite bonding",
+    "Zoom whitening",
+    "Metal-free ceramic restorations"
+  ],
+  "pricing": "Pricing depends on each patient's goals and is confirmed at a consultation.",
+  "notes": "Four dentists: Dr. Bernard J. Kolber, Dr. Ellen M. Vossler, Dr. Brooke Kolber and Dr. Gabrielle Leo. Two offices, Williamsville and Englewood Ave in Buffalo, (716) 832-7595. Focus on minimally invasive dentistry.",
+  "tries": [
+    "\"Can veneers really be done in two appointments?\"",
+    "\"What is virtual smile design?\"",
+    "\"Which office is open on Thursday?\""
+  ],
+  "color": "#4f7a8c",
+  "created": "2026-12-14"
+}

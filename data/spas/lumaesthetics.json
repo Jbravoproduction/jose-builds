@@ -1,0 +1,29 @@
+{
+  "slug": "lumaesthetics",
+  "business": "LUMAesthetics",
+  "city": "Rochester, NY",
+  "kind": "med spa",
+  "owner": "Christy Salafia, ACNP-BC",
+  "receptionist": "Sophia",
+  "hours": "Monday to Friday, 7 AM to 2 PM; Saturday and Sunday by appointment only",
+  "treatments": [
+    "Botox, Dysport and Xeomin",
+    "Juvederm, Restylane and Revanesse fillers",
+    "Sculptra",
+    "Kybella",
+    "Skinvive",
+    "Microneedling with PDGF",
+    "BioRePeel and DiamondGlow facials",
+    "IPL photofacial",
+    "Laser hair removal"
+  ],
+  "pricing": "IPL for the face is $400 a session or $1,000 for 3, IPL for the chest is $500 or $1,200 for 3, Venus Viva is $700 or $1,800 for 3, and Tribella is $1,000 or $2,500 for 3. Injectable pricing is confirmed at a free consultation.",
+  "notes": "Free consultations for injectables and laser. Loyalty program and gift cards. Formerly il-LUMA-nate. Injectors: Christy Salafia, ACNP-BC, and Alexx Peck, RN.",
+  "tries": [
+    "\"How much is IPL for my face?\"",
+    "\"Is the consultation free?\"",
+    "\"Can I come in on a Saturday?\""
+  ],
+  "color": "#c98f95",
+  "created": "2026-12-14"
+}

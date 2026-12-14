@@ -1,0 +1,27 @@
+{
+  "slug": "jlg-medical-spa",
+  "business": "JLG Medical Spa",
+  "city": "Williamsville, NY",
+  "kind": "med spa",
+  "owner": "Jenna L. Goldsmith, NP",
+  "receptionist": "Ava",
+  "hours": "Monday and Tuesday 9 AM to 5 PM, Wednesday 9 AM to 7 PM, Thursday 12 PM to 8 PM, Friday 9 AM to 4 PM, Saturday 9 AM to 2 PM; closed Sunday",
+  "treatments": [
+    "Xeomin and Daxxify",
+    "Dermal fillers",
+    "Sculptra and Radiesse",
+    "Aerolase laser",
+    "AquaGold",
+    "Medical-grade facials (ZO and PCA)",
+    "Microneedling program"
+  ],
+  "pricing": "Pricing depends on each patient's goals and is confirmed at a consultation.",
+  "notes": "VIP membership (enrollment open mid-September to mid-December with a qualifying neurotoxin purchase), Glow Club membership, a 6-month microneedling program and financing. 48-hour cancellation policy. Team of NPs, aesthetic RNs and estheticians.",
+  "tries": [
+    "\"How do I join the VIP membership?\"",
+    "\"What is Daxxify and how long does it last?\"",
+    "\"Do you have anything open Thursday evening?\""
+  ],
+  "color": "#9c7f6a",
+  "created": "2026-12-14"
+}

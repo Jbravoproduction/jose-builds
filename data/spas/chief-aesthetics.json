@@ -1,0 +1,29 @@
+{
+  "slug": "chief-aesthetics",
+  "business": "Chief Aesthetics",
+  "city": "Williamsville, NY",
+  "kind": "med spa",
+  "owner": "Andrea Tallchief, MSN, ANP-BC",
+  "receptionist": "Grace",
+  "hours": "Tuesday 10 AM to 4 PM, Wednesday 12 PM to 4 PM, Thursday 10 AM to 2 PM, Friday 10 AM to 3 PM, Saturday 9 AM to 1 PM; closed Sunday and Monday",
+  "treatments": [
+    "Botox and Xeomin",
+    "Dermal fillers",
+    "Radiesse",
+    "Kybella",
+    "Ultherapy PRIME",
+    "Moxi laser",
+    "Microneedling",
+    "Medical weight loss (GLP-1)",
+    "IV hydration"
+  ],
+  "pricing": "Pricing depends on each patient's goals and is confirmed at a consultation.",
+  "notes": "CareCredit and payment plans accepted. Founded in 2018 in North Buffalo, now in Williamsville Village. Andrea performs all injectables herself.",
+  "tries": [
+    "\"Do you take CareCredit?\"",
+    "\"What's the difference between Ultherapy and Moxi?\"",
+    "\"Can I get in on a Saturday morning?\""
+  ],
+  "color": "#8a6f86",
+  "created": "2026-12-14"
+}

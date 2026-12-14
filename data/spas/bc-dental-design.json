@@ -1,0 +1,28 @@
+{
+  "slug": "bc-dental-design",
+  "business": "BC Dental Design",
+  "city": "Pittsford, NY",
+  "kind": "cosmetic dental practice",
+  "owner": "Dr. Brittany Colaruotolo, DDS",
+  "receptionist": "Grace",
+  "hours": "Monday to Wednesday 8 AM to 5 PM, Thursday 7 AM to 3:30 PM; closed Friday to Sunday",
+  "treatments": [
+    "Porcelain veneers",
+    "Smile makeovers",
+    "Invisalign",
+    "Dental implants",
+    "Dental bonding",
+    "Teeth whitening",
+    "Full mouth rehabilitation",
+    "Crowns and bridges"
+  ],
+  "pricing": "Pricing depends on each patient's goals and is confirmed at a consultation.",
+  "notes": "Cosmetic consultations offered. Dr. Colaruotolo is Invisalign certified, a Dawson Academy graduate and an AACD member.",
+  "tries": [
+    "\"How many visits do veneers take?\"",
+    "\"Am I a good fit for Invisalign?\"",
+    "\"Can I book a cosmetic consultation?\""
+  ],
+  "color": "#a3876f",
+  "created": "2026-12-14"
+}
