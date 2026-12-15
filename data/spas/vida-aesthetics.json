@@ -1,0 +1,29 @@
+{
+  "slug": "vida-aesthetics",
+  "business": "VIDA Aesthetics",
+  "city": "Verona, WI",
+  "kind": "med spa",
+  "receptionist": "Chloe",
+  "hours": "Monday to Wednesday 8 AM to 4 PM, Thursday 11 AM to 7 PM, Friday 8 AM to 12 PM, by appointment, closed weekends",
+  "treatments": [
+    "Botox and Dysport",
+    "Lip, cheek and chin filler",
+    "Sculptra",
+    "Kybella",
+    "Candela laser hair removal",
+    "BBL and MOXI",
+    "HALO TRIBRID laser",
+    "DiamondGlow",
+    "SkinPen microneedling",
+    "Tirzepatide and semaglutide weight loss"
+  ],
+  "pricing": "Pricing depends on each patient's goals and is confirmed at a consultation.",
+  "notes": "Financing through CareCredit and Cherry, plus payment plans. Online gift cards. Se habla español. Named Best of Madison 2026 by Madison Magazine.",
+  "tries": [
+    "\"What is the HALO TRIBRID laser?\"",
+    "\"¿Hablan español?\"",
+    "\"Can I come in after work on Thursday?\""
+  ],
+  "color": "#b08a7a",
+  "created": "2026-12-15"
+}

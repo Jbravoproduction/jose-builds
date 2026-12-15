@@ -1,0 +1,29 @@
+{
+  "slug": "blur-aesthetics",
+  "business": "BLUR Aesthetics",
+  "city": "Middleton, WI",
+  "kind": "med spa",
+  "owner": "Karla Schrader, RN and Krista Suter, RN",
+  "receptionist": "Grace",
+  "hours": "Monday and Tuesday 9 AM to 4 PM, Wednesday and Thursday 10 AM to 6 PM, Friday 9 AM to 4 PM, Saturday by appointment, closed Sunday",
+  "treatments": [
+    "Botox, Dysport and Jeuveau",
+    "Dermal filler",
+    "Sculptra",
+    "Skinvive",
+    "PRP",
+    "Microneedling",
+    "Chemical peels",
+    "DiamondGlow",
+    "Signature facials"
+  ],
+  "pricing": "Neuromodulators from $11.50 per unit, dermal filler from $325, Sculptra from $900, PRP from $400, microneedling from $400, Skinvive from $600, chemical peels from $125, signature facials from $150, DiamondGlow $225, DiamondGlow LUXE $300, express dermaplane $75.",
+  "notes": "Free 30-minute consultation for first-time visitors. BLUR Perks membership: $50 enrollment, then $100 a month banked toward services. Cherry payment plans through the Allē app.",
+  "tries": [
+    "\"How much is Botox per unit?\"",
+    "\"What does BLUR Perks include?\"",
+    "\"Is Saturday available for filler?\""
+  ],
+  "color": "#c9a9a0",
+  "created": "2026-12-15"
+}

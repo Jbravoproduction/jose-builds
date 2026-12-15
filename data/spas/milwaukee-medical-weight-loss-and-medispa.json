@@ -1,0 +1,28 @@
+{
+  "slug": "milwaukee-medical-weight-loss-and-medispa",
+  "business": "Milwaukee Medical Weight Loss & MediSpa",
+  "city": "Greenfield, WI",
+  "kind": "medical weight loss clinic",
+  "owner": "Dr. Sandeep Ramanujam",
+  "receptionist": "Mia",
+  "hours": "Monday to Friday 9 AM to 5 PM, Saturday by appointment",
+  "treatments": [
+    "Semaglutide",
+    "Tirzepatide",
+    "Prescription weight loss medications",
+    "HCG diet",
+    "Lipotropic injections",
+    "B12 injections",
+    "Juvederm XC",
+    "Skin care"
+  ],
+  "pricing": "The initial consultation and medical exam is $199.95. Ongoing visits and medication start at $259.95 per month.",
+  "notes": "No charge for the first conversation if you decide not to move forward. Programs are generally FSA/HSA eligible. Locally owned, led by Medical Director Dr. Sandeep Ramanujam.",
+  "tries": [
+    "\"How much does semaglutide cost per month?\"",
+    "\"Can I use my HSA?\"",
+    "\"What happens at the first visit?\""
+  ],
+  "color": "#8fb9b3",
+  "created": "2026-12-15"
+}

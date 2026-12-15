@@ -1,0 +1,28 @@
+{
+  "slug": "aesthetics-360-face-and-body-center",
+  "business": "AESTHETICS 360° Face & Body Center",
+  "city": "Milwaukee, WI",
+  "kind": "med spa",
+  "owner": "Charlotte Fairburn",
+  "receptionist": "Sophia",
+  "hours": "Monday 9 AM to 5 PM, Tuesday 10 AM to 6 PM, Wednesday 10 AM to 7 PM, Thursday 11 AM to 7 PM, Friday 9 AM to 4 PM, closed Saturday and Sunday",
+  "treatments": [
+    "Botox",
+    "Dermal fillers",
+    "BBL photofacial",
+    "Laser hair removal",
+    "Microneedling",
+    "Specialty facials",
+    "Skin consultations",
+    "Medical-grade skincare"
+  ],
+  "pricing": "Pricing depends on each patient's goals and is confirmed at a consultation.",
+  "notes": "Free consultations, with $50 off any treatment of $250 or more. Rewards program and financing available. Existing patients can text to schedule. Located at 233 N Water St in the Historic Third Ward.",
+  "tries": [
+    "\"Do you do free consultations?\"",
+    "\"Can I book Botox on a Saturday?\"",
+    "\"Is laser hair removal good for men?\""
+  ],
+  "color": "#b8a89a",
+  "created": "2026-12-15"
+}

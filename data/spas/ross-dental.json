@@ -1,0 +1,28 @@
+{
+  "slug": "ross-dental",
+  "business": "Ross Dental",
+  "city": "New Berlin, WI",
+  "kind": "cosmetic dental practice",
+  "owner": "Dr. Dan Ross",
+  "receptionist": "Grace",
+  "hours": "Monday 9 AM to 5 PM, Tuesday and Wednesday 8:30 AM to 4 PM, Thursday 8:30 AM to 2:30 PM, Friday 9 AM to 12 PM, closed weekends",
+  "treatments": [
+    "Porcelain veneers",
+    "Dental implants",
+    "Invisalign",
+    "Dental bonding",
+    "Teeth whitening",
+    "CEREC same-day crowns",
+    "Dentures",
+    "Sedation dentistry"
+  ],
+  "pricing": "Pricing depends on each patient's goals and is confirmed at a consultation.",
+  "notes": "Free smile design consultation for missing, chipped or misshapen teeth, with costs explained upfront. CareCredit with no added interest for the first 6 months, in-house payment plans and an option for patients without insurance.",
+  "tries": [
+    "\"How does the free smile consultation work?\"",
+    "\"Do you do veneers?\"",
+    "\"I don't have insurance, can I still come in?\""
+  ],
+  "color": "#4a7f99",
+  "created": "2026-12-15"
+}

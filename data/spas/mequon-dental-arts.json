@@ -1,0 +1,28 @@
+{
+  "slug": "mequon-dental-arts",
+  "business": "Mequon Dental Arts",
+  "city": "Mequon, WI",
+  "kind": "implant dental practice",
+  "receptionist": "Ava",
+  "hours": "Monday 9 AM to 5 PM, Tuesday 7 AM to 4 PM, Wednesday 7 AM to 5 PM, Thursday 7 AM to 2 PM",
+  "treatments": [
+    "Dental implants",
+    "All-on-4 and All-on-6",
+    "Implant-supported dentures and bridges",
+    "Porcelain veneers",
+    "Smile makeovers",
+    "Clear aligners",
+    "Same-day CEREC crowns",
+    "Teeth whitening",
+    "Sedation dentistry"
+  ],
+  "pricing": "Pricing depends on each patient's goals and is confirmed at a consultation.",
+  "notes": "Free implant consultation with a free CBCT 3D scan. Financing through CareCredit, Cherry and LendingClub. In network with Delta Dental. Three dentists: Dr. Michael Kim, Dr. Melissa Lentz and Dr. William Dummer.",
+  "tries": [
+    "\"Is the implant consultation really free?\"",
+    "\"What is All-on-4?\"",
+    "\"Can I finance implants?\""
+  ],
+  "color": "#5b7a96",
+  "created": "2026-12-15"
+}

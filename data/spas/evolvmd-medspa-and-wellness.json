@@ -1,0 +1,29 @@
+{
+  "slug": "evolvmd-medspa-and-wellness",
+  "business": "EvolvMD MedSpa & Wellness",
+  "city": "Wauwatosa, WI",
+  "kind": "med spa",
+  "owner": "Dr. Amanda Reiswig",
+  "receptionist": "Ava",
+  "hours": "Monday 9 AM to 5 PM, Tuesday 9 AM to 7 PM, Wednesday 9 AM to 6 PM, Thursday 9 AM to 5 PM, Friday and Saturday by appointment",
+  "treatments": [
+    "Botox",
+    "Dermal fillers",
+    "Sculptra",
+    "CO2 laser",
+    "Emsculpt NEO",
+    "Hydrafacial",
+    "PRP and exosome facials",
+    "Microneedling",
+    "Medical weight loss"
+  ],
+  "pricing": "Pricing depends on each patient's goals and is confirmed at a consultation.",
+  "notes": "Free virtual consultations. EvolvU membership with special pricing and VIP access. Financing available. Holiday packages and gift cards sold online. Physician injector Dr. Amanda Reiswig leads care.",
+  "tries": [
+    "\"Is the consultation really free?\"",
+    "\"How does EvolvU membership work?\"",
+    "\"How many Emsculpt NEO sessions do I need?\""
+  ],
+  "color": "#8fa3a6",
+  "created": "2026-12-15"
+}
