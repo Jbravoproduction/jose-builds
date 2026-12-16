@@ -1,0 +1,39 @@
+{
+  "slug": "all-timber-tree-service",
+  "business": "All Timber Tree Service",
+  "trade": "tree",
+  "city": "Norwalk, IA",
+  "phone": "+16413447447",
+  "rating": 4.9,
+  "reviews": 85,
+  "tagline": "Precise tree drops and fair prices on the south side of the metro.",
+  "services": [
+    {
+      "name": "Tree removal",
+      "text": "Trees taken down and dropped exactly where they should land."
+    },
+    {
+      "name": "Tree trimming",
+      "text": "Branches cut back to keep trees healthy and clear of the house."
+    },
+    {
+      "name": "Stump grinding",
+      "text": "Stumps ground down so the yard is ready for what's next."
+    }
+  ],
+  "strengths": [
+    "Good, fair prices",
+    "Accurate, controlled tree drops",
+    "Professional crew",
+    "Gets the job done right"
+  ],
+  "areas": [
+    "Norwalk",
+    "Indianola",
+    "Cumming",
+    "West Des Moines",
+    "Des Moines",
+    "Carlisle"
+  ],
+  "created": "2026-12-16"
+}

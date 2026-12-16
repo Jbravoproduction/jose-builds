@@ -1,0 +1,48 @@
+{
+  "slug": "jl-absolute-tree-service",
+  "business": "JL Absolute Tree Service",
+  "trade": "tree",
+  "city": "Independence, MO",
+  "phone": "+18164999893",
+  "rating": 5.0,
+  "reviews": 434,
+  "tagline": "Family-run tree work done safely, on time and cleaned up right.",
+  "services": [
+    {
+      "name": "Tree removal",
+      "text": "Large and problem trees taken down safely."
+    },
+    {
+      "name": "Tree trimming & pruning",
+      "text": "Branches shaped and thinned to keep trees healthy."
+    },
+    {
+      "name": "Stump grinding",
+      "text": "Leftover stumps ground out of the way."
+    },
+    {
+      "name": "Emergency tree service",
+      "text": "Fast help when a storm brings a tree down."
+    },
+    {
+      "name": "Debris cleanup",
+      "text": "Branches and wood hauled off so the yard looks spotless."
+    }
+  ],
+  "strengths": [
+    "Safe, professional crews",
+    "Fair prices",
+    "Spotless cleanup",
+    "On time and works fast"
+  ],
+  "areas": [
+    "Independence",
+    "Blue Springs",
+    "Raytown",
+    "Sugar Creek",
+    "Lee's Summit",
+    "Kansas City"
+  ],
+  "hours": "Mon–Fri, 9 AM–6 PM",
+  "created": "2026-12-16"
+}

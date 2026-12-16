@@ -1,0 +1,48 @@
+{
+  "slug": "dg-tree-service",
+  "business": "DG Tree Service",
+  "trade": "tree",
+  "city": "Ames, IA",
+  "phone": "+15158502880",
+  "rating": 5.0,
+  "reviews": 140,
+  "tagline": "Big in-town trees down safely, with free quotes and a clean yard.",
+  "services": [
+    {
+      "name": "Tree removal",
+      "text": "Unwanted trees taken down, including dead ash trees."
+    },
+    {
+      "name": "Large tree felling",
+      "text": "Big trees in tight in-town yards brought down with care."
+    },
+    {
+      "name": "Tree trimming",
+      "text": "Limbs cut back to keep trees healthy and safe."
+    },
+    {
+      "name": "Firewood cutting",
+      "text": "Trunks cut into firewood lengths if you want to keep the wood."
+    },
+    {
+      "name": "Free quotes",
+      "text": "Quick, no-cost estimates before any work starts."
+    }
+  ],
+  "strengths": [
+    "Fair prices",
+    "Quick to respond",
+    "Careful with your property",
+    "Leaves the yard clean"
+  ],
+  "areas": [
+    "Ames",
+    "Gilbert",
+    "Nevada",
+    "Boone",
+    "Huxley",
+    "Story City"
+  ],
+  "hours": "Mon–Fri, 8 AM–6 PM",
+  "created": "2026-12-16"
+}

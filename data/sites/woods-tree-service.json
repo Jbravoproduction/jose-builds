@@ -1,0 +1,47 @@
+{
+  "slug": "woods-tree-service",
+  "business": "Wood's Tree Service and Landscaping",
+  "trade": "tree",
+  "city": "Overland Park, KS",
+  "phone": "+19139017832",
+  "rating": 5.0,
+  "reviews": 93,
+  "tagline": "Tree work and yard care from one crew that cleans up after itself.",
+  "services": [
+    {
+      "name": "Tree removal",
+      "text": "Unwanted and storm-damaged trees taken down safely."
+    },
+    {
+      "name": "Tree trimming",
+      "text": "Limbs cut back to keep trees healthy and the yard safe."
+    },
+    {
+      "name": "Stump grinding",
+      "text": "Stumps ground out, with seeding afterward so the grass grows back."
+    },
+    {
+      "name": "Lawn & yard care",
+      "text": "Mowing, hedge trimming and seasonal cleanups."
+    },
+    {
+      "name": "Leaf cleanup",
+      "text": "Spring and fall cleanups that leave the yard ready for the season."
+    }
+  ],
+  "strengths": [
+    "Responds promptly",
+    "Fair prices",
+    "Thorough cleanup",
+    "Safety-minded crew"
+  ],
+  "areas": [
+    "Overland Park",
+    "Shawnee",
+    "Merriam",
+    "Mission",
+    "Lenexa",
+    "Olathe"
+  ],
+  "created": "2026-12-16"
+}

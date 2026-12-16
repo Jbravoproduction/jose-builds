@@ -1,0 +1,48 @@
+{
+  "slug": "tree-cutters-cb",
+  "business": "Tree Cutters",
+  "trade": "tree",
+  "city": "Council Bluffs, IA",
+  "phone": "+17123551032",
+  "rating": 5.0,
+  "reviews": 105,
+  "owner": "Jason",
+  "tagline": "Big oaks, storm damage and tight spots handled with care.",
+  "services": [
+    {
+      "name": "Tree removal",
+      "text": "Large oaks and storm-downed trees taken down safely."
+    },
+    {
+      "name": "Tree trimming & pruning",
+      "text": "Branches cut back to keep trees healthy and clear."
+    },
+    {
+      "name": "Stump grinding",
+      "text": "Stumps ground down and out of the way."
+    },
+    {
+      "name": "Shrub trimming",
+      "text": "Overgrown shrubs shaped and cut back."
+    },
+    {
+      "name": "Debris cleanup",
+      "text": "Everything hauled off when the job is done."
+    }
+  ],
+  "strengths": [
+    "Shows up on time",
+    "Respects your property",
+    "Thorough cleanup",
+    "Affordable"
+  ],
+  "areas": [
+    "Council Bluffs",
+    "Omaha",
+    "Carter Lake",
+    "Glenwood",
+    "Crescent",
+    "Treynor"
+  ],
+  "created": "2026-12-16"
+}

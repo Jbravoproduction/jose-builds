@@ -1,0 +1,48 @@
+{
+  "slug": "great-tree-llc",
+  "business": "Great Tree LLC",
+  "trade": "tree",
+  "city": "Des Moines, IA",
+  "phone": "+15159758189",
+  "rating": 5.0,
+  "reviews": 53,
+  "owner": "Rob",
+  "tagline": "Fast answers, careful crews and a clean yard when the job is done.",
+  "services": [
+    {
+      "name": "Tree removal",
+      "text": "Unwanted and dangerous trees taken down safely, even in tight spots."
+    },
+    {
+      "name": "Tree trimming",
+      "text": "Limbs cut back to keep trees healthy and away from the house."
+    },
+    {
+      "name": "Storm damage cleanup",
+      "text": "Broken and fallen limbs cleared after a storm."
+    },
+    {
+      "name": "Emergency tree service",
+      "text": "Help when a downed tree can't wait, including work around power lines."
+    },
+    {
+      "name": "Stump grinding",
+      "text": "Stumps ground down so the yard is usable again."
+    }
+  ],
+  "strengths": [
+    "Answers fast and shows up quickly",
+    "Knows trees and explains the options",
+    "Fair, honest pricing",
+    "Leaves the property clean"
+  ],
+  "areas": [
+    "Des Moines",
+    "Pleasant Hill",
+    "Altoona",
+    "Ankeny",
+    "Urbandale",
+    "West Des Moines"
+  ],
+  "created": "2026-12-16"
+}

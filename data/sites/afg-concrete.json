@@ -1,0 +1,47 @@
+{
+  "slug": "afg-concrete",
+  "business": "AFG Concrete",
+  "trade": "concrete",
+  "city": "Des Moines, IA",
+  "phone": "+16417502016",
+  "rating": 5.0,
+  "reviews": 33,
+  "tagline": "Patios, driveways and walks poured right, with clear communication.",
+  "services": [
+    {
+      "name": "Concrete patios",
+      "text": "New patios poured for outdoor living."
+    },
+    {
+      "name": "Driveways",
+      "text": "Driveways poured to handle daily use for years."
+    },
+    {
+      "name": "Sidewalks & walks",
+      "text": "Walkways and sidewalks that are smooth and safe."
+    },
+    {
+      "name": "Concrete pours",
+      "text": "Slabs and flatwork poured and finished clean."
+    },
+    {
+      "name": "Decks & carpentry",
+      "text": "Deck and carpentry work alongside the concrete."
+    }
+  ],
+  "strengths": [
+    "Fair prices",
+    "Quality work",
+    "Clear, fast communication",
+    "Careful with your property"
+  ],
+  "areas": [
+    "Des Moines",
+    "Urbandale",
+    "West Des Moines",
+    "Johnston",
+    "Polk City",
+    "Newton"
+  ],
+  "created": "2026-12-16"
+}
