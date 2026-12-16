@@ -1,0 +1,27 @@
+{
+  "slug": "jw-holland-wellness-and-aesthetics",
+  "business": "JW Holland Wellness & Aesthetics",
+  "city": "Bixby, OK",
+  "kind": "medical weight loss clinic",
+  "receptionist": "Chloe",
+  "hours": "Monday to Friday, 8:30 AM to 4:30 PM",
+  "treatments": [
+    "Semaglutide weight loss",
+    "Tirzepatide weight loss",
+    "Bioidentical hormone therapy",
+    "Functional medicine",
+    "Full Picture Lab",
+    "Botox and fillers",
+    "Sciton BBL laser",
+    "Laser hair removal"
+  ],
+  "pricing": "Weight loss consultation $175, follow-up visits $75. Semaglutide months 1 to 5: $199, $299, $349, $429, $475. Tirzepatide by dose (2.5 to 15 mg): $299, $349, $449, $499, $549, $599. Full Picture Lab first visit $608. Direct primary care membership $149 a month Essential or $269 a month Comprehensive.",
+  "notes": "Cash-pay, no insurance billing. HSA and FSA accepted. Financing through CareCredit, PatientFi and Cherry. Telehealth follow-ups available. Free meet-and-greet for primary care.",
+  "tries": [
+    "\"How much is tirzepatide per month?\"",
+    "\"What's included in the $175 consultation?\"",
+    "\"Can I use my HSA?\""
+  ],
+  "color": "#7a8f7b",
+  "created": "2026-12-16"
+}

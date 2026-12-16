@@ -1,0 +1,28 @@
+{
+  "slug": "revamped-aesthetics",
+  "business": "Revamped Aesthetics",
+  "city": "Owasso, OK",
+  "kind": "med spa",
+  "owner": "Sarah McCall, NP",
+  "receptionist": "Mia",
+  "hours": "Monday to Thursday, 9 AM to 4 PM, by appointment only",
+  "treatments": [
+    "Botox and Xeomin",
+    "Dermal fillers and lip filler",
+    "BBL HEROic",
+    "MOXI laser",
+    "Forever Bare laser hair removal",
+    "Microneedling with PRP",
+    "Chemical peels",
+    "IV therapy"
+  ],
+  "pricing": "Botox is priced by the units used. Pricing depends on each patient's goals and is confirmed at a consultation.",
+  "notes": "Sciton certified (BBL HEROic, MOXI, Forever Bare). Authorized ZO Skin Health distributor. Every new client starts with a one-on-one consultation. 10% off a first treatment with their free guide.",
+  "tries": [
+    "\"What's the difference between BBL and MOXI?\"",
+    "\"How much is Botox?\"",
+    "\"Can I come in on a Friday?\""
+  ],
+  "color": "#a8b5a2",
+  "created": "2026-12-16"
+}

@@ -1,0 +1,28 @@
+{
+  "slug": "soul-aesthetics",
+  "business": "Soul Aesthetics",
+  "city": "Tulsa, OK",
+  "kind": "med spa",
+  "owner": "Kelle Christianson, PA-C",
+  "receptionist": "Sophia",
+  "hours": "Monday 9 AM to 5 PM, Tuesday 10 AM to 7 PM, Wednesday and Thursday 9 AM to 5 PM, Friday 9 AM to 4 PM, closed weekends",
+  "treatments": [
+    "Botox and neurotoxins",
+    "Dermal fillers",
+    "Soul Sprinkle facial balancing",
+    "Skinvive",
+    "Threads",
+    "Kybella",
+    "Laser resurfacing",
+    "DiamondGlow"
+  ],
+  "pricing": "Pricing depends on each patient's goals and is confirmed at a consultation.",
+  "notes": "Founded by Kelle Christianson, PA-C, an Allergan Medical Institute trainer. Signature Soul Sprinkle full-face filler approach. Self Love Club membership. Financing through CareCredit, Cherry and Alle.",
+  "tries": [
+    "\"What is the Soul Sprinkle?\"",
+    "\"Can I come in Tuesday evening for Botox?\"",
+    "\"Do you have a membership?\""
+  ],
+  "color": "#b9a08e",
+  "created": "2026-12-16"
+}

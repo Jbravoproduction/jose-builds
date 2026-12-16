@@ -1,0 +1,28 @@
+{
+  "slug": "kinetic-clinic",
+  "business": "Kinetic Clinic",
+  "city": "Tulsa, OK",
+  "kind": "wellness clinic",
+  "owner": "Karen Kochell, APRN-CNP and Dr. Nathan Reusser, DO",
+  "receptionist": "Ava",
+  "hours": "Monday to Thursday 9 AM to 4 PM, Friday and Saturday by appointment only",
+  "treatments": [
+    "Medical weight loss with GLP-1 injections",
+    "Bioidentical hormone replacement",
+    "Testosterone therapy for men",
+    "Peptide therapy",
+    "IV infusion therapy",
+    "Hair restoration",
+    "Morpheus8",
+    "Botox and fillers"
+  ],
+  "pricing": "Pricing depends on each patient's goals and is confirmed at a consultation.",
+  "notes": "Weight loss starts with a consultation and full medical evaluation, supervised by a board-certified physician and nurse practitioner. Accepts CareCredit. Karen hosts the podcast It's a Kinetic Thing.",
+  "tries": [
+    "\"How does your GLP-1 weight loss program work?\"",
+    "\"Do you do hormone therapy for men?\"",
+    "\"Can I come in on a Saturday?\""
+  ],
+  "color": "#5e8c8a",
+  "created": "2026-12-16"
+}

@@ -1,0 +1,28 @@
+{
+  "slug": "inject-aesthetics-and-wellness",
+  "business": "Inject Aesthetics and Wellness",
+  "city": "Tulsa, OK",
+  "kind": "med spa",
+  "owner": "Dr. Greg Ratliff",
+  "receptionist": "Grace",
+  "hours": "Tuesday to Friday, 9 AM to 5 PM",
+  "treatments": [
+    "Botox and lip filler",
+    "Dermal fillers and Sculptra",
+    "EMFACE",
+    "EmSculpt",
+    "Morpheus8",
+    "FaceTite",
+    "Hydrafacial",
+    "Laser hair removal"
+  ],
+  "pricing": "Pricing depends on each patient's goals and is confirmed at a consultation.",
+  "notes": "Medical director Dr. Greg Ratliff is a board-certified plastic surgeon who leads the team full-time. Memberships, packages and payment plans. Virtual consultations available.",
+  "tries": [
+    "\"Is EMFACE right for me?\"",
+    "\"Can I book a virtual consultation?\"",
+    "\"Are you open on Mondays?\""
+  ],
+  "color": "#d8b4a6",
+  "created": "2026-12-16"
+}

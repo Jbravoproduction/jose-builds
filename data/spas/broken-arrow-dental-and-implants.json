@@ -1,0 +1,27 @@
+{
+  "slug": "broken-arrow-dental-and-implants",
+  "business": "Broken Arrow Dental and Implants",
+  "city": "Broken Arrow, OK",
+  "kind": "implant dental practice",
+  "receptionist": "Mia",
+  "hours": "Monday 8 AM to 5 PM, Tuesday to Thursday 7 AM to 4 PM, Friday 8 AM to 2 PM, closed weekends",
+  "treatments": [
+    "Dental implants",
+    "Full-arch implants",
+    "Implant-supported dentures",
+    "Invisalign",
+    "Porcelain veneers",
+    "Smile makeovers",
+    "Teeth whitening",
+    "Sedation dentistry"
+  ],
+  "pricing": "Pricing depends on each patient's goals and is confirmed at a consultation.",
+  "notes": "Dr. G. Bret Anderson and Dr. Mayce Issa. Free implant and Invisalign consultations. CareCredit and Sunbit financing. Bright Smiles in-house savings plan for patients without insurance. Emergency walk-ins welcome. English and Spanish.",
+  "tries": [
+    "\"How does the free implant consultation work?\"",
+    "\"I don't have insurance, do you have a plan?\"",
+    "\"Can I get Invisalign here?\""
+  ],
+  "color": "#3e6e8e",
+  "created": "2026-12-16"
+}

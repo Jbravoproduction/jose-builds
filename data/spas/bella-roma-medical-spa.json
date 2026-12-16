@@ -1,0 +1,27 @@
+{
+  "slug": "bella-roma-medical-spa",
+  "business": "Bella Roma Medical Spa",
+  "city": "Tulsa, OK",
+  "kind": "med spa",
+  "receptionist": "Ava",
+  "hours": "Monday to Thursday 7 AM to 5 PM, Friday 7 AM to 3 PM, closed weekends",
+  "treatments": [
+    "Botox, Jeuveau and Xeomin",
+    "Dermal fillers",
+    "Sculptra and Radiesse",
+    "Morpheus8",
+    "Laser hair removal",
+    "IPL",
+    "Microneedling with PRP",
+    "BioRepeel facials"
+  ],
+  "pricing": "Pricing depends on each patient's goals and is confirmed at a consultation.",
+  "notes": "The med spa inside Tulsa Surgical Arts, Dr. Angelo Cuzalina's cosmetic surgery practice. The Bella Club membership (Ciao Bella and Bellissima tiers). Alle rewards on Botox. Lumenis laser hair removal provider.",
+  "tries": [
+    "\"How does the Bella Club membership work?\"",
+    "\"Can I get Botox on a Friday afternoon?\"",
+    "\"What is Morpheus8 good for?\""
+  ],
+  "color": "#c7a27c",
+  "created": "2026-12-16"
+}

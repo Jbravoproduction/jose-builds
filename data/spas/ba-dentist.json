@@ -1,0 +1,27 @@
+{
+  "slug": "ba-dentist",
+  "business": "BA Dentist",
+  "city": "Broken Arrow, OK",
+  "kind": "cosmetic dental practice",
+  "owner": "Dr. Todd Gentling",
+  "receptionist": "Grace",
+  "hours": "Monday and Tuesday 8 AM to 5 PM, Wednesday and Thursday 7 AM to 2:30 PM, closed Friday to Sunday",
+  "treatments": [
+    "Dental implants",
+    "Porcelain veneers",
+    "Bioclear",
+    "Crown alternatives",
+    "Zoom teeth whitening",
+    "Cosmetic dentistry",
+    "Crowns and root canals"
+  ],
+  "pricing": "Teeth whitening is $399 (1-hour in-office Zoom plus custom take-home trays). Pricing depends on each patient's goals and is confirmed at a consultation.",
+  "notes": "Free implant consultation including a CAT scan ($300 value) and free cosmetic consultation; some restrictions apply.",
+  "tries": [
+    "\"Is the implant consultation really free?\"",
+    "\"How much is teeth whitening?\"",
+    "\"What is Bioclear?\""
+  ],
+  "color": "#4f7a8c",
+  "created": "2026-12-16"
+}

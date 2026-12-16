@@ -1,0 +1,28 @@
+{
+  "slug": "luminate-clinic",
+  "business": "Luminate Clinic",
+  "city": "Tulsa, OK",
+  "kind": "med spa",
+  "owner": "Dr. Erin Lucie, DNP",
+  "receptionist": "Chloe",
+  "hours": "Monday to Friday, 9:30 AM to 5 PM",
+  "treatments": [
+    "Botox and Daxxify",
+    "Dermal fillers",
+    "Sculptra, Radiesse and Bellafill",
+    "Laser treatments",
+    "Agnes RF",
+    "TempSure Envi",
+    "Hair restoration",
+    "Functional wellness"
+  ],
+  "pricing": "New clients start with a $50 Get to Know You session, credited to their next appointment. Treatment pricing is confirmed at that visit.",
+  "notes": "Led by Dr. Erin Lucie, DNP. $50 off your first treatment. Memberships and loyalty program. Payment plans through Cherry. AquaFirme XS Premier Provider 2024.",
+  "tries": [
+    "\"What is the Get to Know You session?\"",
+    "\"Do you do hair restoration?\"",
+    "\"Can I use Cherry to pay for filler?\""
+  ],
+  "color": "#c9b79c",
+  "created": "2026-12-16"
+}
