@@ -1,0 +1,26 @@
+{
+  "slug": "vitalis-medical-weight-loss-and-wellness",
+  "business": "Vitalis Medical Weight Loss & Wellness",
+  "city": "Colorado Springs, CO",
+  "kind": "medical weight loss clinic",
+  "receptionist": "Ava",
+  "hours": "Monday to Thursday 10 AM to 6 PM, Friday 10 AM to 5 PM. Closed weekends.",
+  "treatments": [
+    "Tirzepatide",
+    "Semaglutide",
+    "Compounded tirzepatide",
+    "Peptide therapy for weight loss",
+    "Microdosing",
+    "STYKU 3D body scan",
+    "Red light therapy"
+  ],
+  "pricing": "Pricing depends on each patient's goals and is confirmed at a consultation.",
+  "notes": "Free Zoom consultation. Women-owned, with board-certified physicians. Cash pay, no insurance approvals needed. Financing available.",
+  "tries": [
+    "\"How much does tirzepatide cost?\"",
+    "\"Can I do the free consult over Zoom?\"",
+    "\"What is microdosing?\""
+  ],
+  "color": "#b48a78",
+  "created": "2026-12-17"
+}

@@ -1,0 +1,27 @@
+{
+  "slug": "star-dental-institute",
+  "business": "Star Dental Institute",
+  "city": "Colorado Springs, CO",
+  "kind": "implant dental practice",
+  "receptionist": "Grace",
+  "hours": "Monday, Tuesday, Thursday and Friday, 7 AM to 2:30 PM. Closed Wednesday and weekends.",
+  "treatments": [
+    "Single-tooth dental implants",
+    "Full mouth implants",
+    "All-on-4",
+    "Same-day implants",
+    "Same-day dentures",
+    "Dentures and partials",
+    "Crowns and bridges",
+    "IV sedation"
+  ],
+  "pricing": "Pricing depends on each patient's goals and is confirmed at a consultation.",
+  "notes": "Membership plan and payment plans. Military and veteran dentistry. On-site lab for same-day dentures.",
+  "tries": [
+    "\"Can I get implants in one day?\"",
+    "\"Do you have payment plans for All-on-4?\"",
+    "\"Do you take military insurance?\""
+  ],
+  "color": "#4a6b8a",
+  "created": "2026-12-17"
+}

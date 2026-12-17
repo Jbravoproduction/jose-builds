@@ -1,0 +1,28 @@
+{
+  "slug": "elite-health-colorado",
+  "business": "Elite Health Colorado",
+  "city": "Colorado Springs, CO",
+  "kind": "wellness clinic",
+  "receptionist": "Mia",
+  "hours": "Monday to Friday 9 AM to 5 PM, Saturday 9 AM to 2 PM by appointment. Closed Sunday.",
+  "treatments": [
+    "Medical weight loss (GLP-1 therapies)",
+    "Hormone replacement therapy (BioTE pellets)",
+    "Peptide therapy",
+    "IV therapy",
+    "Joint health (PRP)",
+    "Botox and filler",
+    "Morpheus8 RF microneedling",
+    "Lumecca IPL",
+    "Hair restoration"
+  ],
+  "pricing": "GLP-1 therapies are $350 to $450. Phentermine and Bontril are $80, Diethylpropion $100, AOD-9604 $200. A consultation is $99, and $50 of it goes toward your first in-house treatment.",
+  "notes": "Cash pay (insurance only for labs). Financing through Cherry with qualifying 0% APR options. 24-hour notice needed to cancel.",
+  "tries": [
+    "\"How much is semaglutide per month?\"",
+    "\"What happens at the $99 consultation?\"",
+    "\"Do you take insurance?\""
+  ],
+  "color": "#5f7f94",
+  "created": "2026-12-17"
+}

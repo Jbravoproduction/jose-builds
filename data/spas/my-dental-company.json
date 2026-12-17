@@ -1,0 +1,28 @@
+{
+  "slug": "my-dental-company",
+  "business": "My Dental Company",
+  "city": "Colorado Springs, CO",
+  "kind": "implant dental practice",
+  "owner": "Dr. Doug Olson",
+  "receptionist": "Sophia",
+  "hours": "Monday to Friday 8 AM to 6 PM with some evenings, Saturday 8 AM to 5 PM.",
+  "treatments": [
+    "Single and multiple dental implants",
+    "Full mouth dental implants",
+    "Porcelain veneers",
+    "Invisalign",
+    "Smile makeovers",
+    "Teeth whitening",
+    "Dentures and partials",
+    "Sedation dentistry"
+  ],
+  "pricing": "Full mouth implants typically run $20,000 to $50,000 per arch. Exact pricing is confirmed at a free consultation.",
+  "notes": "Free consultations. Financing through CareCredit, Proceed Finance and GreenSky, plus an in-house plan and phased treatment.",
+  "tries": [
+    "\"How much are full mouth implants?\"",
+    "\"Is the implant consultation free?\"",
+    "\"Can I get veneers and whitening together?\""
+  ],
+  "color": "#3f6e8c",
+  "created": "2026-12-17"
+}

@@ -1,0 +1,29 @@
+{
+  "slug": "refine-aesthetics",
+  "business": "Refine Aesthetics",
+  "city": "Colorado Springs, CO",
+  "kind": "med spa",
+  "owner": "Maria Naylor",
+  "receptionist": "Grace",
+  "hours": "Tuesday to Friday 9 AM to 6 PM, Saturday 12 PM to 5 PM. Closed Sunday and Monday.",
+  "treatments": [
+    "Botox, Dysport and Jeuveau",
+    "Juvederm and Evolysse fillers",
+    "Sculptra",
+    "SkinVive",
+    "CoolSculpting",
+    "Laser hair removal and laser resurfacing",
+    "Microneedling",
+    "Diamond Glow facials",
+    "GLP-1 weight loss"
+  ],
+  "pricing": "Pricing depends on each patient's goals and is confirmed at a consultation.",
+  "notes": "Memberships and packages. Financing through Cherry. Card on file to book, with a 24-hour cancellation policy.",
+  "tries": [
+    "\"What is SkinVive?\"",
+    "\"Do you offer financing for CoolSculpting?\"",
+    "\"Can I see an injector this Saturday?\""
+  ],
+  "color": "#8f8a84",
+  "created": "2026-12-17"
+}

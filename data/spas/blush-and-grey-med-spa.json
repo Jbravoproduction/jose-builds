@@ -1,0 +1,29 @@
+{
+  "slug": "blush-and-grey-med-spa",
+  "business": "Blush & Grey Med Spa",
+  "city": "Colorado Springs, CO",
+  "kind": "med spa",
+  "owner": "Dr. Anne Bode",
+  "receptionist": "Ava",
+  "hours": "Monday to Wednesday 10 AM to 4 PM, Friday 10 AM to 3 PM. Closed Thursday and weekends.",
+  "treatments": [
+    "Botox, Dysport, Xeomin and Letybo",
+    "Restylane and Juvederm fillers",
+    "Sculptra",
+    "GentleMax Pro laser",
+    "Laser hair removal",
+    "Vivace RF microneedling",
+    "Chemical peels",
+    "Facials",
+    "Red light therapy"
+  ],
+  "pricing": "Pricing depends on each patient's goals and is confirmed at a consultation.",
+  "notes": "Complimentary skincare, laser and injection consultations. Membership packages and gift cards. CareCredit accepted.",
+  "tries": [
+    "\"What's the difference between Letybo and Botox?\"",
+    "\"Is the consultation really free?\"",
+    "\"Do you have a membership?\""
+  ],
+  "color": "#c4928a",
+  "created": "2026-12-17"
+}

@@ -1,0 +1,29 @@
+{
+  "slug": "reveal-medspa",
+  "business": "Reveal MedSpa",
+  "city": "Colorado Springs, CO",
+  "kind": "med spa",
+  "owner": "Amber Martin",
+  "receptionist": "Sophia",
+  "hours": "Monday to Friday, 9 AM to 5 PM. Saturday by appointment.",
+  "treatments": [
+    "Botox",
+    "Dermal fillers",
+    "XERF skin tightening",
+    "PRP",
+    "Laser treatments (IPL, RF microneedling, laser hair removal)",
+    "PDO thread lift",
+    "Hair restoration",
+    "GLP-1 weight loss",
+    "Hormone and peptide therapy"
+  ],
+  "pricing": "New patient tox special is $179. The XERF Founder's Package is $2,995 (regularly $3,499). Other pricing is confirmed at a consultation based on each client's goals.",
+  "notes": "Memberships with special pricing and priority booking. Financing available.",
+  "tries": [
+    "\"How much is the new patient Botox special?\"",
+    "\"What is XERF and how many sessions do I need?\"",
+    "\"Can I come in on a Saturday?\""
+  ],
+  "color": "#b08d72",
+  "created": "2026-12-17"
+}

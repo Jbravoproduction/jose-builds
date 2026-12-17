@@ -1,0 +1,29 @@
+{
+  "slug": "purelee-redefined",
+  "business": "PureLee Redefined",
+  "city": "Colorado Springs, CO",
+  "kind": "med spa",
+  "owner": "Drs. Kenya and Marvin Lee",
+  "receptionist": "Chloe",
+  "hours": "Tuesday to Friday 10 AM to 6 PM, Saturday 10 AM to 4 PM. Closed Sunday and Monday.",
+  "treatments": [
+    "Botox and Daxxify",
+    "Dermal fillers",
+    "Kybella",
+    "CoolSculpting Elite",
+    "Emsculpt Neo",
+    "Emface",
+    "Aerolase Neo Elite laser",
+    "Exion RF microneedling",
+    "Hormone therapy, weight loss injections and IV therapy"
+  ],
+  "pricing": "Pricing depends on each patient's goals and is confirmed at a consultation.",
+  "notes": "Founded by two physicians who are both veterans. Memberships and financing available. A $50 deposit holds online bookings.",
+  "tries": [
+    "\"How does Emsculpt Neo work?\"",
+    "\"Is CoolSculpting or Emsculpt better for my stomach?\"",
+    "\"Can I book on a Saturday?\""
+  ],
+  "color": "#8e7bb5",
+  "created": "2026-12-17"
+}
