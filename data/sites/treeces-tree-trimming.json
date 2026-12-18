@@ -1,0 +1,47 @@
+{
+  "slug": "treeces-tree-trimming",
+  "business": "Treece's Tree Trimming",
+  "trade": "tree",
+  "city": "Lee's Summit, MO",
+  "phone": "+18165109323",
+  "rating": 4.9,
+  "reviews": 128,
+  "tagline": "Fast, careful tree work in Lee's Summit, with the yard left cleaner than we found it.",
+  "services": [
+    {
+      "name": "Tree trimming",
+      "text": "Overgrown branches cut back to keep trees healthy and clear of the house."
+    },
+    {
+      "name": "Tree removal",
+      "text": "Unwanted or risky trees taken down safely, piece by piece."
+    },
+    {
+      "name": "Storm damage cleanup",
+      "text": "Large broken limbs and downed branches removed after a storm."
+    },
+    {
+      "name": "Shrub removal",
+      "text": "Old or overgrown shrubs pulled out to open up the yard."
+    },
+    {
+      "name": "Yard debris cleanup",
+      "text": "Fallen limbs and brush hauled away so the yard is usable again."
+    }
+  ],
+  "strengths": [
+    "Quick turnaround",
+    "Prices that beat other quotes",
+    "Thorough cleanup",
+    "Responsive, safe crew"
+  ],
+  "areas": [
+    "Lee's Summit",
+    "Blue Springs",
+    "Raytown",
+    "Greenwood",
+    "Raymore",
+    "Independence"
+  ],
+  "created": "2026-12-18"
+}

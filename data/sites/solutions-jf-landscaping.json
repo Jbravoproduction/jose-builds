@@ -1,0 +1,47 @@
+{
+  "slug": "solutions-jf-landscaping",
+  "business": "Solutions JF Landscaping & Tree Services",
+  "trade": "tree",
+  "city": "Brooklyn Park, MN",
+  "phone": "+16128162412",
+  "rating": 5.0,
+  "reviews": 81,
+  "tagline": "Tree and yard work across the Twin Cities, done fast and cleaned up right.",
+  "services": [
+    {
+      "name": "Tree removal",
+      "text": "Unwanted and damaged trees taken down safely."
+    },
+    {
+      "name": "Tree trimming",
+      "text": "Limbs cut back for healthier trees and a safer yard."
+    },
+    {
+      "name": "Stump grinding",
+      "text": "Leftover stumps ground down so the yard is level again."
+    },
+    {
+      "name": "Storm damage calls",
+      "text": "Fallen trees and broken branches handled quickly after a storm."
+    },
+    {
+      "name": "Sod & landscaping",
+      "text": "New sod, mulch and boulders to finish the yard after the tree work."
+    }
+  ],
+  "strengths": [
+    "Shows up on time and works fast",
+    "Excellent cleanup",
+    "Fair prices",
+    "Quick to respond"
+  ],
+  "areas": [
+    "Brooklyn Park",
+    "Brooklyn Center",
+    "Maple Grove",
+    "Plymouth",
+    "Coon Rapids",
+    "Minneapolis"
+  ],
+  "created": "2026-12-18"
+}
