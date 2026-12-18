@@ -1,0 +1,15 @@
+{
+  "slug": "glow-envy-med-spa",
+  "business": "Glow Envy Med Spa",
+  "city": "Midlothian, VA",
+  "kind": "med spa",
+  "owner": "Amber Hansen, RN",
+  "receptionist": "Ava",
+  "hours": "Monday to Thursday 8 AM to 5 PM, Friday 8 AM to 1 PM, closed weekends.",
+  "treatments": ["Botox", "Dermal fillers", "Sculptra", "Laser treatments", "IPL", "Morpheus8 RF microneedling", "HydraFacial", "Chemical peels", "PRP for hair", "Hormone therapy", "GLP-1 weight loss", "IV therapy"],
+  "pricing": "Pricing depends on each patient's goals and is confirmed at a consultation.",
+  "notes": "Memberships, payment plans and CareCredit. Botox parties and gift cards available. Seasonal treatment bundles.",
+  "tries": ["\"Do you have a membership for Botox?\"", "\"Can I book a Morpheus8 consultation on a Friday?\"", "\"Do you take CareCredit?\""],
+  "color": "#c9a196",
+  "created": "2026-12-18"
+}

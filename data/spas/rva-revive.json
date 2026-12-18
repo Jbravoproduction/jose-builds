@@ -1,0 +1,14 @@
+{
+  "slug": "rva-revive",
+  "business": "RVA Revive",
+  "city": "Glen Allen, VA",
+  "kind": "wellness clinic",
+  "receptionist": "Grace",
+  "hours": "Monday, Tuesday, Thursday and Friday 8 AM to 4 PM, first Sunday of the month 9 AM to 1 PM, closed Wednesday and Saturday.",
+  "treatments": ["Medical weight loss (Wegovy, Zepbound, compounded semaglutide and tirzepatide)", "InBody body composition scans", "IV infusions (Myers Cocktail, NAD+, immune, beauty, recovery)", "Vitamin and lipotropic shots", "Men's and women's hormone therapy", "Peptides", "Hair restoration"],
+  "pricing": "The first weight loss consult with labs and an InBody scan is $99. Myers Cocktail and Anti-Aging IVs are $188, Energy Booster and Brainstorm IVs are $157. Monthly medication pricing is confirmed at the consult.",
+  "notes": "Monthly IV subscription available. 50% off an IV booked in the first month of the weight loss program. The infusion room has three recliners, so clients can come with a friend.",
+  "tries": ["\"How much is the first weight loss visit?\"", "\"Can I bring a friend for an IV?\"", "\"Do you take insurance for Zepbound?\""],
+  "color": "#6fa8a2",
+  "created": "2026-12-18"
+}

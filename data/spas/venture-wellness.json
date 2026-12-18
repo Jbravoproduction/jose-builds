@@ -1,0 +1,15 @@
+{
+  "slug": "venture-wellness",
+  "business": "Venture Wellness",
+  "city": "Midlothian, VA",
+  "kind": "wellness clinic",
+  "owner": "Julia Montgomery, DNP, FNP-BC",
+  "receptionist": "Chloe",
+  "hours": "Monday to Thursday 9 AM to 4:30 PM, Friday 9 AM to 12:30 PM, closed weekends.",
+  "treatments": ["Men's hormone therapy and TRT", "Women's hormone therapy for perimenopause and menopause", "GLP-1 weight loss (Wegovy, Zepbound and compounded options)", "Peptides", "Gut health", "IV and iron infusions", "Hair and scalp health", "Direct primary care"],
+  "pricing": "The Performance and Longevity Evaluation is $155 with a $50 deposit. Self-pay labs are $195. Ongoing hormone care starts at $160 a month, and direct primary care for adults starts at $99 a month.",
+  "notes": "Direct primary care launched in October 2026 with membership capped at 300. Free Meet and Greet for primary care. Card, HSA and FSA accepted. Help with insurance prior authorization for GLP-1s.",
+  "tries": ["\"How much is hormone therapy per month?\"", "\"Can you help get my Zepbound covered?\"", "\"Are there still spots in the primary care membership?\""],
+  "color": "#6e8b7a",
+  "created": "2026-12-18"
+}
