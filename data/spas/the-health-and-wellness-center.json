@@ -1,0 +1,27 @@
+{
+  "slug": "the-health-and-wellness-center",
+  "business": "The Health & Wellness Center",
+  "city": "St. Louis, MO",
+  "kind": "wellness clinic",
+  "owner": "Dr. Secil Schodroski, DNP, FNP-C",
+  "receptionist": "Mia",
+  "hours": "Tuesday 9 AM to 5 PM, Wednesday 11 AM to 7 PM, Thursday 9 AM to 5 PM, Friday 10 AM to 4 PM.",
+  "treatments": [
+    "Weight loss injections (semaglutide, Mounjaro, lipotropics)",
+    "Hormone replacement therapy",
+    "IV therapy",
+    "Wellness injections",
+    "Botox and dermal fillers",
+    "PRP",
+    "Primary care and concierge medicine"
+  ],
+  "pricing": "Pricing depends on each patient's goals and is confirmed at a consultation. A $30 deposit reserves a spot.",
+  "notes": "Founded and led by Dr. Secil Schodroski, author of the book Reprogrammable. Accepts many insurance plans including Aetna, BCBS, Cigna and UnitedHealthcare. In-home injection concierge service available. Nearly 300 Google reviews.",
+  "tries": [
+    "\"Do you take my insurance for weight loss visits?\"",
+    "\"Can someone give my injection at home?\"",
+    "\"Are you open Wednesday evening?\""
+  ],
+  "color": "#6f9a90",
+  "created": "2026-12-21"
+}

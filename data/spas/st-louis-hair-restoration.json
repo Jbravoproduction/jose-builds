@@ -1,0 +1,27 @@
+{
+  "slug": "st-louis-hair-restoration",
+  "business": "St. Louis Hair Restoration",
+  "city": "Kirkwood, MO",
+  "kind": "hair restoration clinic",
+  "receptionist": "Ava",
+  "hours": "Monday to Friday 9 AM to 4:30 PM, closed weekends.",
+  "treatments": [
+    "FUE hair transplant",
+    "FUT hair transplant",
+    "Robotic and NeoGraft FUE",
+    "Female hair loss treatment",
+    "Eyebrow restoration",
+    "Facial hair transplant",
+    "PRP for hair loss",
+    "Scalp micropigmentation"
+  ],
+  "pricing": "Cost depends on graft count, technique and the areas treated, and is quoted at a free consultation. Most cases run about 1,500 to 3,000+ grafts.",
+  "notes": "Free consultations. Founder Gregg Kreyling is a hair transplant patient himself and runs the consultations. Best of 2026 award from BusinessRate. Office at 1001 S Kirkwood Rd, Suite 160.",
+  "tries": [
+    "\"How many grafts would I need?\"",
+    "\"Is FUE or FUT better for me?\"",
+    "\"Does PRP actually help hair loss?\""
+  ],
+  "color": "#3f5a6b",
+  "created": "2026-12-21"
+}

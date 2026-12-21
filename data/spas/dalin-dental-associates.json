@@ -1,0 +1,27 @@
+{
+  "slug": "dalin-dental-associates",
+  "business": "Dalin Dental Associates",
+  "city": "St. Louis, MO",
+  "kind": "cosmetic dental practice",
+  "receptionist": "Chloe",
+  "hours": "Monday to Friday 8 AM to 5:30 PM, Saturday 8 AM to 1 PM, closed Sunday.",
+  "treatments": [
+    "Porcelain veneers",
+    "Invisalign",
+    "Dental implants",
+    "Teeth whitening",
+    "Cosmetic bonding",
+    "All-ceramic crowns",
+    "TMJ therapy",
+    "Sleep appliances"
+  ],
+  "pricing": "Pricing depends on each patient's goals and is confirmed at a consultation.",
+  "notes": "Third-generation family practice with three dentists: Dr. Jeffrey Dalin, Dr. Andy Dalin and Dr. Daniel Goldberg. Dr. Jeff Dalin received the 2022 ADA Humanitarian Award. Office at 555 N New Ballas Rd, Suite 355.",
+  "tries": [
+    "\"How long do veneers last?\"",
+    "\"Can I come in on a Saturday?\"",
+    "\"Is Invisalign right for me?\""
+  ],
+  "color": "#5a7f96",
+  "created": "2026-12-21"
+}

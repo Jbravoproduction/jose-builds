@@ -1,0 +1,28 @@
+{
+  "slug": "simply-wurth-it-medical-weight-loss",
+  "business": "Simply Wurth It Medical Weight Loss",
+  "city": "Wentzville, MO",
+  "kind": "medical weight loss clinic",
+  "owner": "Jamie Wurth, FNP-C",
+  "receptionist": "Grace",
+  "hours": "Weekdays only, varying by office: Wentzville Monday and Wednesday 9 AM to 4 PM, Tuesday and Thursday 9 AM to 6 PM, Friday 9 AM to 2 PM. St. Peters, O'Fallon and South County offices have their own weekday hours. Closed weekends.",
+  "treatments": [
+    "GLP-1 weight loss (semaglutide, tirzepatide)",
+    "Hormone replacement and Biote pellets",
+    "Peptide therapy",
+    "IV therapy",
+    "Vitamin and B12 injections",
+    "Body contouring (ultrasound and StarFormer)",
+    "3D body scan and in-house labs",
+    "Acute care video visits"
+  ],
+  "pricing": "Initial visit $125 and follow-up visits $75. IV therapy $100 to $300. Biote pellets $800 for men and $400 for women. Body contouring trials $77 (ultrasound) and $88 (StarFormer). Acute video visit $99 ($79 for current patients), or an acute care membership at $39.99 a month. GLP-1 medication cost varies by medication, dose and pharmacy.",
+  "notes": "Four offices: Wentzville, St. Peters, O'Fallon and South County, all on one phone line. Three nurse practitioners. Telehealth available in Missouri. Some insurance plans may cover weight loss medication and the office can submit claims; office visits are self-pay.",
+  "tries": [
+    "\"How much does the first visit cost?\"",
+    "\"Which office is closest to St. Peters?\"",
+    "\"Can insurance cover my tirzepatide?\""
+  ],
+  "color": "#b08f7a",
+  "created": "2026-12-21"
+}

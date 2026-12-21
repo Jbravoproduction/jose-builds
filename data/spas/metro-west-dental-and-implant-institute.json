@@ -1,0 +1,28 @@
+{
+  "slug": "metro-west-dental-and-implant-institute",
+  "business": "Metro West Dental & Implant Institute",
+  "city": "Creve Coeur, MO",
+  "kind": "implant dental practice",
+  "owner": "Dr. Khaled Shabany, DMD, MS",
+  "receptionist": "Sophia",
+  "hours": "Monday to Thursday 8:30 AM to 5 PM, closed Friday to Sunday.",
+  "treatments": [
+    "Same-day dental implants",
+    "All-On-X full arch",
+    "Porcelain veneers",
+    "Smile makeovers",
+    "Full-mouth rehabilitation",
+    "Teeth whitening",
+    "Laser gum treatments (LipLase, NightLase)",
+    "Oral sedation"
+  ],
+  "pricing": "New patient emergency exam and X-ray is $49 (terms apply). Implant and cosmetic pricing is confirmed at a consultation.",
+  "notes": "Dr. Shabany is a periodontist with more than 30 years of experience, trained at SIU and Northwestern. Dental Savings Plan for patients without insurance. Cherry financing available.",
+  "tries": [
+    "\"Am I a candidate for All-On-X?\"",
+    "\"Can I get implants the same day?\"",
+    "\"Do you have a plan if I don't have insurance?\""
+  ],
+  "color": "#4f7d99",
+  "created": "2026-12-21"
+}

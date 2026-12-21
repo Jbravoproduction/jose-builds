@@ -1,0 +1,26 @@
+{
+  "slug": "st-louis-county-dental",
+  "business": "St. Louis County Dental",
+  "city": "Kirkwood, MO",
+  "kind": "cosmetic dental practice",
+  "owner": "Dr. Timothy Grayem, DDS",
+  "receptionist": "Grace",
+  "hours": "Monday to Thursday 8 AM to 5 PM, Friday 8 AM to 2 PM.",
+  "treatments": [
+    "Full-arch All-on-4 implants",
+    "Dental implants",
+    "Invisalign",
+    "Custom teeth whitening",
+    "Smile consultations",
+    "Cleanings and exams"
+  ],
+  "pricing": "For patients without insurance, an exam with X-rays and cleaning is $79. A smile consultation is $1, and custom whitening is $1 with a new patient exam.",
+  "notes": "Dr. Timothy Grayem and Dr. Jillian Bruch. Voted Best Dental Practice in Metro St. Louis by the Post-Dispatch in 2025. Over 600 Google reviews.",
+  "tries": [
+    "\"What do I get with the $1 smile consultation?\"",
+    "\"Do you do All-on-4?\"",
+    "\"Can I come in Friday afternoon?\""
+  ],
+  "color": "#4e8a8b",
+  "created": "2026-12-21"
+}

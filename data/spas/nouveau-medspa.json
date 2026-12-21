@@ -1,0 +1,28 @@
+{
+  "slug": "nouveau-medspa",
+  "business": "Nouveau MedSpa",
+  "city": "Kirkwood, MO",
+  "kind": "med spa",
+  "owner": "Carol Anderson, RN, CANS",
+  "receptionist": "Ava",
+  "hours": "Monday 9 AM to 4 PM, Tuesday 10 AM to 7 PM, Wednesday 12 PM to 4 PM, Thursday 10 AM to 7 PM, Friday 9 AM to 4 PM, closed weekends.",
+  "treatments": [
+    "Botox, Dysport and Xeomin",
+    "Sculptra Aesthetic",
+    "BBL photorejuvenation",
+    "Silhouette InstaLift threads",
+    "Microneedling and fractionated radiofrequency",
+    "Laser hair removal",
+    "PRP and hair restoration",
+    "IV wellness therapies"
+  ],
+  "pricing": "Pricing depends on each patient's goals and is confirmed at a consultation.",
+  "notes": "Serving Kirkwood since 2016 at 320 S Kirkwood Rd, Suite 104. Owner Carol Anderson was the first RN in Missouri to earn the Certified Aesthetic Nurse Specialist (CANS) credential. Also offers microblading, permanent makeup, lashes, facials and peels, plus regenerative inside-out beauty consults.",
+  "tries": [
+    "\"Do you do Sculptra, and how many sessions does it take?\"",
+    "\"Can I come in Tuesday evening for Botox?\"",
+    "\"What's the difference between BBL and microneedling?\""
+  ],
+  "color": "#8a9a86",
+  "created": "2026-12-21"
+}
