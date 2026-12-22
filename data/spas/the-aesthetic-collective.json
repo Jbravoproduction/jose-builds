@@ -1,0 +1,27 @@
+{
+  "slug": "the-aesthetic-collective",
+  "business": "The Aesthetic Collective",
+  "city": "Greenville, SC",
+  "kind": "med spa",
+  "receptionist": "Grace",
+  "hours": "Monday to Friday, 9 AM to 5 PM",
+  "treatments": [
+    "Xeomin",
+    "Dysport",
+    "Daxxify",
+    "Dermal fillers",
+    "Omnilux LED light therapy",
+    "Skinbetter Science skincare",
+    "Hydrinity skincare",
+    "Hair salon services"
+  ],
+  "pricing": "Pricing depends on each patient's goals and is confirmed at a consultation.",
+  "notes": "A med spa and salon under one roof at 331 S Pleasantburg Dr. Clients book by call, text or DM. Runs seasonal specials and holiday events.",
+  "tries": [
+    "\"Do you have any openings for Xeomin this week?\"",
+    "\"What's the difference between Dysport and Daxxify?\"",
+    "\"Can I book filler and a hair appointment the same day?\""
+  ],
+  "color": "#b39a86",
+  "created": "2026-12-22"
+}

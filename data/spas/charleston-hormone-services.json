@@ -1,0 +1,29 @@
+{
+  "slug": "charleston-hormone-services",
+  "business": "Charleston Hormone Services",
+  "city": "Mount Pleasant, SC",
+  "kind": "medical weight loss clinic",
+  "receptionist": "Sophia",
+  "hours": "Monday to Thursday 9 AM to 5 PM, Friday 9 AM to 2 PM, closed weekends.",
+  "treatments": [
+    "Semaglutide weight loss program",
+    "Tirzepatide weight loss program",
+    "Nutrition support and InBody scans",
+    "Hormone replacement for women",
+    "Hormone replacement for men",
+    "Testosterone therapy",
+    "Hormone pellets",
+    "Thyroid care",
+    "B12 injections",
+    "SkinPen microneedling with PRP or exosomes"
+  ],
+  "pricing": "Pricing depends on each patient's goals and is confirmed at a consultation.",
+  "notes": "Three nurse practitioners. In-person visits at 1374 Old Georgetown Rd, Suite 104, plus telehealth visits.",
+  "tries": [
+    "\"How does the tirzepatide program work?\"",
+    "\"Do you do hormone therapy for men?\"",
+    "\"Can I do my follow-ups by telehealth?\""
+  ],
+  "color": "#6f8a9a",
+  "created": "2026-12-22"
+}

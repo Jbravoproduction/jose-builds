@@ -1,0 +1,31 @@
+{
+  "slug": "smile-design-of-charleston",
+  "business": "Smile Design of Charleston",
+  "city": "Charleston, SC",
+  "kind": "implant dental practice",
+  "owner": "Dr. Paolo Incampo",
+  "receptionist": "Ava",
+  "hours": "Monday to Thursday 7:30 AM to 4 PM, Friday by appointment, closed weekends.",
+  "treatments": [
+    "Dental implants",
+    "All-on-4 and All-on-6 full arch",
+    "Implant-supported dentures",
+    "Full mouth reconstruction",
+    "Same-day CEREC crowns",
+    "Porcelain veneers",
+    "Teeth whitening",
+    "Invisalign and braces",
+    "Smile makeovers",
+    "Sedation dentistry",
+    "Sleep apnea and TMJ care"
+  ],
+  "pricing": "New patient cleaning and exam is $129, and an exam with X-rays is $99. Implant and full-arch pricing depends on each patient's goals and is confirmed at a consultation.",
+  "notes": "Led by prosthodontist Dr. Paolo Incampo, with orthodontists Dr. Michael Grosso and Dr. Lindsay Grosso. Financing through an in-house plan, Cherry, CareCredit and Proceed Finance. Accepts most PPO insurance. 33 Gamecock Ave, Suite C.",
+  "tries": [
+    "\"Am I a candidate for All-on-4?\"",
+    "\"Do you offer financing for implants?\"",
+    "\"How much is a new patient cleaning?\""
+  ],
+  "color": "#2f4a6b",
+  "created": "2026-12-22"
+}

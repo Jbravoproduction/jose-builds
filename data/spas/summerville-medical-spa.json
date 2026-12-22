@@ -1,0 +1,32 @@
+{
+  "slug": "summerville-medical-spa",
+  "business": "Summerville Medical Spa",
+  "city": "Summerville, SC",
+  "kind": "med spa",
+  "receptionist": "Mia",
+  "hours": "Monday, Tuesday and Thursday 8:30 AM to 5:30 PM, Wednesday 8:30 AM to 3:30 PM, Friday 8:30 AM to 5 PM, closed 12 to 1 for lunch. Saturday openings are posted when available.",
+  "treatments": [
+    "Botox, Dysport and Xeomin",
+    "Dermal fillers",
+    "Laser hair removal",
+    "Laser resurfacing",
+    "IPL / BBL",
+    "Body contouring and skin tightening",
+    "Microneedling",
+    "Chemical peels and VI Peel",
+    "PRP",
+    "PDO threads",
+    "Sclerotherapy",
+    "Permanent makeup",
+    "Facials and HeadSpa"
+  ],
+  "pricing": "Pricing depends on each patient's goals and is confirmed at a consultation.",
+  "notes": "Complimentary consultations. Providers include Dr. David Jay Baggett, MD, Molly Butler, PA-C, and Latisha McClain, APRN. Posts same-day and last-minute openings. Boutique on site. 299 Midland Pkwy.",
+  "tries": [
+    "\"Do you have any same-day openings for Botox?\"",
+    "\"Is the consultation free?\"",
+    "\"How many laser hair removal sessions will I need?\""
+  ],
+  "color": "#a8857a",
+  "created": "2026-12-22"
+}

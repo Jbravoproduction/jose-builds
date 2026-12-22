@@ -1,0 +1,31 @@
+{
+  "slug": "upstate-smiles",
+  "business": "Upstate Smiles",
+  "city": "Simpsonville, SC",
+  "kind": "cosmetic dental practice",
+  "owner": "Dr. William Bruce",
+  "receptionist": "Chloe",
+  "hours": "Monday to Wednesday 8 AM to 5 PM, Thursday 7 AM to 1 PM, closed Friday to Sunday.",
+  "treatments": [
+    "Porcelain veneers",
+    "Smile makeovers",
+    "Dental implants",
+    "Crowns and bridges",
+    "6 Month Smiles",
+    "Invisalign",
+    "Teeth whitening",
+    "TMJ treatment",
+    "Sedation dentistry",
+    "Emergency dental care",
+    "Cleanings and periodontal care"
+  ],
+  "pricing": "Pricing depends on each patient's goals and is confirmed at a consultation.",
+  "notes": "Dr. William Bruce is an accredited member of the American Academy of Cosmetic Dentistry. Accepts most insurance except Medicaid and Medicare, and offers payment plans. Same-day emergency care. 672 Fairview Rd, Simpsonville.",
+  "tries": [
+    "\"How much do veneers cost?\"",
+    "\"Can I get in today for a broken tooth?\"",
+    "\"Do you take my insurance?\""
+  ],
+  "color": "#4f7d8c",
+  "created": "2026-12-22"
+}

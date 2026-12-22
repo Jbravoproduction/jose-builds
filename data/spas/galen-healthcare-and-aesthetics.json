@@ -1,0 +1,32 @@
+{
+  "slug": "galen-healthcare-and-aesthetics",
+  "business": "Galen Healthcare & Aesthetics",
+  "city": "Greer, SC",
+  "kind": "wellness clinic",
+  "owner": "Dr. Daniel Tran",
+  "receptionist": "Ava",
+  "hours": "Monday to Thursday 8 AM to 5 PM, Friday 8 AM to 1 PM, closed weekends.",
+  "treatments": [
+    "Medical weight loss",
+    "Hormone therapy",
+    "IV therapy",
+    "Peptide therapy",
+    "Thyroid care",
+    "Concierge medicine",
+    "Botox, Dysport and Xeomin",
+    "Dermal fillers",
+    "Laser hair removal (Candela GentleMax Pro)",
+    "SmartXide DOT CO2 resurfacing",
+    "HydraFacial",
+    "PRP for hair and face"
+  ],
+  "pricing": "Pricing depends on each patient's goals and is confirmed at a consultation.",
+  "notes": "Led by Dr. Daniel Tran, a board-certified internist. Medical care and aesthetics in one practice at 501 Memorial Drive Ext in Greer. Monthly specials, concierge membership for primary care.",
+  "tries": [
+    "\"How does your medical weight loss program work?\"",
+    "\"Do you offer hormone therapy for women?\"",
+    "\"Can I get Botox on a Friday morning?\""
+  ],
+  "color": "#5fa3a0",
+  "created": "2026-12-22"
+}
