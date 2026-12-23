@@ -1,0 +1,30 @@
+{
+  "slug": "the-beauty-wellness-collective-by-injection-gal",
+  "business": "The Beauty & Wellness Collective by Injection Gal",
+  "city": "Reno, NV",
+  "kind": "med spa",
+  "owner": "Darian Thorp, APRN",
+  "receptionist": "Ava",
+  "hours": "Monday to Friday 9 AM to 5 PM, call for weekend appointments",
+  "treatments": [
+    "Botox",
+    "Dysport",
+    "Xeomin",
+    "Dermal fillers and lip injections",
+    "Sculptra",
+    "Kybella",
+    "CoolSculpting Elite",
+    "Laser hair removal",
+    "Vivace RF microneedling",
+    "BBL HEROic and Moxi"
+  ],
+  "pricing": "Dysport is $4.50 per unit. Other pricing depends on each patient's goals and is confirmed at a consultation.",
+  "notes": "Founded by Darian Thorp, a Top 100 U.S. injector, at 3700 Barron Way. Team of injectors including Erin Foster, APRN-C and Ericka Redondo, APRN-C. Memberships available. Financing through CareCredit and Cherry; Allē and Aspire rewards.",
+  "tries": [
+    "\"How much is Dysport per unit?\"",
+    "\"Do you have any holiday specials?\"",
+    "\"Can I book a weekend appointment?\""
+  ],
+  "color": "#c99a8e",
+  "created": "2026-12-23"
+}

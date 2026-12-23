@@ -1,0 +1,29 @@
+{
+  "slug": "the-reno-dentist",
+  "business": "The Reno Dentist",
+  "city": "Reno, NV",
+  "kind": "cosmetic dental practice",
+  "owner": "Dr. Shane Sykes",
+  "receptionist": "Chloe",
+  "hours": "Monday to Thursday 8:30 AM to 6 PM, closed Friday to Sunday",
+  "treatments": [
+    "Porcelain and prepless veneers",
+    "Dental implants and All-on-4",
+    "Invisalign",
+    "CEREC same-day crowns",
+    "Teeth whitening",
+    "Laser dentistry",
+    "Dentures and partials",
+    "TMJ and sleep apnea treatment",
+    "Emergency dentistry"
+  ],
+  "pricing": "Pricing depends on each patient's goals and is confirmed at a consultation.",
+  "notes": "Dr. Shane Sykes, DMD and Dr. Jordan Hasfurther, DDS at 855 W 7th St, Suite 200. Membership plan and payment options. Serves Reno, Sparks, Carson City, Spanish Springs and Truckee. Same-day emergency visits in most cases.",
+  "tries": [
+    "\"How much are veneers?\"",
+    "\"Can I get a crown done in one visit?\"",
+    "\"Are you open on Fridays?\""
+  ],
+  "color": "#3e6e8e",
+  "created": "2026-12-23"
+}

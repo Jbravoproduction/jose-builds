@@ -1,0 +1,28 @@
+{
+  "slug": "alpine-wellness",
+  "business": "Alpine Wellness",
+  "city": "Reno, NV",
+  "kind": "wellness clinic",
+  "owner": "Anya Buckett, NP",
+  "receptionist": "Ava",
+  "hours": "Monday to Friday 8 AM to 5 PM, closed weekends",
+  "treatments": [
+    "Medical weight loss with semaglutide and tirzepatide",
+    "IV infusions",
+    "Vitamin injections",
+    "Hormone replacement therapy and TRT",
+    "Thyroid management",
+    "PRP hair restoration",
+    "Morpheus8 RF microneedling",
+    "Concierge primary care"
+  ],
+  "pricing": "Weight loss starts with a consultation and full labs, and costs are discussed at the consultation.",
+  "notes": "Two locations: 10785 Double R Blvd, Suite 101 in Reno and 1621 US Hwy 395 N, Suite 200 in Minden. Memberships available. Concierge care option.",
+  "tries": [
+    "\"How does your semaglutide program work?\"",
+    "\"Do you have an office in Minden?\"",
+    "\"Do I need labs before starting weight loss?\""
+  ],
+  "color": "#5e7f6e",
+  "created": "2026-12-23"
+}

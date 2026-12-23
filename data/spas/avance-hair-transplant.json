@@ -1,0 +1,29 @@
+{
+  "slug": "avance-hair-transplant",
+  "business": "Avance Hair Transplant",
+  "city": "Reno, NV",
+  "kind": "hair restoration clinic",
+  "owner": "Dr. Erez Dayan",
+  "receptionist": "Sophia",
+  "hours": "Monday to Friday, 9 AM to 5 PM",
+  "treatments": [
+    "FUE hair transplant",
+    "FUT hair transplant",
+    "ARTAS robotic hair transplant",
+    "PRP for hair loss",
+    "Low-level laser therapy",
+    "Hairline lowering",
+    "Beard transplant",
+    "Eyebrow transplant",
+    "Female hair restoration"
+  ],
+  "pricing": "A typical hair transplant costs about $4,000 or more. Exact pricing depends on each patient's goals and is confirmed at a consultation.",
+  "notes": "Hair restoration from Avance Plastic Surgery Institute, led by Dr. Erez Dayan, at 5588 Longley Lane in Reno. Interest-free financing options through PatientFi for qualified patients. Not covered by insurance. Serves Reno, Carson City and Truckee.",
+  "tries": [
+    "\"How much does a hair transplant cost?\"",
+    "\"What is the difference between FUE and FUT?\"",
+    "\"Do you offer financing?\""
+  ],
+  "color": "#2f3a45",
+  "created": "2026-12-23"
+}

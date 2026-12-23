@@ -1,0 +1,30 @@
+{
+  "slug": "posh-medical-spa-and-salon",
+  "business": "POSH Medical Spa and Salon",
+  "city": "Reno, NV",
+  "kind": "med spa",
+  "owner": "Mary Petrilena",
+  "receptionist": "Chloe",
+  "hours": "Monday to Friday 9 AM to 6 PM, Saturday 9 AM to 4 PM, closed Sunday",
+  "treatments": [
+    "Botox Cosmetic",
+    "Dysport",
+    "Xeomin",
+    "Juvederm and Restylane",
+    "Sculptra",
+    "Kybella",
+    "Emsculpt Neo",
+    "IPL photofacial",
+    "Opus Plasma",
+    "TED hair restoration"
+  ],
+  "pricing": "Pricing depends on each patient's goals and is confirmed at a consultation.",
+  "notes": "At 250 Crummer Lane since 2009, ACHC-accredited, with a full salon. Injectable rewards program. Financing through CareCredit and Cherry. Holiday specials run through December 31.",
+  "tries": [
+    "\"What is Emsculpt Neo and is it right for me?\"",
+    "\"Are your holiday specials still on?\"",
+    "\"Do you take CareCredit?\""
+  ],
+  "color": "#b8988a",
+  "created": "2026-12-23"
+}

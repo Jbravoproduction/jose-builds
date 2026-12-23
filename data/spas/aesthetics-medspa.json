@@ -1,0 +1,30 @@
+{
+  "slug": "aesthetics-medspa",
+  "business": "Aesthetics MedSpa",
+  "city": "Reno, NV",
+  "kind": "med spa",
+  "owner": "Jasmine Wells",
+  "receptionist": "Sophia",
+  "hours": "Monday to Thursday 9 AM to 5 PM, Friday 9 AM to 2 PM, Saturday by appointment, closed Sunday",
+  "treatments": [
+    "Botox",
+    "Xeomin",
+    "Dermal fillers",
+    "Kybella",
+    "PDO threads",
+    "IPL photofacial",
+    "Laser hair removal",
+    "Laser skin resurfacing",
+    "UltraShape Power and Velashape body contouring",
+    "Semaglutide and tirzepatide weight loss"
+  ],
+  "pricing": "Pricing depends on each patient's goals and is confirmed at a consultation.",
+  "notes": "Serving Reno since 2010 at 6295 Sharlands Ave, Suite 1. Payment plans through CareCredit. Membership program available. Providers include Natalie Capito, RN and Alexis Phillips, APRN. Also offers its own Merci4 skincare line.",
+  "tries": [
+    "\"How much is Botox?\"",
+    "\"Do you offer payment plans?\"",
+    "\"Can I come in on a Saturday?\""
+  ],
+  "color": "#b59f82",
+  "created": "2026-12-23"
+}

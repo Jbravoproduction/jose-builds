@@ -1,0 +1,29 @@
+{
+  "slug": "david-m-white-dds",
+  "business": "David M. White, DDS",
+  "city": "Reno, NV",
+  "kind": "implant dental practice",
+  "owner": "Dr. David M. White",
+  "receptionist": "Grace",
+  "hours": "Monday to Friday 8 AM to 5 PM, closed weekends",
+  "treatments": [
+    "Single and multiple dental implants",
+    "All-on-4 full mouth implants",
+    "Smile makeovers",
+    "Porcelain veneers",
+    "Teeth whitening",
+    "Invisalign",
+    "Full and partial dentures",
+    "Sedation dentistry",
+    "Emergency dentistry"
+  ],
+  "pricing": "Pricing depends on each patient's goals and is confirmed at a consultation.",
+  "notes": "Office at 1300 Haskell Street in Reno, with a second office in Elko. Financing and monthly payment plans. In-office membership plan for patients without insurance. Many mining-company dental plans help cover implants.",
+  "tries": [
+    "\"Am I a candidate for All-on-4?\"",
+    "\"Does my mining company insurance cover implants?\"",
+    "\"Do you offer payment plans?\""
+  ],
+  "color": "#2f5d7c",
+  "created": "2026-12-23"
+}

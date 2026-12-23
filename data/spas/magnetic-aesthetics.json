@@ -1,0 +1,30 @@
+{
+  "slug": "magnetic-aesthetics",
+  "business": "Magnetic Aesthetics",
+  "city": "Reno, NV",
+  "kind": "med spa",
+  "owner": "Kinslee Truax, PA-C",
+  "receptionist": "Grace",
+  "hours": "Monday to Friday 9 AM to 5 PM, closed weekends",
+  "treatments": [
+    "Botox",
+    "Dysport",
+    "Daxxify",
+    "Xeomin",
+    "Dermal fillers",
+    "Sculptra and Radiesse",
+    "Skinvive",
+    "Sciton BBL HEROic",
+    "Sciton Moxi",
+    "HydraFacial"
+  ],
+  "pricing": "Pricing depends on each patient's goals and is confirmed at a consultation.",
+  "notes": "Founded by Kinslee Truax, PA-C, with her husband Greg Truax, DO. Studio at 16520 Wedge Pkwy, Suite 100 in South Reno. Magnetic Membership, payment plans and a referral program.",
+  "tries": [
+    "\"What is Skinvive?\"",
+    "\"Tell me about the Magnetic Membership.\"",
+    "\"Do you have any holiday specials?\""
+  ],
+  "color": "#b08d84",
+  "created": "2026-12-23"
+}

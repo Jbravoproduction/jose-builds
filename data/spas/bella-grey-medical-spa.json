@@ -1,0 +1,30 @@
+{
+  "slug": "bella-grey-medical-spa",
+  "business": "Bella Grey Medical Spa",
+  "city": "Reno, NV",
+  "kind": "med spa",
+  "owner": "Emily Bates, APRN",
+  "receptionist": "Mia",
+  "hours": "Monday to Friday 10 AM to 6 PM, Saturday 10 AM to 5 PM by appointment, closed Sunday",
+  "treatments": [
+    "Botox",
+    "Micro Botox",
+    "Dermal fillers",
+    "Kybella",
+    "Sculptra",
+    "CO2 laser",
+    "IPL",
+    "Laser hair removal",
+    "PDO threads",
+    "Plasma Pen"
+  ],
+  "pricing": "Pricing depends on each patient's goals and is confirmed at a consultation.",
+  "notes": "Owned by Emily Bates, MSN, APRN, FNP-BC. Free consultations. Botox parties. Financing through CareCredit, PatientFi and Cherry.",
+  "tries": [
+    "\"Is the consultation free?\"",
+    "\"What is micro Botox?\"",
+    "\"Can I book a Botox party for my friends?\""
+  ],
+  "color": "#9c9490",
+  "created": "2026-12-23"
+}
