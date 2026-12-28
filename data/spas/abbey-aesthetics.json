@@ -1,0 +1,29 @@
+{
+  "slug": "abbey-aesthetics",
+  "business": "Abbey Aesthetics",
+  "city": "Bloomfield, CT",
+  "kind": "med spa",
+  "owner": "Dr. Barbara Padilla",
+  "receptionist": "Grace",
+  "hours": "Monday to Friday, 9 AM to 5 PM",
+  "treatments": [
+    "Botox",
+    "Dermal fillers (Juvederm, Restylane, Radiesse, Sculptra)",
+    "Kybella",
+    "Laser hair removal",
+    "Titan skin tightening",
+    "Laser Genesis and IPL",
+    "Pearl laser resurfacing",
+    "truSculpt",
+    "Chemical peels and facials"
+  ],
+  "pricing": "Juvederm Ultra is $750 a syringe, Restylane $650, Voluma $850, Sculptra $850 a vial, Kybella $700 a vial, Laser Genesis $395, Titan face and neck $2,500, and facials start at $100. Botox is priced at the consultation, which is currently complimentary.",
+  "notes": "Physician-performed treatments since 2005 under medical director Dr. Barbara Padilla. Monthly payment plans, CareCredit and Aspire Rewards. Fall special: 10% off IPL through December 31, 2026.",
+  "tries": [
+    "\"How much is a syringe of Juvederm?\"",
+    "\"Is the IPL special still going?\"",
+    "\"Do you have monthly payment plans?\""
+  ],
+  "color": "#a7b5c4",
+  "created": "2026-12-28"
+}

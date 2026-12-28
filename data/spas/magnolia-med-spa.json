@@ -1,0 +1,29 @@
+{
+  "slug": "magnolia-med-spa",
+  "business": "Magnolia Med Spa",
+  "city": "Farmington, CT",
+  "kind": "med spa",
+  "owner": "Amanda Scranton, APRN",
+  "receptionist": "Chloe",
+  "hours": "Monday, Tuesday and Friday 9 AM to 5 PM, plus selected Sundays",
+  "treatments": [
+    "Botox, Xeomin, Dysport, Daxxify and Letybo",
+    "Dermal fillers (Restylane, RHA, Radiesse, Sculptra)",
+    "PDO threads",
+    "Kybella",
+    "Genius RF microneedling",
+    "IPL",
+    "VI Peel",
+    "Hair restoration",
+    "Weight loss injections"
+  ],
+  "pricing": "Pricing depends on each patient's goals and is confirmed at a consultation.",
+  "notes": "Run by board certified nurse practitioner Amanda Scranton with a licensed esthetician. Financing through Cherry and CareCredit, payment plans, monthly specials and gift cards. Call or text the office.",
+  "tries": [
+    "\"What is the difference between Daxxify and Botox?\"",
+    "\"Are you open on Sundays?\"",
+    "\"What are this month's specials?\""
+  ],
+  "color": "#e3c4cc",
+  "created": "2026-12-28"
+}

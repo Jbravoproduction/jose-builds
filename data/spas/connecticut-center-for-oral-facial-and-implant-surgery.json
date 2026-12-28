@@ -1,0 +1,28 @@
+{
+  "slug": "connecticut-center-for-oral-facial-and-implant-surgery",
+  "business": "Connecticut Center for Oral, Facial & Implant Surgery",
+  "city": "West Hartford, CT",
+  "kind": "implant dental practice",
+  "owner": "Dr. Jacob Gady",
+  "receptionist": "Mia",
+  "hours": "Monday to Thursday 8 AM to 4:30 PM, Friday 8 AM to 12 PM, closed weekends",
+  "treatments": [
+    "Dental implants",
+    "Full-mouth implants",
+    "Teeth-In-A-Day",
+    "Implant-supported overdentures",
+    "Yomi robotic implant surgery",
+    "Bone grafting",
+    "Sinus lift",
+    "In-office sedation"
+  ],
+  "pricing": "Pricing depends on each patient's goals and is confirmed at a consultation.",
+  "notes": "Three board-certified oral and maxillofacial surgeons: Dr. Jacob Gady, Dr. Emily King and Dr. Daniel Beauvais. Yomi robotic implant surgery and 3D imaging. CareCredit financing. Connecticut Magazine Top Dentist. 80 South Main Street, West Hartford.",
+  "tries": [
+    "\"What is robotic implant surgery?\"",
+    "\"Can I get teeth in one day?\"",
+    "\"Do you offer financing for full-mouth implants?\""
+  ],
+  "color": "#2f5d7c",
+  "created": "2026-12-28"
+}

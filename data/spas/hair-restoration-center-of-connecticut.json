@@ -1,0 +1,29 @@
+{
+  "slug": "hair-restoration-center-of-connecticut",
+  "business": "Hair Restoration Center of Connecticut",
+  "city": "Wethersfield, CT",
+  "kind": "hair restoration clinic",
+  "owner": "Dr. Scott Boden",
+  "receptionist": "Sophia",
+  "hours": "Monday to Friday, 8 AM to 5 PM",
+  "treatments": [
+    "FUE hair transplant",
+    "FUT hair transplant",
+    "Female hair transplant",
+    "Eyebrow and beard restoration",
+    "Hair transplant repair",
+    "PRP for hair loss",
+    "Exosome therapy",
+    "Laser therapy",
+    "Alma TED ultrasound"
+  ],
+  "pricing": "Pricing depends on each patient's goals and is confirmed at a consultation.",
+  "notes": "Led by Dr. Scott Boden, board certified by the ABHRS and an ISHRS Fellow, with Tara Williams, APRN. Online telemedicine consultations and patient financing. 415 Silas Deane Highway, Wethersfield. Serves Connecticut and Western Massachusetts.",
+  "tries": [
+    "\"How much does an FUE transplant cost?\"",
+    "\"Can I do my consultation online?\"",
+    "\"Does PRP work for thinning hair?\""
+  ],
+  "color": "#3b5b4f",
+  "created": "2026-12-28"
+}

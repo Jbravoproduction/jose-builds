@@ -1,0 +1,28 @@
+{
+  "slug": "aria-medical-aesthetics",
+  "business": "Aria Medical Aesthetics",
+  "city": "Southington, CT",
+  "kind": "med spa",
+  "owner": "Dr. Anil Bhardwaj",
+  "receptionist": "Sophia",
+  "hours": "Monday, Wednesday and Friday 9 AM to 5 PM, Thursday 9 AM to 7 PM, Saturday 9 AM to 3 PM by appointment, closed Tuesday and Sunday",
+  "treatments": [
+    "Botox, Dysport and Xeomin",
+    "Dermal fillers",
+    "Sculptra",
+    "Kybella",
+    "Ultherapy skin tightening",
+    "Microneedling",
+    "HydraFacial",
+    "Laser hair removal"
+  ],
+  "pricing": "Pricing depends on each patient's goals and is confirmed at a consultation.",
+  "notes": "Free consultations. Owned by medical director Dr. Anil Bhardwaj since 2015. Payment plans and CareCredit. Memberships available. New clients code 25OFF on the website.",
+  "tries": [
+    "\"Is the consultation really free?\"",
+    "\"Can I come in Thursday evening for Botox?\"",
+    "\"What is Ultherapy and does it hurt?\""
+  ],
+  "color": "#9fb8b4",
+  "created": "2026-12-28"
+}
