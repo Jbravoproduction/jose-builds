@@ -1,0 +1,29 @@
+{
+  "slug": "envy-dental-implants-esthetics",
+  "business": "ENVY Dental, Implants & Esthetics",
+  "city": "Wichita, KS",
+  "kind": "implant dental practice",
+  "owner": "Dr. Neda Vessali",
+  "receptionist": "Chloe",
+  "hours": "Monday to Thursday, 8 AM to 4:30 PM",
+  "treatments": [
+    "Dental implants",
+    "All-on-X full-arch implants",
+    "Mini implants and implant-supported dentures",
+    "Veneers and smile makeovers",
+    "Whitening",
+    "Invisalign and ClearCorrect",
+    "Botox and fillers",
+    "PRF facials",
+    "Aerolase laser"
+  ],
+  "pricing": "A single-tooth implant (post, abutment and custom crown) is listed at $1,000 to $5,500. Full-arch and implant denture cases are priced individually at a consultation.",
+  "notes": "Free implant consultation with a full evaluation and personal treatment plan, plus up to $750 off the implant restoration. Financing through Cherry and CareCredit, with 0% APR promotional periods for qualified applicants.",
+  "tries": [
+    "\"How much is a single dental implant?\"",
+    "\"Is the implant consultation really free?\"",
+    "\"Can I finance All-on-X?\""
+  ],
+  "color": "#b89a7a",
+  "created": "2026-12-29"
+}

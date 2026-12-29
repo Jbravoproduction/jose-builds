@@ -1,0 +1,31 @@
+{
+  "slug": "jeuje-aesthetics-wellness",
+  "business": "Jeuje Aesthetics & Wellness",
+  "city": "Wichita, KS",
+  "kind": "med spa",
+  "owner": "Tivarri Eagleton, RN",
+  "receptionist": "Chloe",
+  "hours": "Monday to Friday, 9 AM to 5 PM",
+  "treatments": [
+    "Botox, Dysport and Jeuveau",
+    "Dermal fillers and Sculptra",
+    "Laser hair removal",
+    "IPL and ClearLift",
+    "RF microneedling and skin resurfacing",
+    "Opus Plasma",
+    "Tattoo removal",
+    "Permanent makeup",
+    "BeautiFill liposculpting",
+    "Semaglutide and tirzepatide weight loss",
+    "Hormone therapy"
+  ],
+  "pricing": "Treatment pricing is confirmed at a consultation. The site offers $50 off laser and skincare services booked through the website.",
+  "notes": "Founded by nurse injector Tivarri Eagleton, with medical director Dr. Kwame Eagleton and a team of NP, RN injectors and a master esthetician. Membership program with members-only perks. Financing through CareCredit, Cherry and Klarna.",
+  "tries": [
+    "\"Is the $50 off laser offer still going?\"",
+    "\"Do you take Cherry financing?\"",
+    "\"How does the membership work?\""
+  ],
+  "color": "#c9a9a6",
+  "created": "2026-12-29"
+}

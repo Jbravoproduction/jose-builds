@@ -1,0 +1,26 @@
+{
+  "slug": "empowering-wellness",
+  "business": "Empowering Wellness",
+  "city": "Wichita, KS",
+  "kind": "medical weight loss clinic",
+  "receptionist": "Sophia",
+  "hours": "Monday 8 AM to 5 PM, Tuesday 7 AM to 5 PM, Wednesday and Thursday 8 AM to 5 PM, Friday 8 AM to noon",
+  "treatments": [
+    "Medical weight loss with semaglutide and tirzepatide",
+    "Bioidentical hormone therapy for men and women",
+    "Testosterone therapy",
+    "Peptide therapy",
+    "Laser hair removal",
+    "Facials and chemical peels",
+    "Jeuveau"
+  ],
+  "pricing": "Pricing depends on each patient's goals and is confirmed at a consultation.",
+  "notes": "Providers Juan Carlos Rivas, APRN-NP and Melissa Barton, APRN-NP, with esthetician Jessica Ordaz. Self-pay with payment plans; not a membership model.",
+  "tries": [
+    "\"How does your weight loss program work?\"",
+    "\"Do you do hormone pellets?\"",
+    "\"Do you have payment plans?\""
+  ],
+  "color": "#9db5a6",
+  "created": "2026-12-29"
+}

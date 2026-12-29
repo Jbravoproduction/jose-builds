@@ -1,0 +1,30 @@
+{
+  "slug": "meadow-med-spa-aesthetics",
+  "business": "Meadow Med Spa + Aesthetics",
+  "city": "Wichita, KS",
+  "kind": "med spa",
+  "owner": "Mackenzie Gorman, NP",
+  "receptionist": "Ava",
+  "hours": "Monday to Friday, 9 AM to 5 PM, by appointment",
+  "treatments": [
+    "Botox, Dysport and Daxxify",
+    "Dermal fillers and facial balancing",
+    "Sculptra and Radiesse",
+    "XERF skin tightening",
+    "RF microneedling and Derma PRP",
+    "NouvaDerm laser resurfacing",
+    "Laser hair reduction",
+    "Glo2 facials and chemical peels",
+    "Semaglutide and tirzepatide weight loss",
+    "Hair restoration"
+  ],
+  "pricing": "Pricing depends on each patient's goals and is confirmed at a consultation.",
+  "notes": "Owned by aesthetic nurse practitioner Mackenzie Gorman, with RN injector Addison Seier and medical esthetician Delaney Cary. Memberships and financing available. Now offering XERF skin tightening.",
+  "tries": [
+    "\"What is XERF skin tightening?\"",
+    "\"Do you have a membership?\"",
+    "\"Can I book a Botox consult this week?\""
+  ],
+  "color": "#8fa68e",
+  "created": "2026-12-29"
+}

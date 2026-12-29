@@ -1,0 +1,31 @@
+{
+  "slug": "hazel-and-honey-med-spa",
+  "business": "Hazel and Honey Med Spa",
+  "city": "Wichita, KS",
+  "kind": "med spa",
+  "owner": "Shelby Sanders, RN",
+  "receptionist": "Grace",
+  "hours": "Monday to Thursday 8:30 AM to 4:30 PM, Friday 8:30 AM to 4 PM",
+  "treatments": [
+    "Botox and Dysport",
+    "Dermal fillers and Sculptra",
+    "Kybella and fat dissolving",
+    "PDO threads",
+    "SkinPen and RF microneedling",
+    "XERF skin tightening",
+    "IPL and Nouvaderm laser",
+    "Laser hair removal",
+    "Chemical peels and Aquafirme facials",
+    "BioTE hormone therapy",
+    "GLP-1 weight loss"
+  ],
+  "pricing": "Pricing depends on each patient's goals and is confirmed at a consultation.",
+  "notes": "Founded by Shelby Sanders, RN, a GAIN by Galderma trainer. Memberships, financing programs and monthly specials. A VI Peel series launch is coming in January.",
+  "tries": [
+    "\"Tell me about the VI Peel series in January\"",
+    "\"Do you offer memberships?\"",
+    "\"Can I get in for Botox on a Friday?\""
+  ],
+  "color": "#c9a15b",
+  "created": "2026-12-29"
+}
