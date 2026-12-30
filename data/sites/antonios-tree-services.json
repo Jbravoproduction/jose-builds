@@ -1,0 +1,25 @@
+{
+  "slug": "antonios-tree-services",
+  "business": "Antonio's Tree Services LLC",
+  "trade": "tree",
+  "city": "St. Paul, MN",
+  "phone": "+16514172596",
+  "rating": 5.0,
+  "reviews": 26,
+  "tagline": "Careful tree removal in St. Paul, even near power lines, with the yard left tidy.",
+  "services": [
+    { "name": "Tree removal", "text": "Large, storm-damaged or fallen trees taken down safely, including ones near power lines." },
+    { "name": "Limb trimming", "text": "Overgrown branches cut back to protect the house and keep trees healthy." },
+    { "name": "Stump grinding", "text": "Stumps ground down so the yard is level again." },
+    { "name": "Firewood cutting", "text": "Logs and branches cut and stacked for firewood when you want to keep the wood." },
+    { "name": "Cleanup and haul-away", "text": "Brush and debris cleared so the yard looks better than before." }
+  ],
+  "strengths": [
+    "Safe, careful work near lines and houses",
+    "Shows up on time",
+    "Fair, honest pricing",
+    "Clear communication and tidy cleanup"
+  ],
+  "areas": ["St. Paul", "Mounds View", "Roseville", "Maplewood", "Minneapolis", "Woodbury"],
+  "created": "2026-12-30"
+}

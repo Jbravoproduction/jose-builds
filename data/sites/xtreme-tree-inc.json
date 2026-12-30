@@ -1,0 +1,27 @@
+{
+  "slug": "xtreme-tree-inc",
+  "business": "XTreme Tree Inc",
+  "trade": "tree",
+  "city": "De Soto, IA",
+  "phone": "+15158024638",
+  "rating": 4.7,
+  "reviews": 112,
+  "owner": "Stuart",
+  "tagline": "Big, tricky tree jobs around Greater Des Moines, planned branch by branch and done safely.",
+  "services": [
+    { "name": "Tree removal", "text": "Large and close-to-the-house trees taken down safely, with crane help when the job calls for it." },
+    { "name": "Trimming and pruning", "text": "Branches cut back to keep trees healthy, balanced and clear of roofs and lines." },
+    { "name": "Stump grinding", "text": "Leftover stumps ground down so the yard is level and ready to use." },
+    { "name": "Storm and hazard trees", "text": "Fallen trees, broken limbs and risky trees handled fast after a storm." },
+    { "name": "Cabling and bracing", "text": "Support for weak or split trees so they can stay standing longer." }
+  ],
+  "strengths": [
+    "Serious about safety on every job",
+    "Heavy equipment for the hard removals",
+    "Site cleaned up at the end of each day",
+    "Fair prices for big work"
+  ],
+  "areas": ["De Soto", "Adel", "Waukee", "West Des Moines", "Van Meter", "Des Moines"],
+  "hours": "Mon–Wed, 8 AM–5 PM",
+  "created": "2026-12-30"
+}
