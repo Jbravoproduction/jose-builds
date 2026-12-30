@@ -1,0 +1,29 @@
+{
+  "slug": "good-beauty-aesthetics-wellness",
+  "business": "Good Beauty Aesthetics + Wellness",
+  "city": "Hot Springs, AR",
+  "kind": "med spa",
+  "receptionist": "Mia",
+  "hours": "Monday to Thursday 8 AM to 5 PM, Friday 8 AM to 3 PM",
+  "treatments": [
+    "Botox, Dysport and Xeomin",
+    "Lip, cheek and jawline filler",
+    "Hyper-diluted Radiesse",
+    "Microneedling with copper peptides",
+    "VAMP",
+    "Chemical peels",
+    "Dermaplaning",
+    "Laser skin rejuvenation",
+    "Medical weight loss",
+    "SkinBetter Science and ZO skincare"
+  ],
+  "pricing": "Pricing depends on each patient's goals and is confirmed at a consultation.",
+  "notes": "Led by board-certified nurse practitioner Samantha Bollan. Cherry financing available. Now serving Central Arkansas.",
+  "tries": [
+    "\"What is hyper-diluted Radiesse?\"",
+    "\"How much lip filler would I need?\"",
+    "\"Do you offer Cherry financing?\""
+  ],
+  "color": "#e3cfc4",
+  "created": "2026-12-30"
+}

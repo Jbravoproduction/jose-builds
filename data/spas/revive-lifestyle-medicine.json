@@ -1,0 +1,30 @@
+{
+  "slug": "revive-lifestyle-medicine",
+  "business": "Revive Lifestyle Medicine",
+  "city": "Little Rock, AR",
+  "kind": "medical weight loss clinic",
+  "owner": "Lindsey Ponwith, APRN",
+  "receptionist": "Sophia",
+  "hours": "Monday to Thursday 9 AM to 5 PM, Friday 9 AM to 1 PM",
+  "treatments": [
+    "Semaglutide and Wegovy",
+    "Tirzepatide and Zepbound",
+    "Phentermine and Contrave",
+    "Hormone and thyroid care",
+    "Women's and men's health",
+    "IV therapy and NAD+",
+    "Wellness injections",
+    "Wrinkle relaxers and fillers",
+    "SkinPen microneedling",
+    "Body contouring"
+  ],
+  "pricing": "The weight loss program's typical investment is $199 to $860. Exact pricing is confirmed at a consultation.",
+  "notes": "Two locations: Little Rock (Cantrell Road) and Benton. Team of nurse practitioners and a physician assistant. Takes Aetna, BCBS, Cigna and GEHA, plus CareCredit and Cherry.",
+  "tries": [
+    "\"How much does semaglutide cost with you?\"",
+    "\"Do you take Blue Cross for weight loss?\"",
+    "\"Can I be seen at the Benton office?\""
+  ],
+  "color": "#8fa89a",
+  "created": "2026-12-30"
+}

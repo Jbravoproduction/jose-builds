@@ -1,0 +1,29 @@
+{
+  "slug": "smile-arkansas",
+  "business": "Smile Arkansas",
+  "city": "Little Rock, AR",
+  "kind": "cosmetic dental practice",
+  "receptionist": "Ava",
+  "hours": "Monday to Thursday, 8 AM to 5 PM",
+  "treatments": [
+    "Porcelain and no-prep veneers",
+    "Smile makeovers",
+    "Dental implants",
+    "All-on-Four implants",
+    "Full mouth rehabilitation",
+    "Invisalign",
+    "Teeth whitening",
+    "Bonding and ceramic crowns",
+    "Sedation dentistry",
+    "Emergency care"
+  ],
+  "pricing": "Pricing depends on each patient's goals and is confirmed at a consultation.",
+  "notes": "Free smile makeover consultation and complimentary Invisalign consultation. Dentists Dr. Jahon Zehtaban (Dr. Z) and Dr. Lee Wyant. Payment options available. On Chenal Parkway.",
+  "tries": [
+    "\"How does the free smile makeover consult work?\"",
+    "\"Am I a candidate for All-on-Four?\"",
+    "\"How long do no-prep veneers take?\""
+  ],
+  "color": "#6f93a8",
+  "created": "2026-12-30"
+}

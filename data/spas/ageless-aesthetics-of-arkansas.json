@@ -1,0 +1,31 @@
+{
+  "slug": "ageless-aesthetics-of-arkansas",
+  "business": "Ageless Aesthetics of Arkansas",
+  "city": "Hot Springs, AR",
+  "kind": "med spa",
+  "owner": "Brande Daniels, BSN, RN",
+  "receptionist": "Ava",
+  "hours": "Monday to Thursday 8 AM to 5 PM, Friday 8 AM to 3 PM",
+  "treatments": [
+    "Botox, Dysport and Xeomin",
+    "Dermal fillers (Juvederm, Restylane, Belotero)",
+    "Sculptra and Radiesse",
+    "BBL, Halo and Moxi lasers",
+    "Morpheus8",
+    "Ultherapy",
+    "CoolSculpting and EvolveX",
+    "DiamondGlow and microneedling",
+    "Laser hair removal",
+    "Medical weight loss",
+    "Hormone therapy"
+  ],
+  "pricing": "Memberships: The Basics is $199 a month and The Works is $299 a month. Treatment pricing is confirmed at a free consultation.",
+  "notes": "Free consultations. Founded in 2019 by Brande Daniels, with medical oversight from Dr. Jeffrey Herrold. Memberships include toxin discounts and a monthly treatment pick; Beauty Bank lets clients save monthly. $100 late-cancel or no-show fee.",
+  "tries": [
+    "\"What do I get with The Works membership?\"",
+    "\"Is Morpheus8 or Halo better for sun damage?\"",
+    "\"Can I book a free consultation this week?\""
+  ],
+  "color": "#b8a08a",
+  "created": "2026-12-30"
+}

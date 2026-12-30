@@ -1,0 +1,29 @@
+{
+  "slug": "kevin-g-jones-dds",
+  "business": "Kevin G. Jones, DDS",
+  "city": "Little Rock, AR",
+  "kind": "cosmetic dental practice",
+  "owner": "Dr. Kevin G. Jones",
+  "receptionist": "Grace",
+  "hours": "Monday to Wednesday 8 AM to 5 PM, Thursday 7 AM to 3 PM, Friday by appointment",
+  "treatments": [
+    "Porcelain veneers",
+    "Dental implants",
+    "Invisalign",
+    "ZOOM teeth whitening",
+    "Bonding",
+    "Crowns and bridges",
+    "TMJ splints",
+    "Family and children's dentistry",
+    "Emergency dentistry"
+  ],
+  "pricing": "Pricing depends on each patient's goals and is confirmed at a consultation.",
+  "notes": "CareCredit financing available. America's Best Dentists award. On Kanis Road, also seeing patients from Benton and Pinnacle.",
+  "tries": [
+    "\"How much do porcelain veneers cost?\"",
+    "\"Do you take CareCredit?\"",
+    "\"Can I get in on a Friday?\""
+  ],
+  "color": "#7d9c8f",
+  "created": "2026-12-30"
+}

@@ -1,0 +1,31 @@
+{
+  "slug": "medspa-1661",
+  "business": "MedSpa 1661",
+  "city": "Hot Springs, AR",
+  "kind": "med spa",
+  "receptionist": "Grace",
+  "hours": "Monday to Friday 8 AM to 5 PM, Saturday by appointment only",
+  "treatments": [
+    "Botox and injectables",
+    "Dermal fillers",
+    "CoolSculpting",
+    "truSculpt",
+    "Venus Legacy and Venus Viva",
+    "Laser Genesis",
+    "Laser hair removal",
+    "Microneedling",
+    "ZO and chemical peels",
+    "Facials",
+    "Celluma light therapy",
+    "Medical weight loss"
+  ],
+  "pricing": "Gold Membership is $89 a month and Diamond Membership is $179 a month. Treatment pricing is confirmed at a consultation.",
+  "notes": "Physician-led team with Dr. Anna Janette Parchman and nurse practitioner Mary Latham. CareCredit, Cherry and Alle accepted. Memberships include one service a month and member discounts.",
+  "tries": [
+    "\"What's the difference between Gold and Diamond membership?\"",
+    "\"Do you take CareCredit?\"",
+    "\"Can I come in on a Saturday?\""
+  ],
+  "color": "#a9b8b0",
+  "created": "2026-12-30"
+}

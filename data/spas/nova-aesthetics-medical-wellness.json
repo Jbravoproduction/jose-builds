@@ -1,0 +1,33 @@
+{
+  "slug": "nova-aesthetics-medical-wellness",
+  "business": "Nova Aesthetics & Medical Wellness",
+  "city": "Conway, AR",
+  "kind": "med spa",
+  "owner": "Katie Begley, APRN, FNP-C",
+  "receptionist": "Chloe",
+  "hours": "Monday to Friday, 9 AM to 5 PM",
+  "treatments": [
+    "Botox",
+    "Dermal fillers",
+    "Sculptra",
+    "PRP and PRF",
+    "SkinPen microneedling",
+    "RF microneedling",
+    "Helix CoolPeel",
+    "Chemical peels and facials",
+    "Laser hair removal",
+    "Body contouring",
+    "Medical weight loss",
+    "Hormone therapy (HRT and TRT)",
+    "IV therapy"
+  ],
+  "pricing": "Nova Luxe memberships are $99, $149 or $199 a month. Treatment pricing is confirmed at a consultation.",
+  "notes": "Voted Best of Faulkner County. Three nurse practitioners on the team. Cherry financing available. Gift cards sold online.",
+  "tries": [
+    "\"What's included in the Nova Luxe memberships?\"",
+    "\"Do you offer financing for treatments?\"",
+    "\"I'm interested in weight loss, how do I get started?\""
+  ],
+  "color": "#c9b6a6",
+  "created": "2026-12-30"
+}
