@@ -1,0 +1,31 @@
+{
+  "slug": "optimal-u-clinic",
+  "business": "Optimal U Clinic",
+  "city": "Roseville, CA",
+  "kind": "med spa",
+  "owner": "Dr. Andrea Tse",
+  "receptionist": "Ava",
+  "hours": "Monday to Friday, 10 AM to 5 PM",
+  "treatments": [
+    "Botox",
+    "Dermal filler",
+    "MOXI laser",
+    "HALO laser",
+    "BBL photofacial",
+    "Laser hair removal",
+    "HydraFacial",
+    "Hormone therapy",
+    "Medical weight loss",
+    "IV therapy",
+    "Peptide therapy"
+  ],
+  "pricing": "Pricing depends on each patient's goals and is confirmed at a consultation.",
+  "notes": "Free consultations. Concierge and personalized wellness memberships. Physician-led by Dr. Andrea Tse, with Dr. Glenn Tse, a Sacramento Magazine Top Doctor.",
+  "tries": [
+    "\"Is the consultation really free?\"",
+    "\"What's the difference between MOXI and HALO?\"",
+    "\"Do you have a membership?\""
+  ],
+  "color": "#7fa7a0",
+  "created": "2026-12-31"
+}

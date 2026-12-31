@@ -1,0 +1,30 @@
+{
+  "slug": "dynamic-dental",
+  "business": "Dynamic Dental",
+  "city": "Sacramento, CA",
+  "kind": "cosmetic dental practice",
+  "owner": "Dr. Ricardo Andrade and Dr. Denisse Montalvo",
+  "receptionist": "Sophia",
+  "hours": "Monday to Thursday, 8:30 AM to 5 PM",
+  "treatments": [
+    "Porcelain veneers",
+    "Lumineers",
+    "Dental implants",
+    "Full-mouth implants",
+    "Implant-retained dentures",
+    "Clear aligners",
+    "Teeth whitening",
+    "Botox",
+    "Crowns and bridges",
+    "Emergency dentistry"
+  ],
+  "pricing": "Pricing depends on each patient's goals and is confirmed at a consultation.",
+  "notes": "Husband-and-wife dentist team on Bradshaw Rd. Hablamos Español. CareCredit financing and memberships available.",
+  "tries": [
+    "\"How much are veneers?\"",
+    "\"¿Hablan español?\"",
+    "\"Are you open on Fridays?\""
+  ],
+  "color": "#8a6a4a",
+  "created": "2026-12-31"
+}

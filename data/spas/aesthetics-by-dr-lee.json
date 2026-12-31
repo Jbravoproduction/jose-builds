@@ -1,0 +1,34 @@
+{
+  "slug": "aesthetics-by-dr-lee",
+  "business": "Aesthetics, by Dr. Lee",
+  "city": "Granite Bay, CA",
+  "kind": "med spa",
+  "owner": "Dr. Luis Lee",
+  "receptionist": "Chloe",
+  "hours": "Monday to Friday 9 AM to 5:30 PM, weekends by appointment only",
+  "treatments": [
+    "Botox",
+    "Dermal fillers",
+    "Kybella",
+    "PDO threads",
+    "Sofwave",
+    "Halo laser",
+    "BBL",
+    "Laser hair removal",
+    "Vampire Facial (PRP)",
+    "Avéli cellulite treatment",
+    "Emsella",
+    "HydraFacial",
+    "VI Peel",
+    "Semaglutide"
+  ],
+  "pricing": "Pricing depends on each patient's goals and is confirmed at a consultation.",
+  "notes": "CareCredit accepted. VIP Circle specials. Dr. Lee speaks English, Chinese and Spanish. Sofwave provider, featured on Fox40.",
+  "tries": [
+    "\"How does a Vampire Facial work?\"",
+    "\"Can I come in on a Saturday?\"",
+    "\"Do you speak Spanish?\""
+  ],
+  "color": "#b9a48a",
+  "created": "2026-12-31"
+}

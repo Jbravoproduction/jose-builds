@@ -1,0 +1,30 @@
+{
+  "slug": "jeuvani-spa-and-sculpting",
+  "business": "Jeuvani Spa & Sculpting",
+  "city": "Folsom, CA",
+  "kind": "med spa",
+  "receptionist": "Grace",
+  "hours": "Monday, Tuesday and Friday 9:30 AM to 5 PM, Thursday 9:30 AM to 6:30 PM, Saturday by special request",
+  "treatments": [
+    "Botox and Dysport",
+    "Dermal fillers",
+    "CoolSculpting",
+    "Laser hair removal",
+    "IPL photofacial",
+    "CO2 laser",
+    "Potenza RF microneedling",
+    "Skin tightening",
+    "Asclera vein treatment",
+    "VI Peel",
+    "IV therapy"
+  ],
+  "pricing": "Pricing depends on each patient's goals and is confirmed at a consultation.",
+  "notes": "Alle, Galderma Aspire and Obagi rewards. Medical director Dr. Cynthia Cellucci with an RN and NP injector team. Sister location Nu Era in Loomis.",
+  "tries": [
+    "\"How many CoolSculpting sessions will I need?\"",
+    "\"Are you open Wednesdays?\"",
+    "\"Do you take Alle points?\""
+  ],
+  "color": "#d4bba6",
+  "created": "2026-12-31"
+}

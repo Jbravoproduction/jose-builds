@@ -1,0 +1,30 @@
+{
+  "slug": "mantena-dental-and-implant-center",
+  "business": "Mantena Dental and Implant Center",
+  "city": "El Dorado Hills, CA",
+  "kind": "implant dental practice",
+  "owner": "Dr. Rakesh Mantena",
+  "receptionist": "Mia",
+  "hours": "Monday to Thursday 9 AM to 5 PM, Friday 8 AM to 4 PM",
+  "treatments": [
+    "Dental implants",
+    "All-on-4 full-arch implants",
+    "Snap-in implant dentures",
+    "Bone grafting",
+    "Veneers",
+    "Invisalign",
+    "Teeth whitening",
+    "Sedation",
+    "Crowns and bridges",
+    "Cleanings and exams"
+  ],
+  "pricing": "Pricing depends on each patient's goals and is confirmed at a consultation.",
+  "notes": "Free dental implant consultation. Financing through Cherry, CareCredit, Affirm and Sunbit, plus in-house payment plans and a membership plan. Most PPO plans accepted.",
+  "tries": [
+    "\"Is the implant consultation free?\"",
+    "\"Am I a candidate for All-on-4?\"",
+    "\"Can I pay monthly with Cherry?\""
+  ],
+  "color": "#5e8c8a",
+  "created": "2026-12-31"
+}

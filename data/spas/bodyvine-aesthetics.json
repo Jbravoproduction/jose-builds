@@ -1,0 +1,34 @@
+{
+  "slug": "bodyvine-aesthetics",
+  "business": "Bodyvine Aesthetics",
+  "city": "Roseville, CA",
+  "kind": "med spa",
+  "receptionist": "Sophia",
+  "hours": "Monday to Thursday 9 AM to 7 PM, Friday 9 AM to 5 PM",
+  "treatments": [
+    "Botox",
+    "Dermal fillers",
+    "Kybella",
+    "Sculptra",
+    "PDO threads",
+    "RF microneedling",
+    "HIFU",
+    "CO2 CoolPeel laser resurfacing",
+    "Laser hair removal",
+    "Emsculpt",
+    "Emsella",
+    "HydraFacial",
+    "Chemical peels",
+    "GLP-1 weight loss",
+    "NAD+"
+  ],
+  "pricing": "Current specials on their site include a $195 Mini Mommy Makeover and a $799 BioFiller Package. Other pricing is confirmed at a free consultation.",
+  "notes": "Free consultations. CareCredit 0% financing and payment plans. Go VIP membership app. On Douglas Blvd in Roseville with a medical director and two RN injectors.",
+  "tries": [
+    "\"How much is the Mini Mommy Makeover?\"",
+    "\"Can I book a free consultation this week?\"",
+    "\"Do you offer CareCredit?\""
+  ],
+  "color": "#6cb8c6",
+  "created": "2026-12-31"
+}
